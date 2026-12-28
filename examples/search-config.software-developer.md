@@ -55,6 +55,7 @@ Searched from top to bottom.
 | JustJoin.it | `https://justjoin.it/job-offers/remote/net`, the last part is the technology | Not needed to browse | Email, employer's site | Often asks for a contract in Poland or the EU |
 | Himalayas | `https://himalayas.app/jobs/api/search` | Not needed to browse | Email, employer's site | Country tags can be wrong, so read the post |
 | DOU | `https://jobs.dou.ua/vacancies/?category=.NET&remote` | Not needed to browse | Email, employer's site | "за кордоном" means candidates abroad are accepted |
+| Telegram: opento_dev | `https://t.me/s/opento_dev` | Not needed, public channel | Link or contact in the post | Digests hold many jobs in one post, and few are .NET |
 
 ## 4. Search details
 

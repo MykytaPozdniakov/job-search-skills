@@ -121,6 +121,19 @@ If a job board changes how it works or what it costs, tell the person and update
 
 Whatever the config says, don't collect data from LinkedIn or apply there automatically, because the account can be restricted. The person searches there and sends links. Don't use mass auto-apply services.
 
+### Public Telegram channels
+
+A channel that posts jobs is a job board like any other: one row in the config, named `Telegram: <channel>`. Read only the channels listed there.
+
+- Open the web preview, `https://t.me/s/<channel>`. It needs no account and is read-only. It shows about 20 recent posts; `?before=<post number>` shows older ones and `?q=<word>` searches the channel. The search is loose, so check that the post really names the role.
+- Read back to the `Last checked` date in `applications.md`, and at most 60 posts on the first run. Take only the jobs. Don't copy the channel, its comments or its members.
+- One post can be a digest with many jobs. Treat each as a separate job, and open its own link for the full text.
+- Link the job to the employer's or job board's page if there is one, otherwise to the post: `https://t.me/<channel>/<post number>`.
+- Contacts in a post are for the person. Don't message anyone in Telegram.
+- If the preview is empty or sends you to a page with a "View in Telegram" button, the channel is private or has turned the preview off. Say so and skip it. Don't ask for a Telegram login, code or session key.
+
+If the person wants a channel and doesn't know which, suggest a few, open each preview and say how many jobs in the last month fit their role.
+
 ### Signing in
 
 - Use a connector first. If one exists but isn't connected, offer to connect it.

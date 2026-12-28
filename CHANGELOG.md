@@ -9,6 +9,7 @@ Version numbers: the first number changes when your files need updating, the sec
 ### Added
 - `import-data` skill: takes facts from old CVs, notes and files from earlier versions, and puts them in the profile, the search config and the applications list. It shows a plan first and never changes the old files.
 - `import/` folder for those files. Its contents stay on your computer.
+- `job-search` reads public Telegram channels listed in the search config. It needs no Telegram account.
 - This changelog.
 
 ### Changed
@@ -17,6 +18,7 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ### What you need to do
 - Save the new `import-data` skill in Claude, and save `candidate-profile` and `job-search` again.
+- Optional: add Telegram channels to `Job boards` in `search-config.md`.
 - Optional: put old CVs and notes in `import/` and ask `import my data`.
 
 ## 0.1.0 - 2026-12-28

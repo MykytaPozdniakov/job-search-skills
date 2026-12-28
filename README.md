@@ -65,6 +65,8 @@ You can run it again after adding files: only new facts are added. Don't put pas
 
 Start from the empty [template](search-config.example.md), or look at a filled-in example: [software developer](examples/search-config.software-developer.md) or [nurse](examples/search-config.nurse.md). If you have no job boards yet, `job-search` suggests some for your field and country.
 
+**Telegram channels** that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. Claude reads only the public channels you list, through their web page: no Telegram account, no access to your chats, nothing can be sent. Private channels and groups don't work this way.
+
 **To search in another field,** change `Target` and `Job boards`. The skills stay the same.
 
 ## Order of the skills
@@ -119,7 +121,7 @@ Two shortcuts:
 
 Claude also needs:
 - **Access to your job search folder.** The computer has to be on, with the Claude desktop app running. For forms, Chrome has to be open too.
-- **Network access to your job boards.** In a cloud session their hosts must be allowed, and `export-download.canva.com` for PDFs.
+- **Network access to your job boards.** In a cloud session their hosts must be allowed, `t.me` for Telegram channels, and `export-download.canva.com` for PDFs.
 
 ## Setup
 
