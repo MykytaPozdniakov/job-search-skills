@@ -8,6 +8,10 @@
 !/skills/
 !/examples/
 
+!/import/
+/import/*
+!/import/.gitkeep
+
 !/cv/
 /cv/*
 !/cv/.gitkeep

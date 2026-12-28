@@ -27,7 +27,9 @@ Write the files in English unless the person asks for another language. Talk to 
 
 Check the person's folder and the project files. If a profile exists, read all of it and add to it. An older profile may have another name, such as `Experience - full source.md`: keep its name, structure and wording, and add only the missing sections.
 
-Then gather sources: every CV version, LinkedIn, job board profiles, project notes, and what the person wrote in chat. Ask for anything missing in one message. If there are no documents at all, start with a conversation.
+If there are old CVs, notes or files from an earlier version, in the `import/` folder or named by the person, run the `import-data` skill first. It moves their facts into both files. Then go on from step 3 with what is still missing.
+
+Otherwise gather sources: every CV version, LinkedIn, job board profiles, project notes, and what the person wrote in chat. Ask for anything missing in one message. If there are no documents at all, start with a conversation.
 
 ## Step 2. Write a draft
 

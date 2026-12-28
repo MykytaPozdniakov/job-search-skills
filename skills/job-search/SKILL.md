@@ -202,6 +202,7 @@ Last updated: <date>
 
 | Skill | Takes from here |
 |---|---|
+| import-data | Fills it in from old files |
 | candidate-profile | Creates this file and updates it when preferences change |
 | job-search | Everything |
 | create-cv | 1. Target, 6. Documents |

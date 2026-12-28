@@ -8,6 +8,7 @@ Example with a made-up person. Job boards change, so check them before use.
 
 | Skill | Takes from here |
 |---|---|
+| [import-data](../skills/import-data/SKILL.md) | Fills it in from old files |
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](../skills/job-search/SKILL.md) | Everything |
 | [create-cv](../skills/create-cv/SKILL.md) | 1. Target, 6. Documents |

@@ -1,23 +1,45 @@
 # Job search skills for Claude
 
-Five Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, apply and track replies.
+Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, apply and track replies.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
-The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `cv/`, `cover-letters/` and `job-posts/` are here only as empty folders.
+The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `import/`, `cv/`, `cover-letters/` and `job-posts/` are here only as empty folders.
 
 ## Quick start
 
 1. Save the skills in Claude (see [Setup](#setup)).
-2. Ask Claude: `build my career file`. It asks about your experience and what you are looking for, and creates `candidate-profile.md` and `search-config.md`.
-3. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
-4. For a job you like: `create a CV for job 7`, then `apply to job 7`.
+2. Have old CVs or notes? Put them in `import/` and ask: `import my data`. See [Import what you already have](#import-what-you-already-have).
+3. Ask Claude: `build my career file`. It asks about whatever is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
+4. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
+5. For a job you like: `create a CV for job 7`, then `apply to job 7`.
 
 The number is the ID from `applications.md`. A company name, job title or link works too.
+
+## Import what you already have
+
+`import/` is for files you already have. Put copies there, in any format Claude can read (PDF, Word, Markdown, text, images), then ask: `import my data`.
+
+| Put in `import/` | Goes to |
+|---|---|
+| Old CVs, a LinkedIn profile saved as PDF, certificates, project notes | `candidate-profile.md` |
+| Notes on the roles, pay or places you want | `search-config.md` |
+| A list or spreadsheet of jobs you applied to | `applications.md` |
+| `candidate-profile.md`, `search-config.md` or `applications.md` from an earlier version of these skills | The same file, in the current structure |
+
+Claude shows what it is going to add and asks about contradictions, for example two different dates for one job. Your files in `import/` are never changed. Before changing a file that already exists, it saves a copy in `import/backup/`.
+
+You can run it again after adding files: only new facts are added. Don't put passwords, passport scans or bank details there.
 
 ## How the files connect
 
 ```
+        import/  old CVs, notes, earlier versions
+                      |
+                 import-data
+                      |
+        +-------------+--------------+
+        v                            v
  search-config.md            candidate-profile.md
  what you want, where        who you are
         |                            |
@@ -48,6 +70,9 @@ Start from the empty [template](search-config.example.md), or look at a filled-i
 ## Order of the skills
 
 ```
+  import-data            optional: when you have old files
+        |
+        v
 candidate-profile        once, then when something changes
         |
         v
@@ -76,6 +101,7 @@ Two shortcuts:
 
 | Skill | Say | Needs | Result |
 |---|---|---|---|
+| [import-data](skills/import-data/SKILL.md) | "import my data" | Files in `import/` | Their facts in the profile, the config and `applications.md` |
 | [candidate-profile](skills/candidate-profile/SKILL.md) | "build my career file" | Your answers, old CVs if you have them | The profile and the search config |
 | [check-status](skills/check-status/SKILL.md) | "check my applications" | `applications.md`, email | Updated statuses, then new jobs |
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | The config, the profile, internet access | New rows in `applications.md`, each with a fit score from 1 to 5 |
@@ -101,15 +127,17 @@ Claude also needs:
 2. Save each skill in Claude: ask Claude to show the file from `skills/` as a skill card, or upload it in Claude's skill settings. Changing a file later doesn't change the saved skill, so save it again.
 3. Connect email, Canva and Claude in Chrome in Claude's connector settings, and a job board if it has a connector.
 4. Have at least one CV in Canva. `create-cv` copies it and never edits the original.
-5. Build the profile and the config: `build my career file`.
+5. Put old CVs and notes in `import/`, if you have any, and ask: `import my data`.
+6. Build the rest of the profile and the config: `build my career file`.
 
 ## Files
 
 | Path | Contents | Written by | In the repository |
 |---|---|---|---|
-| `search-config.md` | What to look for and where | candidate-profile, job-search, you | Only the template |
-| `candidate-profile.md` | Full experience, private. Never send it to employers | candidate-profile | No |
-| `applications.md` | Every application with its status | job-search creates it, the others update it | No |
+| `import/` | Your old files to take data from | You. import-data adds only `backup/` | Empty |
+| `search-config.md` | What to look for and where | import-data, candidate-profile, job-search, you | Only the template |
+| `candidate-profile.md` | Full experience, private. Never send it to employers | import-data, candidate-profile | No |
+| `applications.md` | Every application with its status | job-search or import-data creates it, the others update it | No |
 | `job-search-seen.md` | Every job looked at, so the same one isn't offered twice | job-search | No |
 | `job-posts/` | What each vacancy asked for, useful before an interview | create-cv | Empty |
 | `cover-letters/` | One letter per job | create-cv | Empty |
