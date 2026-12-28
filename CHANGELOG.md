@@ -10,7 +10,7 @@ Version numbers: the first number changes when your files need updating, the sec
 - `import-data` skill: takes facts from old CVs, notes and files from earlier versions, and puts them in the profile, the search config and the applications list. It shows a plan first and never changes the old files.
 - `import/` folder for those files. Its contents stay on your computer.
 - `job-search` reads public Telegram channels listed in the search config. It needs no Telegram account.
-- A list of 20 popular Telegram channels for IT jobs in the software developer example.
+- A list of 12 Telegram channels with jobs in Ukraine, abroad and remote in the software developer example.
 - This changelog.
 
 ### Changed

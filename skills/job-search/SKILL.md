@@ -132,7 +132,7 @@ A channel that posts jobs is a job board like any other: one row in the config, 
 - Contacts in a post are for the person. Don't message anyone in Telegram.
 - If the preview is empty or sends you to a page with a "View in Telegram" button, the channel is private or has turned the preview off. Say so and skip it. Don't ask for a Telegram login, code or session key.
 
-If the person wants a channel and doesn't know which, suggest a few, open each preview and say how many jobs in the last month fit their role.
+If the person wants a channel and doesn't know which, suggest a few. Open each preview, leave out channels where many jobs break `Limits`, such as employers from a country on the "Do not offer" list, and say how many jobs in the last month fit their role.
 
 ### Signing in
 
