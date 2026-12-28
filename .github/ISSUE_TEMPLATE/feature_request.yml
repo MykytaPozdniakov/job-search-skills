@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a new skill, a change to a skill or a new example
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is hard or missing now?
+      description: Describe the situation in your job search. Leave out personal data, because this page is public.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: input
+    id: profession
+    attributes:
+      label: Profession and country, if they matter
+      placeholder: Teacher, Poland
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to help?
+      options:
+        - label: I can work on this or test it
