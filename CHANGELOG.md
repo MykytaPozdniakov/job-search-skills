@@ -11,6 +11,7 @@ Version numbers: the first number changes when your files need updating, the sec
 - `import/` folder for those files. Its contents stay on your computer.
 - `job-search` reads public Telegram channels listed in the search config. It needs no Telegram account.
 - A list of 12 Telegram channels with jobs in Ukraine, abroad and remote in the software developer example.
+- README section on using the skills to test an applicant tracking system (ATS).
 - This changelog.
 
 ### Changed
