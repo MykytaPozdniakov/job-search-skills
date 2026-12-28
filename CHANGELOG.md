@@ -12,6 +12,7 @@ Version numbers: the first number changes when your files need updating, the sec
 - `job-search` reads public Telegram channels listed in the search config. It needs no Telegram account.
 - A list of 12 Telegram channels with jobs in Ukraine, abroad and remote in the software developer example.
 - README section on using the skills to test an applicant tracking system (ATS).
+- Contribution guide, and forms for bug reports, feature requests and pull requests.
 - This changelog.
 
 ### Changed

@@ -1,5 +1,8 @@
 # Job search skills for Claude
 
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
+[![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, apply and track replies.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
@@ -147,6 +150,7 @@ Claude also needs:
 | `skills/` | Text of the skills | | Yes |
 | `examples/` | Filled-in configs for made-up people | | Yes |
 | `CHANGELOG.md` | What changed in each version | | Yes |
+| `CONTRIBUTING.md`, `.github/` | How to help, forms for issues and pull requests | | Yes |
 
 ## Statuses
 
@@ -209,6 +213,16 @@ The idea is to send in a CV that should pass. Take an employee who already does 
 To narrow down the cause, send the employee's original CV as well. If only the tailored one gets through, the filters may depend too much on exact wording, and good candidates could be lost the same way.
 
 One test shows that something is wrong, not how often it happens, so try several vacancies before changing the setup. Test only your own company's ATS, and delete the test applications and the employee's data afterwards.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome, and you don't need to write code: the skills are plain Markdown.
+
+- **Something doesn't work, or you have an idea:** [open an issue](https://github.com/MykytaPozdniakov/job-search-skills/issues/new/choose).
+- **You have a question or want to show your setup:** [start a discussion](https://github.com/MykytaPozdniakov/job-search-skills/discussions).
+- **You want to change something:** read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request into `develop`. An example config for your profession is a good first one.
+
+Issues and discussions are public, so leave out personal data: names, contacts, pay and the companies you applied to.
 
 ## License
 
