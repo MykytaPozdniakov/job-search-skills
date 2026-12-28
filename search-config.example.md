@@ -1,0 +1,69 @@
+# Search config
+
+What to look for and where. Change this file to change the search: the skills hold no job titles, industries or job boards of their own.
+
+Last updated: <date>
+
+**Used by**
+
+| Skill | Takes from here |
+|---|---|
+| [candidate-profile](skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
+| [job-search](skills/job-search/SKILL.md) | Everything |
+| [create-cv](skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
+| [apply](skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
+| [check-status](skills/check-status/SKILL.md) | 3. Job boards: where replies can arrive |
+
+**Related files:** `candidate-profile.md` (who the person is), `applications.md` (jobs found and their status)
+
+## 1. Target
+
+| Item | Value |
+|---|---|
+| Field | |
+| Roles, most wanted first | |
+| Other names for these roles | |
+| Level | |
+| Key skills or qualifications to search by | |
+| Employment: permanent, contract, full-time, part-time | |
+| Work format: on-site, hybrid, remote | |
+| Where the job can be: cities, countries, regions | |
+| Nice to have | |
+
+**Target companies:** <companies the person wants to join>
+
+## 2. Limits
+
+A job that breaks one of these is not offered.
+
+| Item | Value |
+|---|---|
+| Minimum pay: amount, currency, per hour, month or year, before or after tax | |
+| Working hours and time zone | |
+| Requirements the person doesn't meet, such as a licence or managing people | |
+
+**Do not offer:** <roles, industries, countries, companies>
+
+## 3. Job boards
+
+Searched from top to bottom.
+
+| Job board | How to search | Sign-in | Replies and applying | Watch for |
+|---|---|---|---|---|
+
+## 4. Search details
+
+Optional. Filters, categories and link parameters for a job board that needs them.
+
+## 5. Skip
+
+Job boards and services not to use, with the reason.
+
+## 6. Documents
+
+| Item | Value |
+|---|---|
+| Language | |
+| CV length | |
+| Base CV for each kind of role | |
+| Style notes | |

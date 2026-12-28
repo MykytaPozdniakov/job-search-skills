@@ -1,0 +1,21 @@
+# Personal files (search config, profile, CVs, letters, applications) must never be committed.
+# Ignore everything, then allow only the guide, the skills, the examples and the empty folders.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/search-config.example.md
+!/skills/
+!/examples/
+
+!/cv/
+/cv/*
+!/cv/.gitkeep
+
+!/cover-letters/
+/cover-letters/*
+!/cover-letters/.gitkeep
+
+!/job-posts/
+/job-posts/*
+!/job-posts/.gitkeep
