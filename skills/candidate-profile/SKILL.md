@@ -38,7 +38,7 @@ Fill in the template below with what you found and save the file right away. Cor
 Ask **one question at a time**, starting with what affects the search most:
 
 1. Preferences and hard limits (`Target` and `Limits` in `search-config.md`) and right to work (section 3). Jobs can't be filtered without them.
-2. The last two jobs: what the product was, what the person did themselves, what was hard, how it ended.
+2. The last two jobs: what the organization or product was, what the person did themselves, what was hard, how it ended.
 3. Earlier jobs, education, languages.
 4. Interview stories.
 
@@ -93,7 +93,7 @@ For each place: name, years, field as written in the diploma, degree. Courses an
 
 ## 5. Work experience
 First a table: real dates, company, title, topic. Then a section per job, newest first:
-- Product: what it is and who it is for
+- Organization, product or service: what it is and who it is for
 - Confidentiality: what can't be named, and a safe way to say it
 - What the candidate did personally
 - Hard problems and results, numbers with their source
