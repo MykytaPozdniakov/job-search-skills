@@ -144,6 +144,7 @@ Claude also needs:
 | `cv/` | CVs exported as PDF | create-cv, apply | Empty |
 | `skills/` | Text of the skills | | Yes |
 | `examples/` | Filled-in configs for made-up people | | Yes |
+| `CHANGELOG.md` | What changed in each version | | Yes |
 
 ## Statuses
 
@@ -176,6 +177,12 @@ You can edit `applications.md` and `search-config.md` by hand. Keep the headings
 ## Daily run
 
 `check my applications` can run on a schedule. Ask Claude to run it every day at a time when your computer is on. A scheduled run never sends applications.
+
+## Versions
+
+`main` is the stable version. New work goes into `develop` and is merged into `main` after a full run of the skills. [CHANGELOG.md](CHANGELOG.md) says what changed in each version and whether you need to do anything.
+
+After an update, save the changed skills in Claude again: a new file in `skills/` doesn't change a saved skill.
 
 ## License
 
