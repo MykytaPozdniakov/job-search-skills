@@ -229,6 +229,7 @@ Last updated: <date>
 | create-cv | 1. Target, 6. Documents |
 | apply | 2. Limits, 3. Job boards |
 | check-status | 3. Job boards: where replies can arrive |
+| interview-prep | 2. Limits, 6. Documents: language |
 
 **Related files:** `candidate-profile.md` (who the person is), `applications.md` (jobs found and their status)
 

@@ -34,8 +34,7 @@ What it needs first:
 
 ## Ideas for later
 
-- **Interview preparation.** A skill that takes the saved job post, the CV that was sent and the profile, and prepares likely questions, matching stories and questions to ask the employer.
-- **Interview notes.** Write down what was asked and what went badly, and use it to improve the profile and the next preparation.
+- **Interview notes.** Write down what was asked and what went badly, and use it to improve the profile and the next `interview-prep` sheet.
 - **Follow-ups.** `check-status` already suggests writing to companies that haven't replied. It could keep track of when to write and when to stop.
 - **Learning from the results.** Use the analytics to suggest changes to the search config, for example dropping a job board that never brings replies.
 - **Skill gaps.** Collect the requirements that are missing most often in suitable jobs, to show what is worth learning next.

@@ -7,7 +7,14 @@ Version numbers: the first number changes when your files need updating, the sec
 ## Unreleased
 
 ### Added
+- `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
 - `ROADMAP.md`: ideas for what could come next, starting with Google Sheets and search analytics.
+
+### Changed
+- `check-status` offers `interview-prep` when a company invites you.
+
+### What you need to do
+- Save `interview-prep` in Claude, and save `check-status` and `job-search` again.
 
 ## 0.2.0 - 2026-12-29
 

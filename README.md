@@ -3,11 +3,11 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, prepare applications and track replies.
+Seven Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, prepare applications, track replies and get ready for interviews.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
-The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `import/`, `cv/`, `cover-letters/` and `job-posts/` are here only as empty folders.
+The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `import/`, `cv/`, `cover-letters/`, `job-posts/` and `interview-prep/` are here only as empty folders.
 
 ## Quick start
 
@@ -16,6 +16,7 @@ The repository holds only the guide, the skills and examples. Your config, profi
 3. Ask Claude: `build my career file`. It asks about whatever is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
 4. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
 5. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy. You send the application yourself, then say `I applied to job 7`.
+6. Invited to an interview? Ask: `prepare me for the interview for job 7`.
 
 The number is the ID from `applications.md`. A company name, job title or link works too.
 
@@ -48,7 +49,8 @@ You can run it again after adding files: only new facts are added. Don't put pas
         |                            |
         +-------------+--------------+
                       |
-      job-search, create-cv, apply, check-status
+      job-search, create-cv, apply, check-status,
+                interview-prep
                       |
                       v
                applications.md
@@ -60,11 +62,11 @@ You can run it again after adding files: only new facts are added. Don't put pas
 | Section | Contents | Read by |
 |---|---|---|
 | 1. Target | Field, roles, level, places, work format | job-search, create-cv |
-| 2. Limits | Minimum pay, hours, what not to offer | job-search, apply |
+| 2. Limits | Minimum pay, hours, what not to offer | job-search, apply, interview-prep |
 | 3. Job boards | Where to search and where replies arrive | job-search, apply, check-status |
 | 4. Search details | Filters and link parameters of a job board | job-search |
 | 5. Skip | Job boards not to use | job-search |
-| 6. Documents | Language, CV length, base CV, style | create-cv |
+| 6. Documents | Language, CV length, base CV, style | create-cv, interview-prep (language) |
 
 Start from the empty [template](search-config.example.md), or look at a filled-in example: [software developer](examples/search-config.software-developer.md) or [nurse](examples/search-config.nurse.md). If you have no job boards yet, `job-search` suggests some for your field and country.
 
@@ -96,6 +98,10 @@ candidate-profile        once, then when something changes
      apply               gives you the full set, you send it
         |
         +--> back to check-status the next day
+                      |
+                      | a company invites you
+                      v
+               interview-prep     facts about the company, questions to ask
 ```
 
 Two shortcuts:
@@ -112,6 +118,7 @@ Two shortcuts:
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | The config, the profile, internet access | New rows in `applications.md`, each with a fit score from 1 to 5 |
 | [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | The profile, a base CV in Canva | A new CV in Canva, a letter in `cover-letters/`, the job post in `job-posts/` |
 | [apply](skills/apply/SKILL.md) | "apply to job 7" | The job, the profile, CV and letter | CV as PDF, letter, link and answers to copy. After you apply, the status `applied` |
+| [interview-prep](skills/interview-prep/SKILL.md) | "prepare me for the interview for job 7" | The job, internet access. Better with the saved post, CV and letter | A one-page cheat sheet in `interview-prep/`: the company, its size and offices, what you sent, questions to ask |
 
 ## Connectors
 
@@ -144,6 +151,7 @@ Claude also needs:
 | `applications.md` | Every application with its status | job-search or import-data creates it, the others update it | No |
 | `job-search-seen.md` | Every job looked at, so the same one isn't offered twice | job-search | No |
 | `job-posts/` | What each vacancy asked for, useful before an interview | create-cv | Empty |
+| `interview-prep/` | One cheat sheet per interview | interview-prep | Empty |
 | `cover-letters/` | One letter per job | create-cv | Empty |
 | `cv/` | CVs exported as PDF | create-cv, apply | Empty |
 | `skills/` | Text of the skills | | Yes |
@@ -160,7 +168,7 @@ Claude also needs:
 | `need manual input` | Claude couldn't finish the documents | Read `Notes` in that row |
 | `applied` | Sent | Wait |
 | `pending` | The company confirmed it has the application | Wait |
-| `interview` | Call, interview or test task | Answer the company |
+| `interview` | Call, interview or test task | Answer the company, then `interview-prep` |
 | `offer` | Offer received | Decide |
 | `rejected`, `withdrawn`, `closed` | Finished | Nothing |
 

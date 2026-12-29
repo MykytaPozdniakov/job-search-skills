@@ -14,6 +14,7 @@ Last updated: <date>
 | [create-cv](skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
 | [apply](skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
 | [check-status](skills/check-status/SKILL.md) | 3. Job boards: where replies can arrive |
+| [interview-prep](skills/interview-prep/SKILL.md) | 2. Limits, 6. Documents: language |
 
 **Related files:** `candidate-profile.md` (who the person is), `applications.md` (jobs found and their status)
 

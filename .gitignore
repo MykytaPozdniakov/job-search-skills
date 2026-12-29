@@ -27,3 +27,7 @@
 !/job-posts/
 /job-posts/*
 !/job-posts/.gitkeep
+
+!/interview-prep/
+/interview-prep/*
+!/interview-prep/.gitkeep
