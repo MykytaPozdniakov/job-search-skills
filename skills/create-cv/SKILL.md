@@ -152,6 +152,8 @@ End with one line: to send the CV to a person rather than through a form, they c
 Read the file again right before writing. In the row for this job:
 - `Documents`: links to the PDF, labelled `CV`, and to the letter, labelled `Letter`. Keep the links that are there
 - `Status`: change `just found` to `cv ready`. Leave any other status as it is
-- `Updated`: today's date
+- `Updated`: today's date, if you changed the status
 
 If the job has no row, add one at the end with the next ID. If the file doesn't exist, create it from the template in the `job-search` skill. Don't change other rows.
+
+When you change a status, add a line to `application-history.md` in the root folder: the date it happened, the ID, the old status, the new one, and where you know it from, here `create-cv`. Only add lines, never edit old ones. If the file doesn't exist, create it with the columns `Date | ID | From | To | Source`. For a row you have just added, leave `From` empty.

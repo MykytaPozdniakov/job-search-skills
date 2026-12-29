@@ -22,6 +22,8 @@ Stop and tell the person if:
 - the job is closed: set the status to `closed`
 - the person already has an active application to the same company: some companies look at only one at a time
 
+**In every step of this skill:** When you change a status, add a line to `application-history.md` in the root folder: the date it happened, the ID, the old status, the new one, and where you know it from, `person` if they told you, otherwise `apply`. Only add lines, never edit old ones. If the file doesn't exist, create it with the columns `Date | ID | From | To | Source`.
+
 Open the full job post. Check that the person can work there: their place, right to work and type of contract. Check it against `Limits` in `search-config.md` as well. If something doesn't fit, say so before going on.
 
 ## Step 2. Prepare the documents
@@ -83,6 +85,6 @@ When the person says they applied, read `applications.md` again right before wri
 | Something is missing or unclear | `need manual input` | What the person has to do |
 | The person decided not to apply | `withdrawn` | Reason, if they gave one |
 
-Set `Updated` to today, or to the date they applied if they name it. Add links in `Documents` if they are missing. Don't set `applied` because the documents are ready or the link was opened: only the person knows.
+Set `Updated` to today, or to the date they applied if they name it, and use the same date in `application-history.md`. If they aren't sure of the date, put `~` before it there. Add links in `Documents` if they are missing. Don't set `applied` because the documents are ready or the link was opened: only the person knows.
 
 If they mention a form question that will come up again, offer to save the answer in the profile's section with answers for application forms.

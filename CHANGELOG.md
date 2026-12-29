@@ -6,6 +6,12 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
+### Added
+- `application-history.md`: every change of status with its date, so that you can see later how long companies took to answer. You don't need to do anything: the file appears by itself. If you change a status by hand, `check-status` adds the change on its next run.
+
+### Fixed
+- `create-cv` and `prettify-cv` no longer change the date in `Updated` when the status stays the same.
+
 ## 0.3.0 - 2026-12-29
 
 ### Added

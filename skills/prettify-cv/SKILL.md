@@ -42,6 +42,6 @@ Extract the text from the PDF and check that the name, phone and email come out.
 
 ## Step 4. Update `applications.md` and show the result
 
-Read the file again right before writing. In the row for this job, add the Canva link and the PDF to `Documents`, both labelled `CV designed`, keep the links that are there, and set `Updated` to today. Don't change the status.
+Read the file again right before writing. In the row for this job, add the Canva link and the PDF to `Documents`, both labelled `CV designed`, and keep the links that are there. Don't change the status or `Updated`, which is the date of the last status change.
 
 Give the person the link, the PDF, what was left out, and one line: use this one when writing to a person, and the simple one for forms.
