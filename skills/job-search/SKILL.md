@@ -159,6 +159,8 @@ If the person changed `Target`, `Limits` or `Gaps that are fine` since the last 
 
 ## Step 4. Check every job
 
+`check-job` uses the same rules for a single job. If you change them here, check that it still agrees.
+
 Open the full post. Don't trust the search card, since location tags are often wrong. Check in this order and stop at the first "no":
 
 1. The job is open and is in neither `applications.md` nor `job-search-seen.md`, unless you are checking it again after a config change. Compare company and position as well as the link: a repost has a new link. If it is a repost, don't add a second row. Note the repost in the existing one, unless the person already said no to it.
@@ -226,6 +228,7 @@ Last updated: <date>
 | import-data | Fills it in from old files |
 | candidate-profile | Creates this file and updates it when preferences change |
 | job-search | Everything |
+| check-job | 1. Target, 2. Limits |
 | create-cv | 1. Target, 6. Documents |
 | prettify-cv | 6. Documents |
 | apply | 2. Limits, 3. Job boards |

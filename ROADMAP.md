@@ -28,7 +28,6 @@ Show what happens to applications over a month or any other period:
 - what works better: which job boards, roles, fit scores and CV versions get replies
 
 What it needs first:
-- **A history of statuses.** The list now keeps only the latest status and its date. If a job goes from `applied` to `interview` to `rejected`, the steps in between are lost, and so is the time between them.
 - **A careful definition of "filtered out automatically".** Employers rarely say so, and it may be less common than people think (see [What we know about ATS](#what-we-know-about-ats)). It can only be estimated, for example from a standard rejection that comes within hours, and has to be shown as an estimate.
 - **Enough applications.** With ten of them, percentages say very little, so the numbers should be shown next to them.
 

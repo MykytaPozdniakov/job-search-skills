@@ -3,7 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Nine Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV, write cover letters, prepare applications, track replies and get ready for interviews.
+Ten Claude skills for the whole job search: build your profile, find and score jobs, check a job someone sent you, tailor your CV, write cover letters, prepare applications, track replies and get ready for interviews.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
@@ -22,7 +22,9 @@ Install the plugin:
 
 In Claude Code: `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`
 
-Then start:
+**Try it without any setup:** paste a job post, or a link to one, and ask `is this job worth it?` Claude asks three short questions and gives a rough answer. With a profile, the answer is more precise.
+
+Then start the search:
 
 1. Say: `help me find a job`. Claude asks for a folder to keep your files in, an old CV if you have one, and what you are looking for. Then it shows you the first jobs. You can stop at any time and say the same thing later to go on.
 2. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy.
@@ -46,6 +48,7 @@ The number is the ID of the job in your list. A company name, job title or link 
 | [import-data](skills/import-data/SKILL.md) | "import my data" | Facts from your old files in the profile, the config and `applications.md` |
 | [candidate-profile](skills/candidate-profile/SKILL.md) | "build my career file" | The profile and the search config |
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | New rows in `applications.md`, each with a fit score from 1 to 5 |
+| [check-job](skills/check-job/SKILL.md) | "is this job worth it?", "a recruiter wrote to me" | A clear answer with the reason, warning signs, and a draft reply to a recruiter |
 | [check-status](skills/check-status/SKILL.md) | "check my applications" | Updated statuses, then new jobs. Can run every day |
 | [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | A simple one-column CV as PDF and Word, a cover letter, the saved job post |
 | [prettify-cv](skills/prettify-cv/SKILL.md) | "make the CV for job 7 look nice" | The same CV with a design, in Canva and as a PDF |

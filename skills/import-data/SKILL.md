@@ -67,6 +67,7 @@ Rules:
 - `candidate-profile.md` or an experience file: match sections by meaning. Move job preferences to the config.
 - `search-config.md`: add missing sections and rows, and keep the person's values.
 - `applications.md`: add missing columns and leave them empty. Never change an ID, a status, a date or a note. If rows have no ID, number them in their current order.
+- `application-history.md`: if an old file shows when a status changed, add a line for each change, oldest first: `Date | ID | From | To | Source`. Do this only for jobs that have no lines there yet, and take only what the file says. Never work out past changes from the current status.
 
 ## Step 4. Show the plan
 

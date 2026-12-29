@@ -17,6 +17,32 @@ This skill only reads mail. It never replies, deletes, archives, labels or marks
 
 If the file can't be reached, for example because the person's computer is off, don't create a second one. Report what you found in your reply and say the statuses are not saved. The next run finds the same messages again, because `Last status check` hasn't moved.
 
+### Bring the history up to date
+
+`application-history.md` in the root folder has one line per change of status. If it doesn't exist, create it:
+
+```markdown
+# Application history
+
+One line per change of status. Add lines at the end and never edit old ones. The current status is in `applications.md`.
+
+| Date | ID | From | To | Source |
+|---|---|---|---|---|
+```
+
+People also change statuses by hand. So before looking for replies, compare every row of `applications.md`, finished ones too, with the last line for its ID:
+
+| What you see | Add |
+|---|---|
+| The status is the same as `To` in the last line | Nothing |
+| The status is different | One line: from the last `To` to the current status |
+| No line for this ID, and the status isn't `just found` | One line with `From` empty |
+| No line for this ID, and the status is `just found` | Nothing |
+
+The source is `person` and the date is the one in `Updated`. If `Updated` is empty or not later than the last line for this ID, it wasn't changed with the status: use today's date with `~` before it, which means "about".
+
+Add one line per job at most, and don't make up the steps in between.
+
 ## Step 2. Choose what to look for
 
 Take every row except those with the status `rejected`, `withdrawn` or `closed`. Include `just found`, `cv ready` and `need manual input`: the person may have applied by hand.
@@ -49,11 +75,13 @@ Go by the newest message for each job:
 | The vacancy is closed or on hold, with no decision about the person | `closed` |
 | Unclear, or a question to the person | Don't change it. Show it in your reply |
 
-Read the file again right before writing. For each changed row, set `Status` and `Updated`, and add one phrase to `Notes`: date, source and point, for example `28 Dec, email: application received`. Keep existing notes, and don't copy email text into the file.
+Read the file again right before writing. For each changed row, set `Status`, set `Updated` to the date of the message, and add one phrase to `Notes`: date, source and point, for example `28 Dec, email: application received`. Keep existing notes, and don't copy email text into the file.
 
 - Don't move a job backwards: an automatic "we received your application" doesn't replace `interview`.
 - If the person set a status by hand and an older message disagrees, keep theirs.
 - No reply is not a rejection. Leave the status as it is.
+
+When you change a status, add a line to `application-history.md` in the root folder: the date it happened, the ID, the old status, the new one, and where you know it from: `email` or `job board`. Only add lines, never edit old ones. If the file doesn't exist, create it with the columns `Date | ID | From | To | Source`. The date here is also the date of the message, not today's. If several messages show steps that aren't in the history yet, such as a confirmation and then an invitation, add a line for each, oldest first.
 
 Then set `Last status check` to today, but only if the mail search worked.
 
