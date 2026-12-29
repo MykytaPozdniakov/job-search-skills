@@ -30,6 +30,7 @@ Example with a made-up person. Job boards change, so check them before use.
 | Work format: on-site, hybrid, remote | On-site |
 | Where the job can be: cities, countries, regions | Leeds and Bradford, up to 45 minutes by public transport |
 | Nice to have | Paid specialist training |
+| Gaps that are fine: how many missing requirements, and which kind | Up to 2, such as a records system or experience in one ward type. Never the nursing licence |
 
 **Target companies:** Leeds Teaching Hospitals NHS Trust
 

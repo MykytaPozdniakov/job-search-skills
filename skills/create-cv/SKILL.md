@@ -45,7 +45,7 @@ Give each main requirement one of three marks:
 |---|---|---|
 | Strong | The profile shows the person did this | Put it high in the CV, with the evidence |
 | Partial | Something close, or little depth | Describe what was actually done |
-| Missing | Not in the profile | Leave it out of the CV. Tell the person |
+| Missing | Not in the profile | Leave it out of the CV. Tell the person. If it can be learned on the job, it is no reason to stop: the letter can name the closest experience, without claiming the skill |
 
 If a must-have is missing, ask about it once: the person may have the experience and never have written it down. If they confirm it, use it and offer to add it to the profile.
 

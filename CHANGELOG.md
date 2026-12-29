@@ -17,11 +17,15 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ### Changed
 - `apply` no longer fills in forms or sends applications. It gives you the CV, the letter, the link and answers to copy, and records the application after you say you sent it. Claude in Chrome isn't needed any more.
+- `job-search` no longer rejects a job because of one or two requirements that can be learned on the job. It rules out only what is core or fixed, and names the gaps. The number of gaps is set in the search config.
+- `job-search` reads the whole list on a job board, not only the first page, and checks rejected jobs again when you change what you are looking for.
+- `import-data` points out other notes that repeat a fact that has changed.
 - `candidate-profile` runs `import-data` first when there are old files to read.
 - The search config lists `import-data` among the skills that use it.
 
 ### What you need to do
 - Save the new `import-data` skill in Claude, and save `candidate-profile`, `job-search`, `create-cv` and `apply` again.
+- Optional: add the row `Gaps that are fine` to section 1 of `search-config.md`. Without it, 2 gaps are allowed.
 - Optional: add Telegram channels to `Job boards` in `search-config.md`.
 - Optional: put old CVs and notes in `import/` and ask `import my data`.
 

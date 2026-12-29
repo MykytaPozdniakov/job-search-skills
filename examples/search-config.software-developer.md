@@ -30,6 +30,7 @@ Example with a made-up person. Job boards change, so check them before use.
 | Work format: on-site, hybrid, remote | Remote |
 | Where the job can be: cities, countries, regions | Any country that hires from Poland |
 | Nice to have | Cloud, messaging, product company |
+| Gaps that are fine: how many missing requirements, and which kind | Up to 2, such as a framework, a cloud service or an industry |
 
 **Target companies:** none yet
 

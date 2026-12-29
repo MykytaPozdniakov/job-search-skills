@@ -30,6 +30,7 @@ Last updated: <date>
 | Work format: on-site, hybrid, remote | |
 | Where the job can be: cities, countries, regions | |
 | Nice to have | |
+| Gaps that are fine: how many missing requirements, and which kind | Up to 2 that can be learned on the job |
 
 **Target companies:** <companies the person wants to join>
 

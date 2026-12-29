@@ -86,6 +86,7 @@ Ask for a "yes". Contradictions can wait: import the rest, keep the current valu
 3. Create a missing file from its template.
 4. Add the approved facts. Change only what the plan named.
 5. In the profile's `Sources` line, add the files used and their dates.
+6. If other notes in the root folder repeat a fact that has now changed, such as an old answer for application forms, tell the person and offer to correct them. Other skills read those notes too.
 
 Leave the sources where they are. Don't delete, rename or edit them.
 
