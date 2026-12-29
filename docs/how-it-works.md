@@ -97,6 +97,7 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 | `search-config.md` | What to look for and where | import-data, candidate-profile, job-search, you | Only the template |
 | `candidate-profile.md` | Full experience, private. Never send it to employers | import-data, candidate-profile | No |
 | `applications.md` | Every application with its status | job-search or import-data creates it, the others update it | No |
+| `application-history.md` | Every change of status with its date. Lines are only added | create-cv, apply, check-status, interview-prep, import-data | No |
 | `job-search-seen.md` | Every job looked at, so the same one isn't offered twice | job-search | No |
 | `job-posts/` | What each vacancy asked for, useful before an interview | create-cv | Empty |
 | `interview-prep/` | One cheat sheet per interview | interview-prep | Empty |
@@ -123,4 +124,4 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 | `offer` | Offer received | Decide |
 | `rejected`, `withdrawn`, `closed` | Finished | Nothing |
 
-You can edit `applications.md` and `search-config.md` by hand. Keep the headings, column names, statuses and IDs as they are, because the skills rely on them.
+You can edit `applications.md` and `search-config.md` by hand. Keep the headings, column names, statuses and IDs as they are, because the skills rely on them. If you change a status by hand, `check-status` adds it to `application-history.md` on its next run.

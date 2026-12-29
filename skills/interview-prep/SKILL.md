@@ -111,6 +111,8 @@ Read the saved file. Find each fact in its source and each line about the person
 
 Read the file again right before writing. In `Documents`, add a link to the sheet and keep the links that are there. Don't change the status: preparing isn't the same as being invited. If the person says they were invited, set `interview` and today's date in `Updated`.
 
+When you change a status, add a line to `application-history.md` in the root folder: the date it happened, the ID, the old status, the new one, and where you know it from, here `person`. Only add lines, never edit old ones. If the file doesn't exist, create it with the columns `Date | ID | From | To | Source`. The date is the day of the invitation, not of the interview. If the person doesn't remember it, use today's with `~` before it.
+
 ## Step 6. Show the result
 
 Give the person the link to the sheet, the two or three facts most worth remembering, and anything that could change their mind about the job, such as layoffs or hours outside their limits. Say what you couldn't confirm.
