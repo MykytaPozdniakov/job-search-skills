@@ -1,13 +1,33 @@
+<p align="center">
+  <img src="docs/images/banner.svg" alt="Everyone sells shovels. These are free. Job search skills for Claude." width="100%">
+</p>
+
 # Job search skills for Claude
+
+**Find jobs, check them, tailor your CV and get ready for interviews. For any profession.**
+
+[Quick start](#quick-start) · [The skills](#the-skills) · [Examples](examples/) · [How it works](docs/how-it-works.md) · [Discussions](https://github.com/MykytaPozdniakov/job-search-skills/discussions)
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Ten Claude skills for the whole job search: build your profile, find and score jobs, check a job someone sent you, tailor your CV, write cover letters, prepare applications, track replies and get ready for interviews.
+- **Free and open.** No paid version. You only need Claude.
+- **Your files stay in your folder.** Your profile, CVs and letters are never part of this repository.
+- **You send everything yourself.** Claude prepares the application, you check it.
+- **Any profession.** Job titles, countries and job boards are in one file, `search-config.md`, which you can change.
 
-They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
+## What you get
 
-Your profile, CVs, letters and applications stay in your own folder. This repository holds only the guide, the skills and examples, and `.gitignore` keeps personal files out of it.
+A pastry chef pastes a job post and asks: `is this job worth it?`
+
+> **Hotel Larkspur Quay, Head Pastry Chef: apply, but**<br>
+> You can do the pastry side of this job. You have never led a team, and here you would run three people, so be ready to talk about that.
+>
+> - **Fits:** five years as the only pastry chef in a restaurant; your own dessert menu, renewed four times a year; food cost at 24%, and they ask for under 28%
+> - **Missing:** leading a team, though you have trained two interns; events for up to 200 guests, which they call a plus
+> - **Not said in the post:** pay and working hours. Ask when the shift starts: breakfast pastries can mean night work, which you ruled out
+
+The job and the candidate are invented.
 
 ## Quick start
 
