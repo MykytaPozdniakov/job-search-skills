@@ -6,6 +6,10 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.2.0 - 2026-12-29
+
 ### Added
 - `import-data` skill: takes facts from old CVs, notes and files from earlier versions, and puts them in the profile, the search config and the applications list. It shows a plan first and never changes the old files.
 - `import/` folder for those files. Its contents stay on your computer.
