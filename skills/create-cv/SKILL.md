@@ -52,6 +52,9 @@ If a must-have is missing, ask about it once: the person may have the experience
 Rules for every line in both documents:
 - Every fact comes from the profile or from the person. Never add a skill because the post asks for it.
 - Skip anything marked `[assumed]` or `[fill in]` unless the person confirms it.
+- Where the profile has a result, write it as what the person did, what changed and how: "Cut delivery time by 18% by moving 12 routes to a new schedule". Use a number only if it is in the profile or the person gives it.
+- If an important bullet has no result, ask about it once, together with the other questions. No answer means the bullet stays without a number. Never estimate one.
+- Don't force every bullet into this form. Duties that matter for the job can stay plain.
 - Keep "integrated", "contributed to" and "led" as the profile has them. Don't raise the person's role.
 - Follow confidentiality notes. Use the safe wording for clients and products.
 - Use the post's own term only when it means the same thing as the experience in the profile.
