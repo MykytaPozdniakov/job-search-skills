@@ -27,13 +27,27 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 
 ## Making a change
 
-1. Fork the repository and create a branch from `develop`. `main` is the stable version and gets changes only from `develop`.
+1. Fork the repository and create a branch from `develop`. `main` is the stable version and gets changes only from `develop`, after a full run of the skills.
 2. Make one change per pull request.
 3. Try it: save the changed skill in Claude and run it on made-up data.
 4. Add a line under "Unreleased" in [CHANGELOG.md](CHANGELOG.md). If people have to do something after updating, say so under "What you need to do".
 5. Open a pull request into `develop` and say what you ran and what happened.
 
 `.gitignore` ignores everything that isn't on its list, so that personal files can't be committed by accident. If you add a new file or folder at the top level, add it there too.
+
+## Where things are written
+
+| Place | Answers |
+|---|---|
+| `README.md` | What this is, whether it suits me, how to start |
+| `docs/` | How to set it up, and what is where |
+| `skills/*/SKILL.md` | How Claude does it |
+| `ROADMAP.md` | What doesn't exist yet |
+| `CHANGELOG.md` | What has changed |
+
+- **Write each fact in one place** and link to it from the others.
+- **If the setup of a feature changes, change its page in the same pull request.**
+- **Add a page in `docs/features/` together with the feature,** not before. A feature needs one if it needs a new connector, account or access, if its setup takes more than three steps, or if it changes what data Claude sees or where it goes. Use the headings of the pages that are there. Under "What Claude can see and change", write only what the skill says.
 
 ## Rules for skills
 
