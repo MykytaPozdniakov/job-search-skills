@@ -15,6 +15,7 @@ body:
         - import-data
         - candidate-profile
         - job-search
+        - check-job
         - create-cv
         - prettify-cv
         - apply
