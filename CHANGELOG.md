@@ -6,6 +6,8 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-29
+
 ### Added
 - `start-job-search`: a new skill for the first run. Say `help me find a job`, and Claude leads you to the first list of jobs, or to the next step if you have already started.
 - The skills can be installed as a plugin, from one link and without saving them one by one. New versions can arrive by themselves.
