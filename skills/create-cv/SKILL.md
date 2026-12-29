@@ -13,7 +13,7 @@ Write documents in the language set in `search-config.md`, section 6. If it isn'
 
 ## Step 1. Check what you need
 
-- **Search config.** `search-config.md` in the person's root folder: section 1 for the target roles, section 6 for language, length, base CV and style. The base CV can be in any format: take the job titles, employers and dates from it, not the layout. If there is none, go on without it and use the defaults below.
+- **Search config.** `search-config.md` in the person's root folder: section 1 for the target roles, section 6 for language, length, base CV, style and CV customs by market. The base CV can be in any format: take the job titles, employers and dates from it, not the layout. If there is none, go on without it and use the defaults below.
 - **Candidate profile.** `candidate-profile.md`, or an older file such as `Experience - full source.md`, in the person's root folder. If there is none, suggest the `candidate-profile` skill first. Don't build a CV from an old CV alone.
 
 ## Step 2. Find the job
@@ -33,6 +33,10 @@ Write down for yourself:
 - the exact terms the post uses for them
 - what the company does and what this role is for
 - anything it asks applicants to include, such as salary, a start date or an answer to a question
+
+Find the market too: the country of the employer that will read the CV, not the country where the person lives. If an agency hires for a client abroad, or the post doesn't make the country clear, ask. Then look for its row in `CV customs by market` in `search-config.md`, section 6.
+
+If there is no row, look for an official source: a national employment service, a government page or EURES. Blogs and CV builders don't count, because they often disagree with the official advice. Offer to add a row with the link and today's date, and write only what the source says. If the source says nothing about a point, write "not stated". If there is no official source, use the defaults in step 4 and say so.
 
 ## Step 3. Match it to the profile
 
@@ -75,7 +79,11 @@ Order, with headings in the language of the document:
 
 Use the usual names for headings, such as "Work experience", "Skills" and "Education". Write job titles in full: "Senior", not "Sr.". Use one date format everywhere.
 
-Leave out the photo, icons, skill bars, date of birth and marital status.
+Leave out the photo, icons, skill bars, date of birth and marital status. The market's row can change two things here:
+- **Date of birth:** add it to the contacts only if it is customary in that market and the person agrees. If the row says to leave it out or doesn't say, leave it out.
+- **Consent to data processing** or another line named in `Also`: put it at the end, in the language of the CV, with the wording from the official source or from the job post.
+
+A photo never goes into this version, whatever the market, because it is made to be read by software.
 
 Then make a Word file from it, and a PDF from the Word file, in the same folder. Name both `CV <Name> - <Position>`, because a recruiter sees the name.
 
@@ -84,7 +92,7 @@ Then make a Word file from it, and a PDF from the Word file, in the same folder.
 - Don't push dates to the right edge with a tab or spaces. It looks neat, but some programs then read the dates apart from their jobs.
 - Type bullets as the character "•" or "-". Some list styles save a symbol that turns into garbage when the text is extracted.
 - The paper size of the employer's country, usually A4 and in some countries Letter. Set it yourself: tools often default to Letter.
-- Keep to the length in the config, otherwise 2 pages at most. Cut weaker bullets rather than shrinking the font.
+- Length: what the job post asks for, then `CV length` in the config, then `Pages` in the market's row, otherwise 2 pages at most. Cut weaker bullets rather than shrinking the font.
 
 If files can't be made here, keep `cv.md`, say so, and set `need manual input` in step 8.
 
@@ -130,6 +138,7 @@ Read `cv.md` and the letter as they were saved, not from memory. List every numb
 Give the person:
 - links to the PDF, the Word file and the letter
 - the result of the reading check in one line
+- the market, the customs used and their source, if a row was used or is missing
 - how the job matches: strong, partial and missing, in a few lines
 - what was put first or left out for this job
 - anything they should check or decide, such as a gap or a salary figure

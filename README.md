@@ -67,9 +67,11 @@ You can run it again after adding files: only new facts are added. Don't put pas
 | 3. Job boards | Where to search and where replies arrive | job-search, apply, check-status |
 | 4. Search details | Filters and link parameters of a job board | job-search |
 | 5. Skip | Job boards not to use | job-search |
-| 6. Documents | Language, CV length, base CV, Canva design, style | create-cv, prettify-cv, interview-prep (language) |
+| 6. Documents | Language, CV length, base CV, Canva design, style, CV customs by market | create-cv, prettify-cv, interview-prep (language) |
 
 Start from the empty [template](search-config.example.md), or look at a filled-in example: [software developer](examples/search-config.software-developer.md) or [nurse](examples/search-config.nurse.md). If you have no job boards yet, `job-search` suggests some for your field and country.
+
+**CV customs** differ from country to country: photo, date of birth, length, consent to data processing. Copy the rows you need from [CV customs by market](examples/cv-markets.md) into section 6. Every row there has an official source.
 
 **Telegram channels** that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. Claude reads only the public channels you list, through their web page: no Telegram account, no access to your chats, nothing can be sent. Private channels and groups don't work this way. The [software developer example](examples/search-config.software-developer.md) lists 12 channels with jobs in Ukraine, abroad and remote.
 
@@ -159,7 +161,7 @@ Claude also needs:
 | `cover-letters/` | One letter per job | create-cv | Empty |
 | `cv/` | One folder per job: `cv.md` with the text, the simple CV as PDF and Word, the designed PDF | create-cv, prettify-cv | Empty |
 | `skills/` | Text of the skills | | Yes |
-| `examples/` | Filled-in configs for made-up people | | Yes |
+| `examples/` | Filled-in configs for made-up people, CV customs by market | | Yes |
 | `CHANGELOG.md` | What changed in each version | | Yes |
 | `CONTRIBUTING.md`, `.github/` | How to help, forms for issues and pull requests | | Yes |
 

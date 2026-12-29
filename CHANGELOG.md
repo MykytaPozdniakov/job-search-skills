@@ -10,7 +10,8 @@ Version numbers: the first number changes when your files need updating, the sec
 - `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
 - `prettify-cv`: a new skill that makes a designed version of a CV in Canva, for sending to a person.
 - `create-cv` checks the finished PDF: it extracts the text and compares it with the CV.
-- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets, search analytics and CV rules by country.
+- CV customs by market: an optional table in section 6 of `search-config.md` for photo, date of birth, length and consent. `create-cv` and `prettify-cv` follow it. Rows for six countries, each with an official source, are in `examples/cv-markets.md`.
+- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets and search analytics.
 
 ### Changed
 - `create-cv` makes a simple one-column CV as PDF and Word and doesn't need Canva any more. Each job gets its own folder in `cv/`, with the text in `cv.md`.
@@ -21,6 +22,7 @@ Version numbers: the first number changes when your files need updating, the sec
 ### What you need to do
 - Save `interview-prep` and `prettify-cv` in Claude, and save `check-status`, `job-search`, `create-cv` and `apply` again.
 - If you use a design in Canva, add the row `Canva design for each kind of role` to section 6 of `search-config.md` and move the link there. Until you do, `prettify-cv` takes the link from `Base CV for each kind of role`.
+- Optional: add the table `CV customs by market` to section 6 of `search-config.md` and copy the rows for the countries where you apply.
 - Older applications with only a Canva link keep working.
 
 ## 0.2.0 - 2026-12-29
