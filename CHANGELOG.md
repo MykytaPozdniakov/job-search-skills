@@ -12,9 +12,10 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ### Changed
 - `check-status` offers `interview-prep` when a company invites you.
+- `create-cv` writes achievements as what you did, what changed and how. It uses a number only if it is in your profile or you give it.
 
 ### What you need to do
-- Save `interview-prep` in Claude, and save `check-status` and `job-search` again.
+- Save `interview-prep` in Claude, and save `check-status`, `job-search` and `create-cv` again.
 
 ## 0.2.0 - 2026-12-29
 
