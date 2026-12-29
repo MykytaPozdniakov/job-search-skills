@@ -227,6 +227,7 @@ Last updated: <date>
 | candidate-profile | Creates this file and updates it when preferences change |
 | job-search | Everything |
 | create-cv | 1. Target, 6. Documents |
+| prettify-cv | 6. Documents |
 | apply | 2. Limits, 3. Job boards |
 | check-status | 3. Job boards: where replies can arrive |
 | interview-prep | 2. Limits, 6. Documents: language |
@@ -284,5 +285,6 @@ Job boards and services not to use, with the reason.
 | Language | |
 | CV length | |
 | Base CV for each kind of role | |
+| Canva design for each kind of role | |
 | Style notes | |
 ````

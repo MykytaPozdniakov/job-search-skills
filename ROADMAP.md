@@ -32,16 +32,6 @@ What it needs first:
 - **A careful definition of "filtered out automatically".** Employers rarely say so, and it may be less common than people think (see [What we know about ATS](#what-we-know-about-ats)). It can only be estimated, for example from a standard rejection that comes within hours, and has to be shown as an estimate.
 - **Enough applications.** With ten of them, percentages say very little, so the numbers should be shown next to them.
 
-### CVs that software can read
-
-`create-cv` checks how the CV looks. It should also check what an applicant tracking system (ATS) gets out of the finished PDF:
-- Extract the text and compare it with the CV: name and contacts, order of sections, and each job title next to its own company, dates and bullets.
-- Extract it in more than one way, because programs read the same file differently. In our first try, a two-column CV came out in order with one method. With another, the contacts came before the name and two jobs were mixed together.
-- Warn about what parsers have trouble with: columns, tables, graphics, contacts in the page header or a text box, shortened job titles such as "Sr.", links with no visible address.
-- Offer a simple one-column version for application forms, and keep the designed one for sending to people.
-
-Not planned: a separate CV for each ATS. A simple layout solves the main problems, and applicants often can't tell which system a company uses.
-
 ### CVs for different countries
 
 Customs differ: photo, date of birth, length, consent to data processing. The idea is a `Market` field in the search config, with the rules for each country in a separate file.
@@ -50,10 +40,6 @@ Customs differ: photo, date of birth, length, consent to data processing. The id
 - Every rule needs an official source, such as a national employment service, and the date it was checked. Blogs disagree with them. For example, blogs often call a photo optional in Germany, while the [German employment agency](https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/iss-en/issue-01-2026/application-cv) says it isn't mandatory but most employers still expect one. It also lists the date of birth, and two pages at most.
 - To check first: the US, the UK, Germany, the Netherlands, Poland and Ukraine.
 
-### Results with numbers
-
-Write achievements as "did X, measured by Y, by doing Z", but only when the number is in the profile. If it isn't, `create-cv` asks or leaves it out. It never makes one up.
-
 ## Ideas for later
 
 - **Interview notes.** Write down what was asked and what went badly, and use it to improve the profile and the next `interview-prep` sheet.
@@ -61,6 +47,7 @@ Write achievements as "did X, measured by Y, by doing Z", but only when the numb
 - **Learning from the results.** Use the analytics to suggest changes to the search config, for example dropping a job board that never brings replies.
 - **Skill gaps.** Collect the requirements that are missing most often in suitable jobs, to show what is worth learning next.
 - **Comparing offers.** Put pay, taxes, hours, contract and risks of several offers side by side.
+- **Trying the simple CV on real systems.** The PDF is checked by extracting its text. Nobody has yet compared how different applicant tracking systems fill in their fields from it.
 - **More example configs** for other professions and countries.
 
 ## Not planned
@@ -71,7 +58,7 @@ Write achievements as "did X, measured by Y, by doing Z", but only when the numb
 
 ## What we know about ATS
 
-Notes behind the ideas above, checked on 2026-12-29.
+Notes behind `create-cv` and the ideas above, checked on 2026-12-29.
 
 - **"75% of CVs are rejected by a robot" has no known source.** In [interviews with 25 US recruiters](https://enhancv.com/blog/does-ats-reject-resumes/), 23 said their system doesn't reject CVs by itself for content or format. The sample is small, and the author, Enhancv, sells a CV builder.
 - **Questions in the form are what filters people out:** right to work, licences, location, minimum education. `apply` should keep treating those answers as the most important part.

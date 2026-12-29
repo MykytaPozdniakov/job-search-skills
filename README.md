@@ -3,7 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Seven Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, prepare applications, track replies and get ready for interviews.
+Eight Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV, give it a design in Canva, write cover letters, prepare applications, track replies and get ready for interviews.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
@@ -16,7 +16,8 @@ The repository holds only the guide, the skills and examples. Your config, profi
 3. Ask Claude: `build my career file`. It asks about whatever is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
 4. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
 5. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy. You send the application yourself, then say `I applied to job 7`.
-6. Invited to an interview? Ask: `prepare me for the interview for job 7`.
+6. Writing to a recruiter directly? Say `make the CV for job 7 look nice` for a designed version.
+7. Invited to an interview? Ask: `prepare me for the interview for job 7`.
 
 The number is the ID from `applications.md`. A company name, job title or link works too.
 
@@ -49,8 +50,8 @@ You can run it again after adding files: only new facts are added. Don't put pas
         |                            |
         +-------------+--------------+
                       |
-      job-search, create-cv, apply, check-status,
-                interview-prep
+  job-search, create-cv, prettify-cv, apply,
+         check-status, interview-prep
                       |
                       v
                applications.md
@@ -66,7 +67,7 @@ You can run it again after adding files: only new facts are added. Don't put pas
 | 3. Job boards | Where to search and where replies arrive | job-search, apply, check-status |
 | 4. Search details | Filters and link parameters of a job board | job-search |
 | 5. Skip | Job boards not to use | job-search |
-| 6. Documents | Language, CV length, base CV, style | create-cv, interview-prep (language) |
+| 6. Documents | Language, CV length, base CV, Canva design, style | create-cv, prettify-cv, interview-prep (language) |
 
 Start from the empty [template](search-config.example.md), or look at a filled-in example: [software developer](examples/search-config.software-developer.md) or [nurse](examples/search-config.nurse.md). If you have no job boards yet, `job-search` suggests some for your field and country.
 
@@ -91,7 +92,9 @@ candidate-profile        once, then when something changes
         |
         | you choose a job
         v
-   create-cv             tailored CV and cover letter
+   create-cv             simple CV for forms, and a cover letter
+        |
+        +--> prettify-cv         optional: a designed CV to send to a person
         |
         | you review them
         v
@@ -116,8 +119,9 @@ Two shortcuts:
 | [candidate-profile](skills/candidate-profile/SKILL.md) | "build my career file" | Your answers, old CVs if you have them | The profile and the search config |
 | [check-status](skills/check-status/SKILL.md) | "check my applications" | `applications.md`, email | Updated statuses, then new jobs |
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | The config, the profile, internet access | New rows in `applications.md`, each with a fit score from 1 to 5 |
-| [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | The profile, a base CV in Canva | A new CV in Canva, a letter in `cover-letters/`, the job post in `job-posts/` |
-| [apply](skills/apply/SKILL.md) | "apply to job 7" | The job, the profile, CV and letter | CV as PDF, letter, link and answers to copy. After you apply, the status `applied` |
+| [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | The profile, the job post | A simple one-column CV as PDF and Word in `cv/`, a letter in `cover-letters/`, the job post in `job-posts/` |
+| [prettify-cv](skills/prettify-cv/SKILL.md) | "make the CV for job 7 look nice" | The CV from create-cv, a CV design in Canva | The same CV with a design, in Canva and as a PDF |
+| [apply](skills/apply/SKILL.md) | "apply to job 7" | The job, the profile, CV and letter | The right CV for where it goes, letter, link and answers to copy. After you apply, the status `applied` |
 | [interview-prep](skills/interview-prep/SKILL.md) | "prepare me for the interview for job 7" | The job, internet access. Better with the saved post, CV and letter | A one-page cheat sheet in `interview-prep/`: the company, its size and offices, what you sent, questions to ask |
 
 ## Connectors
@@ -125,19 +129,19 @@ Two shortcuts:
 | Connector | Used by | What for | Without it |
 |---|---|---|---|
 | Email, such as Gmail | check-status | Finding replies | Only job board messages are checked |
-| Canva | create-cv, apply | Copying and editing the CV, exporting a PDF | No tailored CV. The letter can still be written |
+| Canva, optional | prettify-cv | Copying and editing a CV design, exporting a PDF | No designed version. The simple CV still works |
 | A job board, if it has one | job-search, check-status | Searching, reading messages | The job board's website is used, if it opens |
 
 Claude also needs:
 - **Access to your job search folder.** The computer has to be on, with the Claude desktop app running.
-- **Network access to your job boards.** In a cloud session their hosts must be allowed, `t.me` for Telegram channels, and `export-download.canva.com` for PDFs.
+- **Network access to your job boards.** In a cloud session their hosts must be allowed, `t.me` for Telegram channels, and `export-download.canva.com` for PDFs from Canva.
 
 ## Setup
 
 1. Create a folder for your job search and give Claude access to it.
 2. Save each skill in Claude: ask Claude to show the file from `skills/` as a skill card, or upload it in Claude's skill settings. Changing a file later doesn't change the saved skill, so save it again.
-3. Connect email and Canva in Claude's connector settings, and a job board if it has a connector.
-4. Have at least one CV in Canva. `create-cv` copies it and never edits the original.
+3. Connect email in Claude's connector settings, and a job board if it has a connector.
+4. Optional, for designed CVs: connect Canva and have at least one CV there. `prettify-cv` copies it and never edits the original.
 5. Put old CVs and notes in `import/`, if you have any, and ask: `import my data`.
 6. Build the rest of the profile and the config: `build my career file`.
 
@@ -153,7 +157,7 @@ Claude also needs:
 | `job-posts/` | What each vacancy asked for, useful before an interview | create-cv | Empty |
 | `interview-prep/` | One cheat sheet per interview | interview-prep | Empty |
 | `cover-letters/` | One letter per job | create-cv | Empty |
-| `cv/` | CVs exported as PDF | create-cv, apply | Empty |
+| `cv/` | One folder per job: `cv.md` with the text, the simple CV as PDF and Word, the designed PDF | create-cv, prettify-cv | Empty |
 | `skills/` | Text of the skills | | Yes |
 | `examples/` | Filled-in configs for made-up people | | Yes |
 | `CHANGELOG.md` | What changed in each version | | Yes |
@@ -173,6 +177,15 @@ Claude also needs:
 | `rejected`, `withdrawn`, `closed` | Finished | Nothing |
 
 You can edit `applications.md` and `search-config.md` by hand. Keep the headings, column names, statuses and IDs as they are, because the skills rely on them.
+
+## Two versions of a CV
+
+| Version | Made by | Use it for |
+|---|---|---|
+| Simple: one column, no graphics | create-cv | Application forms, job boards, addresses such as jobs@ |
+| Designed, in Canva | prettify-cv | Writing to a named person, showing it at an interview |
+
+Software that reads CVs can mix up columns and miss contacts in graphics, so the simple one is the default. Both have the same facts, because both are made from `cv.md`. To correct something, ask Claude to change it there, and it makes the files again.
 
 ## What Claude won't do
 
@@ -218,6 +231,8 @@ The idea is to send in a CV that should pass. Take an employee who already does 
 | It isn't there at all | The form, integrations, duplicate detection, spam filters |
 
 To narrow down the cause, send the employee's original CV as well. If only the tailored one gets through, the filters may depend too much on exact wording, and good candidates could be lost the same way.
+
+To test how the ATS reads layouts, send the simple and the designed version of the same CV and compare the fields it fills in. The text is the same, so a difference comes from the layout.
 
 One test shows that something is wrong, not how often it happens, so try several vacancies before changing the setup. Test only your own company's ATS, and delete the test applications and the employee's data afterwards.
 

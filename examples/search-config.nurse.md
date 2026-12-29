@@ -12,6 +12,7 @@ Example with a made-up person. Job boards change, so check them before use.
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](../skills/job-search/SKILL.md) | Everything |
 | [create-cv](../skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
+| [prettify-cv](../skills/prettify-cv/SKILL.md) | 6. Documents |
 | [apply](../skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
 | [check-status](../skills/check-status/SKILL.md) | 3. Job boards: where replies can arrive |
 | [interview-prep](../skills/interview-prep/SKILL.md) | 2. Limits, 6. Documents: language |
@@ -71,5 +72,6 @@ Searched from top to bottom.
 |---|---|
 | Language | English |
 | CV length | Two pages |
-| Base CV for each kind of role | Hospital roles: link to the Canva design |
+| Base CV for each kind of role | Hospital roles: `import/hospital-cv.docx` |
+| Canva design for each kind of role | Hospital roles: link to the Canva design |
 | Style notes | Name the registration and the ward type near the top |
