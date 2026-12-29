@@ -66,6 +66,10 @@ Ask only for what the old CV didn't answer, and save the answers as you go, so t
 
 Explain once, in three or four sentences: what the list is, how to choose a job, that Claude prepares the documents and the person sends them.
 
+Keep the message short: the jobs, then one question, which of them to prepare first. Other things you noticed, such as a mistake in an old CV or advice about a job board, are too much for a first list. Say in one sentence that there is something to fix before applying, and bring up each point when it matters: a mistake in the CV before you make the CV.
+
+Name the limits the search used, such as the minimum pay and the places, and ask if they are right when the person didn't say them in this conversation. An old file or a job board profile may be out of date.
+
 Offer extras only when they become useful, one at a time:
 - email, after the first application is sent, so that Claude can find replies
 - Canva, when the person wants a nicer CV to send to someone directly

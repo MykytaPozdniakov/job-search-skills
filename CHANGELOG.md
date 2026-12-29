@@ -16,6 +16,7 @@ Version numbers: the first number changes when your files need updating, the sec
 - `ROADMAP.md`: ideas for what could come next, starting with Google Sheets and search analytics.
 
 ### Changed
+- `job-search` rules out jobs that accept applications only from countries where you aren't.
 - The guide is split up: the README is short, and setup, files, statuses and optional features have their own pages in `docs/`.
 - `create-cv` makes a simple one-column CV as PDF and Word and doesn't need Canva any more. Each job gets its own folder in `cv/`, with the text in `cv.md`.
 - `apply` chooses the CV by where it goes: the simple one for forms, the designed one for a named person. It records which was sent.
