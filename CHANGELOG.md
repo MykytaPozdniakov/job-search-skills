@@ -6,6 +6,8 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
+## 0.4.0 - 2026-12-29
+
 ### Added
 - `check-job`: a new skill that says whether one job is worth applying to, and why. Paste a link, the text or a recruiter's message. It works before you set anything up, points out signs of fraud, and drafts a reply to a recruiter for you to send.
 - `application-history.md`: every change of status with its date, so that you can see later how long companies took to answer. You don't need to do anything: the file appears by itself. If you change a status by hand, `check-status` adds the change on its next run.
