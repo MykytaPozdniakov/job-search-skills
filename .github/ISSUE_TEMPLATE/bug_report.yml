@@ -11,12 +11,15 @@ body:
     attributes:
       label: Which skill?
       options:
+        - start-job-search
         - import-data
         - candidate-profile
         - job-search
         - create-cv
+        - prettify-cv
         - apply
         - check-status
+        - interview-prep
         - The guide or an example
         - Not sure
     validations:
