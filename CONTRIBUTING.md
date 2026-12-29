@@ -1,0 +1,52 @@
+# Contributing
+
+Thanks for helping. You don't need to be a developer: the skills are plain Markdown, and a clear report of what went wrong is as useful as a fix.
+
+## Keep personal data out
+
+This repository is public, and so are issues, discussions and pull requests. Before you post, remove names, emails, phone numbers, links to your CV, pay and the names of companies you applied to. Use made-up details instead. The same goes for screenshots and copied chat text.
+
+## Where to write
+
+| You want to | Go to |
+|---|---|
+| Report something that doesn't work | [Bug report](https://github.com/MykytaPozdniakov/job-search-skills/issues/new?template=bug_report.yml) |
+| Suggest a new skill or a change | [Feature request](https://github.com/MykytaPozdniakov/job-search-skills/issues/new?template=feature_request.yml) |
+| Ask a question or show how you use the skills | [Discussions](https://github.com/MykytaPozdniakov/job-search-skills/discussions) |
+
+Look through the open issues first. If yours is already there, add your details to it.
+
+## What helps most
+
+- An example search config for another profession or country, like the ones in [examples/](examples/).
+- A fix for a step that Claude misreads or skips.
+- Clearer wording in the guide.
+- Reports from a full run: which skills you ran, in what order, and where they stopped.
+
+For a small fix, open a pull request right away. For a new skill, or a change to file names, columns or statuses, open an issue first, because other skills depend on them.
+
+## Making a change
+
+1. Fork the repository and create a branch from `develop`. `main` is the stable version and gets changes only from `develop`.
+2. Make one change per pull request.
+3. Try it: save the changed skill in Claude and run it on made-up data.
+4. Add a line under "Unreleased" in [CHANGELOG.md](CHANGELOG.md). If people have to do something after updating, say so under "What you need to do".
+5. Open a pull request into `develop` and say what you ran and what happened.
+
+`.gitignore` ignores everything that isn't on its list, so that personal files can't be committed by accident. If you add a new file or folder at the top level, add it there too.
+
+## Rules for skills
+
+- **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill.
+- **Keep the shared names.** Section numbers, column names and statuses are used by several skills. If one changes, change it everywhere.
+- **Update both copies of the config template:** `search-config.example.md` and the end of `skills/job-search/SKILL.md`.
+- **Ask before acting for the person.** A skill never fills in or sends an application, and never creates an account or shares data without a clear "yes".
+- **Never invent experience,** and never ask for passwords or codes.
+- **Write in plain English,** and explain why a rule exists when it isn't obvious.
+- **Use made-up people in examples,** and check that job boards and links open.
+
+You can use Claude or another assistant to prepare a change. Read the result yourself before you send it.
+
+## License
+
+By contributing, you agree that your work is published under the [Apache 2.0 license](LICENSE).

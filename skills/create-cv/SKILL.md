@@ -7,7 +7,7 @@ description: Create a CV in Canva and a cover letter tailored to one job, given 
 
 Input: one job, given as an ID from `applications.md`, a link, or a company or job title.
 
-Result: a new CV in Canva tailored to that job, a cover letter in `cover-letters/`, and an updated row in `applications.md`. This skill prepares documents. It never sends them: that is the `apply` skill.
+Result: a new CV in Canva tailored to that job, a cover letter in `cover-letters/`, and an updated row in `applications.md`. This skill prepares documents. It never sends them: the `apply` skill puts the full set together, and the person applies.
 
 Write documents in the language set in `search-config.md`, section 6. If it isn't set, use the language of the job post. Talk to the person in the language they write in.
 
@@ -45,7 +45,7 @@ Give each main requirement one of three marks:
 |---|---|---|
 | Strong | The profile shows the person did this | Put it high in the CV, with the evidence |
 | Partial | Something close, or little depth | Describe what was actually done |
-| Missing | Not in the profile | Leave it out of the CV. Tell the person |
+| Missing | Not in the profile | Leave it out of the CV. Tell the person. If it can be learned on the job, it is no reason to stop: the letter can name the closest experience, without claiming the skill |
 
 If a must-have is missing, ask about it once: the person may have the experience and never have written it down. If they confirm it, use it and offer to add it to the profile.
 

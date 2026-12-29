@@ -1,23 +1,48 @@
 # Job search skills for Claude
 
-Five Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, apply and track replies.
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
+[![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, prepare applications and track replies.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
-The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `cv/`, `cover-letters/` and `job-posts/` are here only as empty folders.
+The repository holds only the guide, the skills and examples. Your config, profile, CVs, letters and applications stay on your computer: `.gitignore` leaves them out. The folders `import/`, `cv/`, `cover-letters/` and `job-posts/` are here only as empty folders.
 
 ## Quick start
 
 1. Save the skills in Claude (see [Setup](#setup)).
-2. Ask Claude: `build my career file`. It asks about your experience and what you are looking for, and creates `candidate-profile.md` and `search-config.md`.
-3. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
-4. For a job you like: `create a CV for job 7`, then `apply to job 7`.
+2. Have old CVs or notes? Put them in `import/` and ask: `import my data`. See [Import what you already have](#import-what-you-already-have).
+3. Ask Claude: `build my career file`. It asks about whatever is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
+4. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
+5. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy. You send the application yourself, then say `I applied to job 7`.
 
 The number is the ID from `applications.md`. A company name, job title or link works too.
+
+## Import what you already have
+
+`import/` is for files you already have. Put copies there, in any format Claude can read (PDF, Word, Markdown, text, images), then ask: `import my data`.
+
+| Put in `import/` | Goes to |
+|---|---|
+| Old CVs, a LinkedIn profile saved as PDF, certificates, project notes | `candidate-profile.md` |
+| Notes on the roles, pay or places you want | `search-config.md` |
+| A list or spreadsheet of jobs you applied to | `applications.md` |
+| `candidate-profile.md`, `search-config.md` or `applications.md` from an earlier version of these skills | The same file, in the current structure |
+
+Claude shows what it is going to add and asks about contradictions, for example two different dates for one job. Your files in `import/` are never changed. Before changing a file that already exists, it saves a copy in `import/backup/`.
+
+You can run it again after adding files: only new facts are added. Don't put passwords, passport scans or bank details there.
 
 ## How the files connect
 
 ```
+        import/  old CVs, notes, earlier versions
+                      |
+                 import-data
+                      |
+        +-------------+--------------+
+        v                            v
  search-config.md            candidate-profile.md
  what you want, where        who you are
         |                            |
@@ -43,11 +68,16 @@ The number is the ID from `applications.md`. A company name, job title or link w
 
 Start from the empty [template](search-config.example.md), or look at a filled-in example: [software developer](examples/search-config.software-developer.md) or [nurse](examples/search-config.nurse.md). If you have no job boards yet, `job-search` suggests some for your field and country.
 
+**Telegram channels** that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. Claude reads only the public channels you list, through their web page: no Telegram account, no access to your chats, nothing can be sent. Private channels and groups don't work this way. The [software developer example](examples/search-config.software-developer.md) lists 12 channels with jobs in Ukraine, abroad and remote.
+
 **To search in another field,** change `Target` and `Job boards`. The skills stay the same.
 
 ## Order of the skills
 
 ```
+  import-data            optional: when you have old files
+        |
+        v
 candidate-profile        once, then when something changes
         |
         v
@@ -63,7 +93,7 @@ candidate-profile        once, then when something changes
         |
         | you review them
         v
-     apply               fills in the form, sends after your "yes"
+     apply               gives you the full set, you send it
         |
         +--> back to check-status the next day
 ```
@@ -76,46 +106,50 @@ Two shortcuts:
 
 | Skill | Say | Needs | Result |
 |---|---|---|---|
+| [import-data](skills/import-data/SKILL.md) | "import my data" | Files in `import/` | Their facts in the profile, the config and `applications.md` |
 | [candidate-profile](skills/candidate-profile/SKILL.md) | "build my career file" | Your answers, old CVs if you have them | The profile and the search config |
 | [check-status](skills/check-status/SKILL.md) | "check my applications" | `applications.md`, email | Updated statuses, then new jobs |
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | The config, the profile, internet access | New rows in `applications.md`, each with a fit score from 1 to 5 |
 | [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | The profile, a base CV in Canva | A new CV in Canva, a letter in `cover-letters/`, the job post in `job-posts/` |
-| [apply](skills/apply/SKILL.md) | "apply to job 7" | CV and letter, Chrome or a job board connector | Application sent, or a note on what you have to do |
+| [apply](skills/apply/SKILL.md) | "apply to job 7" | The job, the profile, CV and letter | CV as PDF, letter, link and answers to copy. After you apply, the status `applied` |
 
 ## Connectors
 
 | Connector | Used by | What for | Without it |
 |---|---|---|---|
-| Email, such as Gmail | check-status, apply | Finding replies, drafting an application by email | Only job board messages are checked |
+| Email, such as Gmail | check-status | Finding replies | Only job board messages are checked |
 | Canva | create-cv, apply | Copying and editing the CV, exporting a PDF | No tailored CV. The letter can still be written |
-| Claude in Chrome | apply | Filling in forms on employers' sites | You fill in the form yourself |
-| A job board, if it has one | job-search, check-status, apply | Searching, reading messages, applying | The job board's website is used, if it opens |
+| A job board, if it has one | job-search, check-status | Searching, reading messages | The job board's website is used, if it opens |
 
 Claude also needs:
-- **Access to your job search folder.** The computer has to be on, with the Claude desktop app running. For forms, Chrome has to be open too.
-- **Network access to your job boards.** In a cloud session their hosts must be allowed, and `export-download.canva.com` for PDFs.
+- **Access to your job search folder.** The computer has to be on, with the Claude desktop app running.
+- **Network access to your job boards.** In a cloud session their hosts must be allowed, `t.me` for Telegram channels, and `export-download.canva.com` for PDFs.
 
 ## Setup
 
 1. Create a folder for your job search and give Claude access to it.
 2. Save each skill in Claude: ask Claude to show the file from `skills/` as a skill card, or upload it in Claude's skill settings. Changing a file later doesn't change the saved skill, so save it again.
-3. Connect email, Canva and Claude in Chrome in Claude's connector settings, and a job board if it has a connector.
+3. Connect email and Canva in Claude's connector settings, and a job board if it has a connector.
 4. Have at least one CV in Canva. `create-cv` copies it and never edits the original.
-5. Build the profile and the config: `build my career file`.
+5. Put old CVs and notes in `import/`, if you have any, and ask: `import my data`.
+6. Build the rest of the profile and the config: `build my career file`.
 
 ## Files
 
 | Path | Contents | Written by | In the repository |
 |---|---|---|---|
-| `search-config.md` | What to look for and where | candidate-profile, job-search, you | Only the template |
-| `candidate-profile.md` | Full experience, private. Never send it to employers | candidate-profile | No |
-| `applications.md` | Every application with its status | job-search creates it, the others update it | No |
+| `import/` | Your old files to take data from | You. import-data adds only `backup/` | Empty |
+| `search-config.md` | What to look for and where | import-data, candidate-profile, job-search, you | Only the template |
+| `candidate-profile.md` | Full experience, private. Never send it to employers | import-data, candidate-profile | No |
+| `applications.md` | Every application with its status | job-search or import-data creates it, the others update it | No |
 | `job-search-seen.md` | Every job looked at, so the same one isn't offered twice | job-search | No |
 | `job-posts/` | What each vacancy asked for, useful before an interview | create-cv | Empty |
 | `cover-letters/` | One letter per job | create-cv | Empty |
 | `cv/` | CVs exported as PDF | create-cv, apply | Empty |
 | `skills/` | Text of the skills | | Yes |
 | `examples/` | Filled-in configs for made-up people | | Yes |
+| `CHANGELOG.md` | What changed in each version | | Yes |
+| `CONTRIBUTING.md`, `.github/` | How to help, forms for issues and pull requests | | Yes |
 
 ## Statuses
 
@@ -123,7 +157,7 @@ Claude also needs:
 |---|---|---|
 | `just found` | Nothing done yet | Decide whether it interests you |
 | `cv ready` | CV and letter are ready | Review them, then `apply` |
-| `need manual input` | Claude couldn't finish | Read `Notes` in that row |
+| `need manual input` | Claude couldn't finish the documents | Read `Notes` in that row |
 | `applied` | Sent | Wait |
 | `pending` | The company confirmed it has the application | Wait |
 | `interview` | Call, interview or test task | Answer the company |
@@ -134,20 +168,60 @@ You can edit `applications.md` and `search-config.md` by hand. Keep the headings
 
 ## What Claude won't do
 
-- Send an application without your "yes" to that application.
+- Fill in or send an application, or message an employer. Claude prepares everything, you check it and send it.
 - Invent experience. If a job asks for something the profile doesn't have, Claude tells you.
 - Enter passwords, solve captchas or create accounts without asking.
-- Apply or collect contacts on LinkedIn, because your account could be restricted. The `Company` column is there so you can search by hand.
+- Collect contacts or data on LinkedIn, because your account could be restricted. The `Company` column is there so you can search by hand.
 
 ## Known limits
 
-- Claude can't always attach a file in Chrome. If it can't, it fills in the rest and you attach the PDF from `cv/`.
+- Claude doesn't know that you applied until you tell it, or until a confirmation arrives by email.
 - Some replies never reach email, for example calls or LinkedIn messages. Tell Claude and it will update the status.
 - Job boards sometimes limit requests. Claude skips that board and says so.
 
 ## Daily run
 
-`check my applications` can run on a schedule. Ask Claude to run it every day at a time when your computer is on. A scheduled run never sends applications.
+`check my applications` can run on a schedule. Ask Claude to run it every day at a time when your computer is on.
+
+## Versions
+
+`main` is the stable version. New work goes into `develop` and is merged into `main` after a full run of the skills. [CHANGELOG.md](CHANGELOG.md) says what changed in each version and whether you need to do anything.
+
+After an update, save the changed skills in Claude again: a new file in `skills/` doesn't change a saved skill.
+
+## Another use: test your ATS
+
+Recruiting teams can use the same skills to check their own applicant tracking system (ATS), the software that receives, filters and ranks applications.
+
+The idea is to send in a CV that should pass. Take an employee who already does this job, or a closely related one, and apply with a CV built from their real experience. If it never reaches a recruiter, the problem is likely in the ATS setup, not in the candidate.
+
+1. Choose an open vacancy and an employee who clearly meets its requirements. Get their consent, and agree on the test with whoever runs the ATS.
+2. Create a separate folder for the test. Put the employee's CV and project notes in `import/` and ask: `import my data`, then `build my career file`.
+3. Ask: `create a CV for <link to the vacancy>`. The CV is tailored to the vacancy and uses only facts from the profile.
+4. Submit it the way an outside candidate would, through the public application form, with an email address the ATS doesn't know yet.
+5. Check what the recruiting team sees.
+
+| What happened | What to check |
+|---|---|
+| The CV reached a recruiter | This path works. Repeat with another vacancy or CV layout |
+| It was rejected automatically | Screening questions, required keywords, location and experience filters |
+| It arrived but ranked low | Ranking criteria, and whether the vacancy describes the real job |
+| Fields are empty or wrong | How the ATS reads the file: columns, tables, fonts, PDF or Word |
+| It isn't there at all | The form, integrations, duplicate detection, spam filters |
+
+To narrow down the cause, send the employee's original CV as well. If only the tailored one gets through, the filters may depend too much on exact wording, and good candidates could be lost the same way.
+
+One test shows that something is wrong, not how often it happens, so try several vacancies before changing the setup. Test only your own company's ATS, and delete the test applications and the employee's data afterwards.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome, and you don't need to write code: the skills are plain Markdown.
+
+- **Something doesn't work, or you have an idea:** [open an issue](https://github.com/MykytaPozdniakov/job-search-skills/issues/new/choose).
+- **You have a question or want to show your setup:** [start a discussion](https://github.com/MykytaPozdniakov/job-search-skills/discussions).
+- **You want to change something:** read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request into `develop`. An example config for your profession is a good first one.
+
+Issues and discussions are public, so leave out personal data: names, contacts, pay and the companies you applied to.
 
 ## License
 

@@ -8,6 +8,7 @@ Example with a made-up person. Job boards change, so check them before use.
 
 | Skill | Takes from here |
 |---|---|
+| [import-data](../skills/import-data/SKILL.md) | Fills it in from old files |
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](../skills/job-search/SKILL.md) | Everything |
 | [create-cv](../skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
@@ -29,6 +30,7 @@ Example with a made-up person. Job boards change, so check them before use.
 | Work format: on-site, hybrid, remote | Remote |
 | Where the job can be: cities, countries, regions | Any country that hires from Poland |
 | Nice to have | Cloud, messaging, product company |
+| Gaps that are fine: how many missing requirements, and which kind | Up to 2, such as a framework, a cloud service or an industry |
 
 **Target companies:** none yet
 
@@ -54,6 +56,8 @@ Searched from top to bottom.
 | JustJoin.it | `https://justjoin.it/job-offers/remote/net`, the last part is the technology | Not needed to browse | Email, employer's site | Often asks for a contract in Poland or the EU |
 | Himalayas | `https://himalayas.app/jobs/api/search` | Not needed to browse | Email, employer's site | Country tags can be wrong, so read the post |
 | DOU | `https://jobs.dou.ua/vacancies/?category=.NET&remote` | Not needed to browse | Email, employer's site | "за кордоном" means candidates abroad are accepted |
+| Telegram: remoteok | `https://t.me/s/remoteok` | Not needed, public channel | Link or contact in the post | Remote jobs in English. Many are US only, and posts repeat |
+| Telegram: itexpert_vacancies | `https://t.me/s/itexpert_vacancies` | Not needed, public channel | Link or contact in the post | Ukrainian recruiting agency. Many hardware and defence jobs in an office |
 
 ## 4. Search details
 
@@ -64,6 +68,25 @@ Searched from top to bottom.
 
 **Himalayas**
 - Parameters: `q`, `country` (two-letter code), `seniority`, `employment_type`, `sort=recent`, `page`.
+
+**Telegram**
+
+Public channels with jobs in Ukraine, abroad and remote. Each one was opened on 2026-12-29: it had posts from December 2026 and could be read without an account. Subscriber counts are from that day. Posts are in Ukrainian unless noted. To use a channel, add it to section 3.
+
+| Channel | Subscribers | What it posts |
+|---|---|---|
+| [cryptojobslist](https://t.me/s/cryptojobslist) | 62K | Web3 and crypto jobs, in English |
+| [cresume](https://t.me/s/cresume) | 52.3K | Creative, design and marketing jobs |
+| [jobforukrainians](https://t.me/s/jobforukrainians) | 44.2K | Jobs of every kind in Ukraine, the EU and remote |
+| [happymonday](https://t.me/s/happymonday) | 42.5K | Jobs in many fields, career advice |
+| [relocateme](https://t.me/s/relocateme) | 34.9K | Relocation guides, sometimes IT jobs abroad, in English |
+| [jecontact](https://t.me/s/jecontact) | 30.9K | Creative and marketing jobs |
+| [lobbyx](https://t.me/s/lobbyx) | 29.5K | Jobs in NGOs, government and defence |
+| [top_vacansii](https://t.me/s/top_vacansii) | 25.3K | Remote jobs and internships, mostly marketing and sales |
+| [Job_IT_Junior](https://t.me/s/Job_IT_Junior) | 24.7K | Junior IT jobs, internships and events |
+| [univwork](https://t.me/s/univwork) | 19.6K | First jobs and internships |
+| [remoteok](https://t.me/s/remoteok) | 13K | Remote OK: remote jobs in English, many in tech |
+| [itexpert_vacancies](https://t.me/s/itexpert_vacancies) | 7.3K | IT and defence tech jobs from a recruiting agency |
 
 ## 5. Skip
 

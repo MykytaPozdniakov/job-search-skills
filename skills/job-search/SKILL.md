@@ -5,7 +5,7 @@ description: Search job boards for vacancies that match search-config.md and the
 
 # Job search
 
-Result: a short list of live jobs, each one opened, checked against the person's profile and recorded in `applications.md`. This skill only searches. The `apply` skill sends applications.
+Result: a short list of live jobs, each one opened, checked against the person's profile and recorded in `applications.md`. This skill only searches. The `apply` skill prepares applications, and the person sends them.
 
 It works for any profession. What to look for and where is in `search-config.md`, not in this skill.
 
@@ -70,7 +70,7 @@ Last status check: never
 |---|---|
 | just found | Found, nothing done yet |
 | cv ready | CV and cover letter are ready |
-| need manual input | Applying stopped, the person has to do something. See Notes |
+| need manual input | Claude couldn't finish, the person has to do something. See Notes |
 | applied | Application sent |
 | pending | The company confirmed it is reviewing the application |
 | interview | Invited to a call, interview or test task |
@@ -121,6 +121,19 @@ If a job board changes how it works or what it costs, tell the person and update
 
 Whatever the config says, don't collect data from LinkedIn or apply there automatically, because the account can be restricted. The person searches there and sends links. Don't use mass auto-apply services.
 
+### Public Telegram channels
+
+A channel that posts jobs is a job board like any other: one row in the config, named `Telegram: <channel>`. Read only the channels listed there.
+
+- Open the web preview, `https://t.me/s/<channel>`. It needs no account and is read-only. It shows about 20 recent posts; `?before=<post number>` shows older ones and `?q=<word>` searches the channel. The search is loose, so check that the post really names the role.
+- Read back to the `Last checked` date in `applications.md`, and at most 60 posts on the first run. Take only the jobs, and skip ads and posts by people looking for work, often marked `#cv` or `#resume`. Don't copy the channel, its comments or its members.
+- One post can be a digest with many jobs. Treat each as a separate job, and open its own link for the full text.
+- Link the job to the employer's or job board's page if there is one, otherwise to the post: `https://t.me/<channel>/<post number>`.
+- Contacts in a post are for the person. Don't message anyone in Telegram.
+- If the preview is empty or sends you to a page with a "View in Telegram" button, the channel is private or has turned the preview off. Say so and skip it. Don't ask for a Telegram login, code or session key.
+
+If the person wants a channel and doesn't know which, suggest a few. Open each preview, leave out channels where many jobs break `Limits`, such as employers from a country on the "Do not offer" list, and say how many jobs in the last month fit their role.
+
 ### Signing in
 
 - Use a connector first. If one exists but isn't connected, offer to connect it.
@@ -136,31 +149,39 @@ Take the values from the config: `Target` and `Limits` for what to filter by, an
 - Search by role first, then by the other names for it, then by key skills or qualifications.
 - Learn how the job board reads several words: some need all of them, some any. Don't repeat in keywords what a filter already covers.
 - If there is a pay filter, make one pass with it and one without. Missing pay means the employer hid it, not that it is low.
+- Read the whole list, not only the first page. Many job boards show about 20 jobs and load the rest with a button or a page number. If you can't get the rest, say so.
 - On a rate limit error, wait a little, try once more, then move on.
 - When you learn something useful about a job board, such as a category name or a link that works, add it to `Search details`.
 
 If little turns up, widen one thing at a time: other names for the role, a related role, then more job boards. Never relax `Limits` without asking. Say what you relaxed.
 
+If the person changed `Target`, `Limits` or `Gaps that are fine` since the last search, go through `job-search-seen.md` and check again the jobs that were rejected for a reason that no longer applies.
+
 ## Step 4. Check every job
 
 Open the full post. Don't trust the search card, since location tags are often wrong. Check in this order and stop at the first "no":
 
-1. The job is open and is in neither `applications.md` nor `job-search-seen.md`. Compare company and position as well as the link: a repost has a new link. If it is a repost, don't add a second row. Note the repost in the existing one, unless the person already said no to it.
+1. The job is open and is in neither `applications.md` nor `job-search-seen.md`, unless you are checking it again after a config change. Compare company and position as well as the link: a repost has a new link. If it is a repost, don't add a second row. Note the repost in the existing one, unless the person already said no to it.
 2. The person can work there: the place, commute or relocation fits the config, and their right to work and type of contract fit the job. "Remote" with no details about countries is a question for the recruiter, not a "yes".
 3. It breaks nothing in `Limits`, including the "Do not offer" list and working hours.
-4. The role and level match `Target`, and the main requirements match the experience in the profile. A licence, certificate or degree required by law is a must-have.
+4. The role and level match `Target`, and the profile covers the core of the job. Sort the requirements first:
+   - **Core:** what most of the work consists of, such as the main profession, speciality or technology.
+   - **Fixed:** what can't be learned after starting, such as a licence, certificate or degree required by law, or a language level the work depends on.
+   - **Learnable:** everything else, such as a tool, framework, neighbouring technology, industry knowledge, or a number of years in a title when the person has done that work.
+
+   Rule a job out only if a core or fixed requirement is missing. Posts describe an ideal candidate, so learnable gaps lower the score but don't rule the job out.
 5. Pay is at or above the minimum. Compare in one currency, for one period, and both before or both after tax. If it isn't stated, keep the job and say so.
 
 Then score the fit of each job that passed, from 1 to 5:
 
 | Score | Meaning |
 |---|---|
-| 5 | Every must-have is backed by the profile, and the job meets the person's main wishes |
-| 4 | One must-have is only partly covered, or one wish is not met |
-| 3 | A must-have is missing, or several are weak |
-| 1-2 | A different role or level |
+| 5 | The core is covered, no learnable gaps that matter, and the job meets the person's main wishes |
+| 4 | The core is covered. Learnable gaps are within `Gaps that are fine` in the config, 2 if it isn't set |
+| 3 | The core is covered, but there are more gaps than that, or the core is covered only partly |
+| 1-2 | A core or fixed requirement is missing, or it is a different role or level |
 
-Score by evidence in the profile, not by matching words. Don't count unknowns such as hidden pay as a plus: name them. Show jobs with 4 or 5. Offer a 3 only when there is nothing better, and say why it scored low. It is better to apply to a few suitable jobs than to many weak ones.
+Score by evidence in the profile, not by matching words. Don't count unknowns such as hidden pay as a plus: name them. Show jobs with 4 or 5 first. If there are fewer than five, add the best ones with 3 and name every gap. Never hide a gap: the person decides whether to apply.
 
 Mention signs that a job may not be real or active: posted more than 60 days ago, reposted several times, no company name, or no actual duties. This is a warning, not a reason to reject.
 
@@ -181,9 +202,9 @@ For each chosen job, tell the person:
 - Why it fits: one or two links to experience in the profile
 - Main risk or question for the recruiter
 
-Mention that `create-cv` can prepare documents for any of them by ID, and `apply` can send the application.
+Mention that `create-cv` can prepare documents for any of them by ID, and `apply` puts together everything needed to apply.
 
-Then one line on which job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add weak matches to fill the list.
+Then one line on which job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add jobs with 1 or 2 to fill the list.
 
 If the person turns a job down and gives a reason that would apply to other jobs, such as an industry or working hours, offer to add it to `Limits` in the config.
 
@@ -202,6 +223,7 @@ Last updated: <date>
 
 | Skill | Takes from here |
 |---|---|
+| import-data | Fills it in from old files |
 | candidate-profile | Creates this file and updates it when preferences change |
 | job-search | Everything |
 | create-cv | 1. Target, 6. Documents |
@@ -223,6 +245,7 @@ Last updated: <date>
 | Work format: on-site, hybrid, remote | |
 | Where the job can be: cities, countries, regions | |
 | Nice to have | |
+| Gaps that are fine: how many missing requirements, and which kind | Up to 2 that can be learned on the job |
 
 **Target companies:** <companies the person wants to join>
 

@@ -3,10 +3,17 @@
 /*
 !/.gitignore
 !/README.md
+!/CHANGELOG.md
 !/LICENSE
+!/CONTRIBUTING.md
+!/.github/
 !/search-config.example.md
 !/skills/
 !/examples/
+
+!/import/
+/import/*
+!/import/.gitkeep
 
 !/cv/
 /cv/*
