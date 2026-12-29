@@ -32,14 +32,6 @@ What it needs first:
 - **A careful definition of "filtered out automatically".** Employers rarely say so, and it may be less common than people think (see [What we know about ATS](#what-we-know-about-ats)). It can only be estimated, for example from a standard rejection that comes within hours, and has to be shown as an estimate.
 - **Enough applications.** With ten of them, percentages say very little, so the numbers should be shown next to them.
 
-### CVs for different countries
-
-Customs differ: photo, date of birth, length, consent to data processing. The idea is a `Market` field in the search config, with the rules for each country in a separate file.
-
-- If the job post says something else, the post wins.
-- Every rule needs an official source, such as a national employment service, and the date it was checked. Blogs disagree with them. For example, blogs often call a photo optional in Germany, while the [German employment agency](https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/iss-en/issue-01-2026/application-cv) says it isn't mandatory but most employers still expect one. It also lists the date of birth, and two pages at most.
-- To check first: the US, the UK, Germany, the Netherlands, Poland and Ukraine.
-
 ## Ideas for later
 
 - **Interview notes.** Write down what was asked and what went badly, and use it to improve the profile and the next `interview-prep` sheet.
@@ -48,7 +40,7 @@ Customs differ: photo, date of birth, length, consent to data processing. The id
 - **Skill gaps.** Collect the requirements that are missing most often in suitable jobs, to show what is worth learning next.
 - **Comparing offers.** Put pay, taxes, hours, contract and risks of several offers side by side.
 - **Trying the simple CV on real systems.** The PDF is checked by extracting its text. Nobody has yet compared how different applicant tracking systems fill in their fields from it.
-- **More example configs** for other professions and countries.
+- **More example configs** for other professions, and more countries in [CV customs by market](examples/cv-markets.md).
 
 ## Not planned
 

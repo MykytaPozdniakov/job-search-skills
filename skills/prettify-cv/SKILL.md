@@ -24,9 +24,9 @@ Copy the base and check that you have the new design's ID before editing. Never 
 1. Open the copy and follow the editing guide Canva returns.
 2. Set the title to `CV <Name> - <Company> - <Position>`.
 3. Replace all text with the text from `cv.md`, in place, so that fonts, colors and layout stay. Text left over from the base is the most common mistake: look for old summaries, skills and dates.
-4. Sections may move, for example skills to a side column. You may leave out a weaker bullet or shorten a line to fit. Don't add facts, and don't change numbers, titles, employers or dates.
+4. Sections may move, for example skills to a side column. You may leave out a weaker bullet or shorten a line to fit. Don't add facts, and don't change numbers, titles, employers or dates. Keep the lines the market needs, such as consent to data processing, and the same limit on pages.
 5. Keep the text as text. Don't turn it into an image, and don't use wide letter spacing or skill bars with made-up levels.
-6. Leave a photo that is in the base only if the person wants one for this application.
+6. Photo: find the market, the employer's country, in `CV customs by market` in `search-config.md`, section 6. If the row says to leave the photo out, remove the one in the base. If a photo is usual there or a choice, ask the person. If there is no row, or it says "not stated", leave the photo out unless the person wants it. Never generate a photo or change the person's face.
 7. If there are fewer jobs or less text than in the base, remove the blocks that aren't used, with their dots and lines, and close the gaps. If a date or a heading wraps to a second line, make its field wider.
 8. After each change, look at the page image and the layout warnings. Fix overlaps, cut-off text and text running off the page. A warning the base already had, such as text on its own coloured panel, can stay.
 

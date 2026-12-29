@@ -72,3 +72,10 @@ Job boards and services not to use, with the reason.
 | Base CV for each kind of role | |
 | Canva design for each kind of role | |
 | Style notes | |
+
+### CV customs by market
+
+Optional. If the job post says something else, the post wins. Ready rows with official sources: `examples/cv-markets.md` in the repository.
+
+| Market | Photo | Date of birth | Pages | Also | Official source, date checked |
+|---|---|---|---|---|---|
