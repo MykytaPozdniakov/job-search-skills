@@ -18,6 +18,7 @@ Install the plugin:
 1. In Claude, open **Customize > Plugins** and choose **Add marketplace**.
 2. Paste `https://github.com/MykytaPozdniakov/job-search-skills`.
 3. Install **Job Search**.
+4. Turn on **Sync automatically** for the marketplace, so new versions arrive by themselves.
 
 In Claude Code: `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`
 
