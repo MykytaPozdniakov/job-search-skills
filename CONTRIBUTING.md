@@ -63,12 +63,16 @@ You can use Claude or another assistant to prepare a change. Read the result you
 
 ## Releasing
 
-For the maintainer:
+For the maintainer. People install from `main`, so nothing unfinished goes there.
 
-1. Move "Unreleased" in the changelog to a version number and a date.
-2. Set the same number in `.claude-plugin/plugin.json`. Without a new number, people who installed the plugin may not get the update.
-3. Run `claude plugin validate . --strict`.
-4. Merge `develop` into `main`. People install from `main`, so nothing unfinished goes there.
+1. Check that everything new is under "Unreleased" in the changelog, and run `claude plugin validate . --strict`.
+2. Merge `develop` into `main` with a pull request and a merge commit.
+
+The rest is done by the [Release workflow](.github/workflows/release.yml). It raises the second number of the version, moves "Unreleased" under that number and today's date, sets the number in `.claude-plugin/plugin.json`, publishes a GitHub release with those notes, and brings the change back to `develop`. If "Unreleased" is empty, there is no new version.
+
+A branch is deleted when its pull request is merged, except `main` and `develop`. Keep GitHub's setting **Automatically delete head branches** off: it would delete `develop` after a release.
+
+For another number, such as 0.4.1 for a fix or 1.0.0, set it in `.claude-plugin/plugin.json` on `develop` before the merge.
 
 Don't change `name` in `.claude-plugin/` after a release, because every installation depends on it. The visible name is `displayName`. Don't add a `bin/` folder at the top level: the Claude app refuses to install a plugin that has one.
 

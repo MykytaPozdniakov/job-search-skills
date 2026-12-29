@@ -82,6 +82,8 @@ Photo, date of birth, length and consent to data processing differ from country 
 1. With **Sync automatically** on, new versions arrive by themselves. Otherwise open the marketplace in **Customize > Plugins** and choose **Check for updates**.
 2. Read [CHANGELOG.md](../CHANGELOG.md). Under "What you need to do", each version says whether your own files need a change.
 
+To hear about new versions by email, choose **Watch > Custom > Releases** on the [GitHub page](https://github.com/MykytaPozdniakov/job-search-skills). You need a GitHub account for that.
+
 ## Without the plugin
 
 You can save the skills one by one instead. They work the same, but you have to update them yourself.
