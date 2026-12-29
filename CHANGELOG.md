@@ -16,11 +16,12 @@ Version numbers: the first number changes when your files need updating, the sec
 - This changelog.
 
 ### Changed
+- `apply` no longer fills in forms or sends applications. It gives you the CV, the letter, the link and answers to copy, and records the application after you say you sent it. Claude in Chrome isn't needed any more.
 - `candidate-profile` runs `import-data` first when there are old files to read.
 - The search config lists `import-data` among the skills that use it.
 
 ### What you need to do
-- Save the new `import-data` skill in Claude, and save `candidate-profile` and `job-search` again.
+- Save the new `import-data` skill in Claude, and save `candidate-profile`, `job-search`, `create-cv` and `apply` again.
 - Optional: add Telegram channels to `Job boards` in `search-config.md`.
 - Optional: put old CVs and notes in `import/` and ask `import my data`.
 

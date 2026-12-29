@@ -3,7 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull_requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, apply and track replies.
+Six Claude skills for the whole job search: build your profile, find and score jobs, tailor your CV in Canva, write cover letters, prepare applications and track replies.
 
 They work for any profession. The skills hold no job titles, industries or job boards. All of that is in one file, `search-config.md`, which you change to change the search.
 
@@ -15,7 +15,7 @@ The repository holds only the guide, the skills and examples. Your config, profi
 2. Have old CVs or notes? Put them in `import/` and ask: `import my data`. See [Import what you already have](#import-what-you-already-have).
 3. Ask Claude: `build my career file`. It asks about whatever is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
 4. Every day: `check my applications`. It reads replies, updates statuses and finds new jobs.
-5. For a job you like: `create a CV for job 7`, then `apply to job 7`.
+5. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy. You send the application yourself, then say `I applied to job 7`.
 
 The number is the ID from `applications.md`. A company name, job title or link works too.
 
@@ -93,7 +93,7 @@ candidate-profile        once, then when something changes
         |
         | you review them
         v
-     apply               fills in the form, sends after your "yes"
+     apply               gives you the full set, you send it
         |
         +--> back to check-status the next day
 ```
@@ -111,26 +111,25 @@ Two shortcuts:
 | [check-status](skills/check-status/SKILL.md) | "check my applications" | `applications.md`, email | Updated statuses, then new jobs |
 | [job-search](skills/job-search/SKILL.md) | "any new jobs?" | The config, the profile, internet access | New rows in `applications.md`, each with a fit score from 1 to 5 |
 | [create-cv](skills/create-cv/SKILL.md) | "create a CV for job 7" | The profile, a base CV in Canva | A new CV in Canva, a letter in `cover-letters/`, the job post in `job-posts/` |
-| [apply](skills/apply/SKILL.md) | "apply to job 7" | CV and letter, Chrome or a job board connector | Application sent, or a note on what you have to do |
+| [apply](skills/apply/SKILL.md) | "apply to job 7" | The job, the profile, CV and letter | CV as PDF, letter, link and answers to copy. After you apply, the status `applied` |
 
 ## Connectors
 
 | Connector | Used by | What for | Without it |
 |---|---|---|---|
-| Email, such as Gmail | check-status, apply | Finding replies, drafting an application by email | Only job board messages are checked |
+| Email, such as Gmail | check-status | Finding replies | Only job board messages are checked |
 | Canva | create-cv, apply | Copying and editing the CV, exporting a PDF | No tailored CV. The letter can still be written |
-| Claude in Chrome | apply | Filling in forms on employers' sites | You fill in the form yourself |
-| A job board, if it has one | job-search, check-status, apply | Searching, reading messages, applying | The job board's website is used, if it opens |
+| A job board, if it has one | job-search, check-status | Searching, reading messages | The job board's website is used, if it opens |
 
 Claude also needs:
-- **Access to your job search folder.** The computer has to be on, with the Claude desktop app running. For forms, Chrome has to be open too.
+- **Access to your job search folder.** The computer has to be on, with the Claude desktop app running.
 - **Network access to your job boards.** In a cloud session their hosts must be allowed, `t.me` for Telegram channels, and `export-download.canva.com` for PDFs.
 
 ## Setup
 
 1. Create a folder for your job search and give Claude access to it.
 2. Save each skill in Claude: ask Claude to show the file from `skills/` as a skill card, or upload it in Claude's skill settings. Changing a file later doesn't change the saved skill, so save it again.
-3. Connect email, Canva and Claude in Chrome in Claude's connector settings, and a job board if it has a connector.
+3. Connect email and Canva in Claude's connector settings, and a job board if it has a connector.
 4. Have at least one CV in Canva. `create-cv` copies it and never edits the original.
 5. Put old CVs and notes in `import/`, if you have any, and ask: `import my data`.
 6. Build the rest of the profile and the config: `build my career file`.
@@ -158,7 +157,7 @@ Claude also needs:
 |---|---|---|
 | `just found` | Nothing done yet | Decide whether it interests you |
 | `cv ready` | CV and letter are ready | Review them, then `apply` |
-| `need manual input` | Claude couldn't finish | Read `Notes` in that row |
+| `need manual input` | Claude couldn't finish the documents | Read `Notes` in that row |
 | `applied` | Sent | Wait |
 | `pending` | The company confirmed it has the application | Wait |
 | `interview` | Call, interview or test task | Answer the company |
@@ -169,20 +168,20 @@ You can edit `applications.md` and `search-config.md` by hand. Keep the headings
 
 ## What Claude won't do
 
-- Send an application without your "yes" to that application.
+- Fill in or send an application, or message an employer. Claude prepares everything, you check it and send it.
 - Invent experience. If a job asks for something the profile doesn't have, Claude tells you.
 - Enter passwords, solve captchas or create accounts without asking.
-- Apply or collect contacts on LinkedIn, because your account could be restricted. The `Company` column is there so you can search by hand.
+- Collect contacts or data on LinkedIn, because your account could be restricted. The `Company` column is there so you can search by hand.
 
 ## Known limits
 
-- Claude can't always attach a file in Chrome. If it can't, it fills in the rest and you attach the PDF from `cv/`.
+- Claude doesn't know that you applied until you tell it, or until a confirmation arrives by email.
 - Some replies never reach email, for example calls or LinkedIn messages. Tell Claude and it will update the status.
 - Job boards sometimes limit requests. Claude skips that board and says so.
 
 ## Daily run
 
-`check my applications` can run on a schedule. Ask Claude to run it every day at a time when your computer is on. A scheduled run never sends applications.
+`check my applications` can run on a schedule. Ask Claude to run it every day at a time when your computer is on.
 
 ## Versions
 

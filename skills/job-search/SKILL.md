@@ -5,7 +5,7 @@ description: Search job boards for vacancies that match search-config.md and the
 
 # Job search
 
-Result: a short list of live jobs, each one opened, checked against the person's profile and recorded in `applications.md`. This skill only searches. The `apply` skill sends applications.
+Result: a short list of live jobs, each one opened, checked against the person's profile and recorded in `applications.md`. This skill only searches. The `apply` skill prepares applications, and the person sends them.
 
 It works for any profession. What to look for and where is in `search-config.md`, not in this skill.
 
@@ -70,7 +70,7 @@ Last status check: never
 |---|---|
 | just found | Found, nothing done yet |
 | cv ready | CV and cover letter are ready |
-| need manual input | Applying stopped, the person has to do something. See Notes |
+| need manual input | Claude couldn't finish, the person has to do something. See Notes |
 | applied | Application sent |
 | pending | The company confirmed it is reviewing the application |
 | interview | Invited to a call, interview or test task |
@@ -194,7 +194,7 @@ For each chosen job, tell the person:
 - Why it fits: one or two links to experience in the profile
 - Main risk or question for the recruiter
 
-Mention that `create-cv` can prepare documents for any of them by ID, and `apply` can send the application.
+Mention that `create-cv` can prepare documents for any of them by ID, and `apply` puts together everything needed to apply.
 
 Then one line on which job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add weak matches to fill the list.
 

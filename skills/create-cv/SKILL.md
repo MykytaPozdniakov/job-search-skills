@@ -7,7 +7,7 @@ description: Create a CV in Canva and a cover letter tailored to one job, given 
 
 Input: one job, given as an ID from `applications.md`, a link, or a company or job title.
 
-Result: a new CV in Canva tailored to that job, a cover letter in `cover-letters/`, and an updated row in `applications.md`. This skill prepares documents. It never sends them: that is the `apply` skill.
+Result: a new CV in Canva tailored to that job, a cover letter in `cover-letters/`, and an updated row in `applications.md`. This skill prepares documents. It never sends them: the `apply` skill puts the full set together, and the person applies.
 
 Write documents in the language set in `search-config.md`, section 6. If it isn't set, use the language of the job post. Talk to the person in the language they write in.
 

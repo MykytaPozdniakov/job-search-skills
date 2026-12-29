@@ -40,7 +40,7 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 - **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill.
 - **Keep the shared names.** Section numbers, column names and statuses are used by several skills. If one changes, change it everywhere.
 - **Update both copies of the config template:** `search-config.example.md` and the end of `skills/job-search/SKILL.md`.
-- **Ask before acting for the person.** A skill never sends an application, creates an account or shares data without a clear "yes".
+- **Ask before acting for the person.** A skill never fills in or sends an application, and never creates an account or shares data without a clear "yes".
 - **Never invent experience,** and never ask for passwords or codes.
 - **Write in plain English,** and explain why a rule exists when it isn't obvious.
 - **Use made-up people in examples,** and check that job boards and links open.
