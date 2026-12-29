@@ -9,6 +9,7 @@ Version numbers: the first number changes when your files need updating, the sec
 ### Added
 - `start-job-search`: a new skill for the first run. Say `help me find a job`, and Claude leads you to the first list of jobs, or to the next step if you have already started.
 - The skills can be installed as a plugin, from one link and without saving them one by one. New versions can arrive by themselves.
+- Each version is published as a GitHub release with its notes, so you can follow new versions.
 - `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
 - `prettify-cv`: a new skill that makes a designed version of a CV in Canva, for sending to a person.
 - `create-cv` checks the finished PDF: it extracts the text and compares it with the CV.
