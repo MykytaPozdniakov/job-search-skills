@@ -7,6 +7,7 @@ Version numbers: the first number changes when your files need updating, the sec
 ## Unreleased
 
 ### Added
+- The skills can be installed as a plugin, from one link and without saving them one by one. New versions can arrive by themselves.
 - `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
 - `prettify-cv`: a new skill that makes a designed version of a CV in Canva, for sending to a person.
 - `create-cv` checks the finished PDF: it extracts the text and compares it with the CV.
@@ -21,7 +22,8 @@ Version numbers: the first number changes when your files need updating, the sec
 - `create-cv` writes achievements as what you did, what changed and how. It uses a number only if it is in your profile or you give it.
 
 ### What you need to do
-- Save `interview-prep` and `prettify-cv` in Claude, and save `check-status`, `job-search`, `create-cv` and `apply` again.
+- Install the plugin, as [Setup](docs/setup.md#2-install-the-plugin) describes, and then delete the skills you saved by hand. Otherwise Claude has two copies of each and may use the old one. Your files stay as they are.
+- If you don't want the plugin, save `interview-prep` and `prettify-cv` in Claude, and save `check-status`, `job-search`, `create-cv` and `apply` again.
 - If you use a design in Canva, add the row `Canva design for each kind of role` to section 6 of `search-config.md` and move the link there. Until you do, `prettify-cv` takes the link from `Base CV for each kind of role`.
 - Optional: add the table `CV customs by market` to section 6 of `search-config.md` and copy the rows for the countries where you apply.
 - Older applications with only a Canva link keep working.

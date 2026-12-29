@@ -13,7 +13,17 @@ Your profile, CVs, letters and applications stay in your own folder. This reposi
 
 You don't need email, Canva or any other connector to begin.
 
-1. Create a folder for your job search, give Claude access to it and save the skills. [Setup](docs/setup.md) shows how.
+Install the plugin:
+
+1. In Claude, open **Customize > Plugins** and choose **Add marketplace**.
+2. Paste `https://github.com/MykytaPozdniakov/job-search-skills`.
+3. Install **Job Search**.
+
+In Claude Code: `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`
+
+Then start:
+
+1. Create a folder for your job search and give Claude access to it. [Setup](docs/setup.md) has the details.
 2. Have old CVs or notes? Put them in `import/` and ask: `import my data`.
 3. Ask: `build my career file`. Claude asks about your experience and what you are looking for.
 4. Ask: `any new jobs?`. The ones that fit you go into `applications.md`, each with an ID.
@@ -52,7 +62,7 @@ Instead of the ID, a company name, job title or link works too.
 
 ## Learn more
 
-- [Setup](docs/setup.md): the folder, the skills, old files, job boards, the daily run, updates
+- [Setup](docs/setup.md): the folder, the plugin, old files, job boards, the daily run, updates
 - [How it works](docs/how-it-works.md): what is in which file, what each status means
 - [Examples](examples/): filled-in search configs and CV customs by country
 - [Test your ATS](docs/test-your-ats.md): for recruiting teams that want to check their own system
