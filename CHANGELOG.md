@@ -8,7 +8,7 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ### Added
 - `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
-- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets and search analytics.
+- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets, search analytics, checking how software reads a CV, and CV rules by country.
 
 ### Changed
 - `check-status` offers `interview-prep` when a company invites you.
