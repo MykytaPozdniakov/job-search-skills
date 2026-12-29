@@ -12,6 +12,7 @@ Last updated: <date>
 | [candidate-profile](skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](skills/job-search/SKILL.md) | Everything |
 | [create-cv](skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
+| [prettify-cv](skills/prettify-cv/SKILL.md) | 6. Documents |
 | [apply](skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
 | [check-status](skills/check-status/SKILL.md) | 3. Job boards: where replies can arrive |
 | [interview-prep](skills/interview-prep/SKILL.md) | 2. Limits, 6. Documents: language |
@@ -69,4 +70,5 @@ Job boards and services not to use, with the reason.
 | Language | |
 | CV length | |
 | Base CV for each kind of role | |
+| Canva design for each kind of role | |
 | Style notes | |

@@ -8,14 +8,20 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ### Added
 - `interview-prep`: a new skill that makes a one-page cheat sheet before an interview: the company, its size and offices, what you sent, and questions to ask. Sheets are saved in the new folder `interview-prep/`.
-- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets, search analytics, checking how software reads a CV, and CV rules by country.
+- `prettify-cv`: a new skill that makes a designed version of a CV in Canva, for sending to a person.
+- `create-cv` checks the finished PDF: it extracts the text and compares it with the CV.
+- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets, search analytics and CV rules by country.
 
 ### Changed
+- `create-cv` makes a simple one-column CV as PDF and Word and doesn't need Canva any more. Each job gets its own folder in `cv/`, with the text in `cv.md`.
+- `apply` chooses the CV by where it goes: the simple one for forms, the designed one for a named person. It records which was sent.
 - `check-status` offers `interview-prep` when a company invites you.
 - `create-cv` writes achievements as what you did, what changed and how. It uses a number only if it is in your profile or you give it.
 
 ### What you need to do
-- Save `interview-prep` in Claude, and save `check-status`, `job-search` and `create-cv` again.
+- Save `interview-prep` and `prettify-cv` in Claude, and save `check-status`, `job-search`, `create-cv` and `apply` again.
+- If you use a design in Canva, add the row `Canva design for each kind of role` to section 6 of `search-config.md` and move the link there. Until you do, `prettify-cv` takes the link from `Base CV for each kind of role`.
+- Older applications with only a Canva link keep working.
 
 ## 0.2.0 - 2026-12-29
 

@@ -20,7 +20,7 @@ Find the job in `applications.md`. If several rows match, list them and ask whic
 Read what exists for this job:
 - the row: where and when the job was found, contact, notes
 - `job-posts/`: the saved post. If there is none, open the link. If the post is gone, say so and go on
-- the CV and the letter that were sent, from `Documents`
+- the CV and the letter that were sent, from `Documents`. `Notes` may say which version went out, `sent: simple` or `sent: designed`. Read the text from `cv.md` in `cv/<ID>-<company>-<position>/` if it is there. If the designed one was sent, check what it left out
 - `search-config.md`, section 2: the person's limits, such as pay and hours
 - `candidate-profile.md`: where the person lives
 - the interview invitation, if email is connected or the person shows it: date, time and time zone, format, who will be there
