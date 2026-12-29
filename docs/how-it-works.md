@@ -38,6 +38,9 @@ What is in which file, which skill uses it, and what each status means. To get s
 ## Order of the skills
 
 ```
+  start-job-search       at the beginning, or when you don't know what's next:
+        |                it runs the skills below for you
+        v
   import-data            optional: when you have old files
         |
         v
@@ -67,7 +70,8 @@ candidate-profile        once, then when something changes
                interview-prep     facts about the company, questions to ask
 ```
 
-Two shortcuts:
+Three shortcuts:
+- `start-job-search` looks at what is ready and runs the next skill. You can also call each skill yourself.
 - `check-status` runs `job-search` at the end, so you don't need to start both.
 - `apply` runs `create-cv` if the CV or letter is missing. Run `create-cv` yourself when you want to review the documents first.
 
@@ -75,6 +79,7 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 
 | Skill | Needs |
 |---|---|
+| [start-job-search](../skills/start-job-search/SKILL.md) | Nothing |
 | [import-data](../skills/import-data/SKILL.md) | Files in `import/` |
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Your answers, old CVs if you have them |
 | [job-search](../skills/job-search/SKILL.md) | The config, the profile, internet access |

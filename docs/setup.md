@@ -22,6 +22,8 @@ If you can't install plugins, see [Without the plugin](#without-the-plugin).
 
 ## 3. First run
 
+Say: `help me find a job`. Claude takes you through the steps below, one at a time, and next time goes on from where you stopped. You can also do them yourself:
+
 1. **Bring in old files, if you have any.** Put copies of old CVs and notes in `import/` and ask: `import my data`. See [Old files](#old-files).
 2. **Build the profile and the config.** Ask: `build my career file`. Claude asks about what is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
 3. **Find jobs.** Ask: `any new jobs?`. Suitable ones appear in `applications.md`, each with an ID.
