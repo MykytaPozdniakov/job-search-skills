@@ -185,7 +185,7 @@ You can edit `applications.md` and `search-config.md` by hand. Keep the headings
 
 ## Versions
 
-`main` is the stable version. New work goes into `develop` and is merged into `main` after a full run of the skills. [CHANGELOG.md](CHANGELOG.md) says what changed in each version and whether you need to do anything.
+`main` is the stable version. New work goes into `develop` and is merged into `main` after a full run of the skills. [CHANGELOG.md](CHANGELOG.md) says what changed in each version and whether you need to do anything. [ROADMAP.md](ROADMAP.md) lists ideas for what could come next.
 
 After an update, save the changed skills in Claude again: a new file in `skills/` doesn't change a saved skill.
 

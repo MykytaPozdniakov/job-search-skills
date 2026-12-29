@@ -14,7 +14,7 @@ This repository is public, and so are issues, discussions and pull requests. Bef
 | Suggest a new skill or a change | [Feature request](https://github.com/MykytaPozdniakov/job-search-skills/issues/new?template=feature_request.yml) |
 | Ask a question or show how you use the skills | [Discussions](https://github.com/MykytaPozdniakov/job-search-skills/discussions) |
 
-Look through the open issues first. If yours is already there, add your details to it.
+Look through the open issues and [ROADMAP.md](ROADMAP.md) first. If yours is already there, add your details to it.
 
 ## What helps most
 

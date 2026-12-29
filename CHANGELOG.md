@@ -6,7 +6,8 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
-Nothing yet.
+### Added
+- `ROADMAP.md`: ideas for what could come next, starting with Google Sheets and search analytics.
 
 ## 0.2.0 - 2026-12-29
 
