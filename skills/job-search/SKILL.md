@@ -162,7 +162,7 @@ If the person changed `Target`, `Limits` or `Gaps that are fine` since the last 
 Open the full post. Don't trust the search card, since location tags are often wrong. Check in this order and stop at the first "no":
 
 1. The job is open and is in neither `applications.md` nor `job-search-seen.md`, unless you are checking it again after a config change. Compare company and position as well as the link: a repost has a new link. If it is a repost, don't add a second row. Note the repost in the existing one, unless the person already said no to it.
-2. The person can work there: the place, commute or relocation fits the config, and their right to work and type of contract fit the job. "Remote" with no details about countries is a question for the recruiter, not a "yes".
+2. The person can work there: the place, commute or relocation fits the config, and their right to work and type of contract fit the job. "Remote" with no details about countries is a question for the recruiter, not a "yes". If the post or the job board accepts applications only from places where the person isn't, that is a "no", however well the rest fits.
 3. It breaks nothing in `Limits`, including the "Do not offer" list and working hours.
 4. The role and level match `Target`, and the profile covers the core of the job. Sort the requirements first:
    - **Core:** what most of the work consists of, such as the main profession, speciality or technology.
@@ -227,8 +227,10 @@ Last updated: <date>
 | candidate-profile | Creates this file and updates it when preferences change |
 | job-search | Everything |
 | create-cv | 1. Target, 6. Documents |
+| prettify-cv | 6. Documents |
 | apply | 2. Limits, 3. Job boards |
 | check-status | 3. Job boards: where replies can arrive |
+| interview-prep | 2. Limits, 6. Documents: language |
 
 **Related files:** `candidate-profile.md` (who the person is), `applications.md` (jobs found and their status)
 
@@ -283,5 +285,13 @@ Job boards and services not to use, with the reason.
 | Language | |
 | CV length | |
 | Base CV for each kind of role | |
+| Canva design for each kind of role | |
 | Style notes | |
+
+### CV customs by market
+
+Optional. If the job post says something else, the post wins. Ready rows with official sources: `examples/cv-markets.md` in the repository.
+
+| Market | Photo | Date of birth | Pages | Also | Official source, date checked |
+|---|---|---|---|---|---|
 ````

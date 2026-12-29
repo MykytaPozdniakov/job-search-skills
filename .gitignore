@@ -4,12 +4,15 @@
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
+!/ROADMAP.md
 !/LICENSE
 !/CONTRIBUTING.md
 !/.github/
 !/search-config.example.md
 !/skills/
 !/examples/
+!/docs/
+!/.claude-plugin/
 
 !/import/
 /import/*
@@ -26,3 +29,7 @@
 !/job-posts/
 /job-posts/*
 !/job-posts/.gitkeep
+
+!/interview-prep/
+/interview-prep/*
+!/interview-prep/.gitkeep

@@ -12,8 +12,10 @@ Example with a made-up person. Job boards change, so check them before use.
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](../skills/job-search/SKILL.md) | Everything |
 | [create-cv](../skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
+| [prettify-cv](../skills/prettify-cv/SKILL.md) | 6. Documents |
 | [apply](../skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
 | [check-status](../skills/check-status/SKILL.md) | 3. Job boards: where replies can arrive |
+| [interview-prep](../skills/interview-prep/SKILL.md) | 2. Limits, 6. Documents: language |
 
 **Related files:** `candidate-profile.md` (who the person is), `applications.md` (jobs found and their status)
 
@@ -98,5 +100,6 @@ Public channels with jobs in Ukraine, abroad and remote. Each one was opened on 
 |---|---|
 | Language | English |
 | CV length | One page |
-| Base CV for each kind of role | Backend: link to the Canva design |
+| Base CV for each kind of role | Backend: `import/backend-cv.docx` |
+| Canva design for each kind of role | Backend: link to the Canva design |
 | Style notes | Plain words, no buzzwords |

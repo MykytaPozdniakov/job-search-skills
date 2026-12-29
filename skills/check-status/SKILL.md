@@ -65,7 +65,7 @@ Run the `job-search` skill. It adds new jobs to the same file. If it can't run, 
 
 Put what needs action first:
 
-1. Needs an answer from the person: interviews, offers, questions, deadlines, each with a link to the message
+1. Needs an answer from the person: interviews, offers, questions, deadlines, each with a link to the message. For an interview, offer to run `interview-prep`
 2. Status changes: company, position, old and new status
 3. Jobs that are still `need manual input`
 4. Applications with no reply for more than 14 days. Offer to draft one short follow-up for each. Suggest it once per job, and add `follow-up suggested` to `Notes`
