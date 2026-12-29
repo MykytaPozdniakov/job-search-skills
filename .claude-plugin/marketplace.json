@@ -1,0 +1,12 @@
+{
+  "name": "job-search-skills",
+  "description": "Skills for the whole job search, for any profession.",
+  "owner": { "name": "Mykyta Pozdniakov" },
+  "plugins": [
+    {
+      "name": "job-search-skills",
+      "source": "./",
+      "description": "Skills for the whole job search, for any profession."
+    }
+  ]
+}

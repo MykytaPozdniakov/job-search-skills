@@ -8,9 +8,17 @@ Create a folder for your job search and give Claude access to it. Your files sta
 
 Claude also needs access to the internet to open job boards. In a cloud session, their hosts must be allowed in the network settings.
 
-## 2. Save the skills
+## 2. Install the plugin
 
-Download this repository to get the `skills/` folder. Save each skill in Claude: ask Claude to show its file as a skill card, or upload it in Claude's skill settings. You can skip `prettify-cv` if you don't use Canva.
+1. In Claude, open **Customize > Plugins** and choose **Add marketplace**.
+2. Paste `https://github.com/MykytaPozdniakov/job-search-skills`.
+3. Install **Job Search** from it, and turn on **Sync automatically** for the marketplace to get new versions.
+
+You don't need a GitHub account. The plugin is saved to your Claude account, so the skills work in chats, Cowork and Claude Code. It contains only text instructions: no programs, and no connectors.
+
+In Claude Code you can also type `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`.
+
+If you can't install plugins, see [Without the plugin](#without-the-plugin).
 
 ## 3. First run
 
@@ -69,5 +77,15 @@ Photo, date of birth, length and consent to data processing differ from country 
 
 ## Update to a new version
 
-1. Read [CHANGELOG.md](../CHANGELOG.md). Under "What you need to do", each version says which skills to save again and whether your files need a change.
-2. Download the new version and save those skills in Claude again. A new file in `skills/` doesn't change a saved skill.
+1. With **Sync automatically** on, new versions arrive by themselves. Otherwise open the marketplace in **Customize > Plugins** and choose **Check for updates**.
+2. Read [CHANGELOG.md](../CHANGELOG.md). Under "What you need to do", each version says whether your own files need a change.
+
+## Without the plugin
+
+You can save the skills one by one instead. They work the same, but you have to update them yourself.
+
+1. Download this repository to get the `skills/` folder.
+2. Save each skill in Claude: ask Claude to show its file as a skill card, or upload it in Claude's skill settings.
+3. After a new version, download it and save the changed skills again. A new file in `skills/` doesn't change a saved skill.
+
+Don't keep both. If you install the plugin later, delete the skills you saved by hand: otherwise Claude has two copies of each and may use the old one.

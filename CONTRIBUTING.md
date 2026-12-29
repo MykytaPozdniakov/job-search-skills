@@ -29,7 +29,7 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 
 1. Fork the repository and create a branch from `develop`. `main` is the stable version and gets changes only from `develop`, after a full run of the skills.
 2. Make one change per pull request.
-3. Try it: save the changed skill in Claude and run it on made-up data.
+3. Try it on made-up data: save the changed skill in Claude, or start Claude Code with `claude --plugin-dir .` to load them all.
 4. Add a line under "Unreleased" in [CHANGELOG.md](CHANGELOG.md). If people have to do something after updating, say so under "What you need to do".
 5. Open a pull request into `develop` and say what you ran and what happened.
 
@@ -60,6 +60,17 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 - **Use made-up people in examples,** and check that job boards and links open.
 
 You can use Claude or another assistant to prepare a change. Read the result yourself before you send it.
+
+## Releasing
+
+For the maintainer:
+
+1. Move "Unreleased" in the changelog to a version number and a date.
+2. Set the same number in `.claude-plugin/plugin.json`. Without a new number, people who installed the plugin may not get the update.
+3. Run `claude plugin validate . --strict`.
+4. Merge `develop` into `main`. People install from `main`, so nothing unfinished goes there.
+
+Don't change `name` in `.claude-plugin/` after a release, because every installation depends on it. The visible name is `displayName`. Don't add a `bin/` folder at the top level: the Claude app refuses to install a plugin that has one.
 
 ## License
 

@@ -99,6 +99,7 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 | `cv/` | One folder per job: `cv.md` with the text, the simple CV as PDF and Word, the designed PDF | create-cv, prettify-cv | Empty |
 | `skills/` | Text of the skills | | Yes |
 | `examples/` | Filled-in configs for made-up people, CV customs by market | | Yes |
+| `.claude-plugin/` | What Claude needs to install the skills as a plugin | | Yes |
 | `docs/` | Setup, features and this page | | Yes |
 | `CHANGELOG.md` | What changed in each version | | Yes |
 | `ROADMAP.md` | Ideas for what could come next | | Yes |
