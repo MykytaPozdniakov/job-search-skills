@@ -1,0 +1,73 @@
+# Setup
+
+Steps 1 to 3 are enough to find jobs and get a CV and a cover letter. They need no email, Canva or other connector. Everything after them is optional.
+
+## 1. Create a folder
+
+Create a folder for your job search and give Claude access to it. Your files stay there. If the folder is on your computer, the computer has to be on, with the Claude desktop app running.
+
+Claude also needs access to the internet to open job boards. In a cloud session, their hosts must be allowed in the network settings.
+
+## 2. Save the skills
+
+Download this repository to get the `skills/` folder. Save each skill in Claude: ask Claude to show its file as a skill card, or upload it in Claude's skill settings. You can skip `prettify-cv` if you don't use Canva.
+
+## 3. First run
+
+1. **Bring in old files, if you have any.** Put copies of old CVs and notes in `import/` and ask: `import my data`. See [Old files](#old-files).
+2. **Build the profile and the config.** Ask: `build my career file`. Claude asks about what is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
+3. **Find jobs.** Ask: `any new jobs?`. Suitable ones appear in `applications.md`, each with an ID.
+4. **Get a CV and a letter.** Ask: `create a CV for job 7`, with the ID of a job you like.
+
+If you got a list of jobs and a CV as a PDF, the setup works. [How it works](how-it-works.md) explains the files and statuses.
+
+## Old files
+
+Files in `import/` can be in any format Claude can read: PDF, Word, Markdown, text, images.
+
+| Put in `import/` | Goes to |
+|---|---|
+| Old CVs, a LinkedIn profile saved as PDF, certificates, project notes | `candidate-profile.md` |
+| Notes on the roles, pay or places you want | `search-config.md` |
+| A list or spreadsheet of jobs you applied to | `applications.md` |
+| `candidate-profile.md`, `search-config.md` or `applications.md` from an earlier version of these skills | The same file, in the current structure |
+
+Claude shows what it is going to add and asks about contradictions, for example two different dates for one job. Your files in `import/` are never changed. Before changing a file that already exists, it saves a copy in `import/backup/`.
+
+You can run it again after adding files: only new facts are added. Don't put passwords, passport scans or bank details there.
+
+## Search config
+
+`build my career file` fills in `search-config.md` with you. To write it by hand, start from the empty [template](../search-config.example.md), or look at a filled-in example: [software developer](../examples/search-config.software-developer.md) or [nurse](../examples/search-config.nurse.md).
+
+**To search in another field,** change `Target` and `Job boards`. The skills stay the same.
+
+### Job boards
+
+If you have no job boards yet, `job-search` suggests some for your field and country. If a board has a connector in Claude, connect it: Claude can then search there and read messages from companies. Without one, it uses the board's website, if it opens.
+
+Job boards sometimes limit requests. Claude skips that board and says so.
+
+### Telegram channels
+
+Channels that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. In a cloud session, allow the host `t.me`.
+
+Claude reads only the public channels you list, through their web page: no Telegram account, no access to your chats, nothing can be sent. Private channels and groups don't work this way. The [software developer example](../examples/search-config.software-developer.md) lists 12 channels with jobs in Ukraine, abroad and remote.
+
+### CV customs by country
+
+Photo, date of birth, length and consent to data processing differ from country to country. Copy the rows you need from [CV customs by market](../examples/cv-markets.md) into section 6. Every row there has an official source.
+
+## Optional features
+
+- [Replies from companies](features/company-replies.md): Claude finds answers to your applications in your email.
+- [Designed CV](features/designed-cv.md): a version of your CV with a design from Canva.
+
+### Daily run
+
+`check my applications` looks for replies and then for new jobs. It can run on a schedule: ask Claude to run it every day at a time when your computer is on.
+
+## Update to a new version
+
+1. Read [CHANGELOG.md](../CHANGELOG.md). Under "What you need to do", each version says which skills to save again and whether your files need a change.
+2. Download the new version and save those skills in Claude again. A new file in `skills/` doesn't change a saved skill.
