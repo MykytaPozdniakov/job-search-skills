@@ -18,6 +18,8 @@ This skill does no work of its own. It looks at what is ready and runs the next 
 
 ## Step 1. Look at what is ready
 
+If the person came with a job or a message from a recruiter, run `check-job` first. It works without a folder or a profile. Then offer to go on from here.
+
 Find the person's folder and go to the first line that applies:
 
 | What you see | What to do |

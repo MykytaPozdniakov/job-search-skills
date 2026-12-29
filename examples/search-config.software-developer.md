@@ -11,6 +11,7 @@ Example with a made-up person. Job boards change, so check them before use.
 | [import-data](../skills/import-data/SKILL.md) | Fills it in from old files |
 | [candidate-profile](../skills/candidate-profile/SKILL.md) | Creates this file and updates it when preferences change |
 | [job-search](../skills/job-search/SKILL.md) | Everything |
+| [check-job](../skills/check-job/SKILL.md) | 1. Target, 2. Limits |
 | [create-cv](../skills/create-cv/SKILL.md) | 1. Target, 6. Documents |
 | [prettify-cv](../skills/prettify-cv/SKILL.md) | 6. Documents |
 | [apply](../skills/apply/SKILL.md) | 2. Limits, 3. Job boards |
