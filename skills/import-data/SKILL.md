@@ -91,7 +91,7 @@ Ask for a "yes". Contradictions can wait: import the rest, keep the current valu
 1. Read each target file again right before writing.
 2. If it already exists, save a copy as `import/backup/<file name>-<date>-<time>.md` first.
 3. Create a missing file from its template.
-4. Add the approved facts. Change only what the plan named.
+4. Add the approved facts. Change only what the plan named. In every row you add to `applications.md`, write `imported` in `Notes`, before anything else that goes there: `check-status` then doesn't suggest a follow-up for each old application. Don't add it to rows that were already in the person's `applications.md`, or that come from an earlier version of it.
 5. In the profile's `Sources` line, add the files used and their dates.
 6. If other notes in the root folder repeat a fact that has now changed, such as an old answer for application forms, tell the person and offer to correct them. Other skills read those notes too.
 
