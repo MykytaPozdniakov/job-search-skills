@@ -62,6 +62,8 @@ Job boards sometimes limit requests. Claude skips that board and says so.
 
 Name the companies you would like to work for, and Claude checks their careers pages on every search, before the job boards. Tell Claude the names, or write them under `Target companies` in `search-config.md`, one per line. A link to the careers page is optional: Claude finds it.
 
+Claude may also suggest a company when its job didn't fit but the company does. It adds nothing without your yes. To add one yourself, say `follow this company`.
+
 This works best when Claude can use a browser, for example with the Claude in Chrome extension. Without one, the list may be out of date, and Claude says so. Some sites don't let programs in: you get the link and look yourself.
 
 To discover companies, you can search Google Jobs yourself: type a role and `jobs` into Google. It isn't available in every country. Google doesn't allow programs to read it, so give Claude the link to the company's own page.
