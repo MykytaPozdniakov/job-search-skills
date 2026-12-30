@@ -19,9 +19,15 @@ Write the files in English unless the person asks for another language. Talk to 
 
 ## Step 1. Find the sources
 
-Look in this order:
+If the person attached files to this chat, save a copy of each in `import/` first, under its own name, and work from the copy. Files in a chat are gone when the chat is over. If a file with that name is already there and it is different, add the date to the new name. Say in one sentence what you saved. Files with jobs to check go to `import/jobs/` instead.
 
-1. Files or links the person named in the request
+Don't save scans of passports, permits, licences or bank papers. Say that they aren't needed.
+
+If there is no folder yet, use the files now, and save them as soon as there is one. If a file can't be saved from here, ask the person to put it in `import/` themselves.
+
+Then look in this order:
+
+1. Files or links the person named in the request or attached
 2. The `import/` folder in the person's root folder. If it doesn't exist, create it and say what it is for. Leave `import/jobs/` out: it holds jobs to check, and `job-search` reads it
 3. The root folder itself, for files from an earlier version: a profile under another name, notes with preferences, or one of the three files with an older structure
 

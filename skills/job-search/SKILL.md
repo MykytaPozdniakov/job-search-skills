@@ -30,6 +30,8 @@ Take from them:
 
 An older profile may number its sections differently or hold the job preferences itself, so look by meaning, not number. If the config and the profile disagree about what the person wants, the config wins: say so and offer to correct the profile. If something is missing, check the person's notes. Ask for whatever is still missing in one message, and add the answers to the file they belong to.
 
+A search needs five things: the roles and level, the work format and places, where the person lives and may work, the minimum pay, and the kind of employment. If any of these fields is empty, ask before searching, with the questions in block 1 of step 3 of the `start-job-search` skill, and only about what is empty. `any` and `skipped` are answers: don't filter by such a field, and don't ask again. On a scheduled run, don't ask: search with what there is, and name the gap in the summary.
+
 Then open two working files:
 
 | File | Contents | If missing |
@@ -41,7 +43,7 @@ Then open two working files:
 
 Put it next to the profile, from the template at the end of this skill.
 
-1. Fill in `Target` and `Limits` from the profile, the person's notes and what they said in chat. Ask for the rest in one message. A search needs at least the roles, the places or work format, and the minimum pay.
+1. Fill in `Target` and `Limits` from the profile, the person's notes and what they said in chat. Ask for the rest as described above.
 2. Fill in `Job boards`, see step 2.
 3. Show the person the file and ask them to correct it. Then search.
 
@@ -184,7 +186,7 @@ If a message warns that an alert will be turned off, or none has come for more t
 
 ### Jobs the person collected
 
-The person can put jobs in `import/jobs/` as text with links, a spreadsheet, saved pages, PDFs or screenshots, or paste them into the chat. Look there on every search.
+The person can put jobs in `import/jobs/` as text with links, a spreadsheet, saved pages, PDFs or screenshots, or paste them into the chat. If they attach such a file to the chat, save a copy in `import/jobs/` first, so that the next chat has it too. Look there on every search.
 
 - The full post is there: check it as usual.
 - Only a link: open it if the site allows it. For LinkedIn and other sites that don't, look for the job on the company's website, as with emails.

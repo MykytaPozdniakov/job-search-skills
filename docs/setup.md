@@ -34,7 +34,7 @@ If you can't install plugins, see [Without the plugin](#without-the-plugin).
 Say: `help me find a job`. Claude takes you through the steps below, one at a time, and next time goes on from where you stopped. You can also do them yourself:
 
 1. **Bring in old files, if you have any.** Put copies of old CVs and notes in `import/` and ask: `import my data`. See [Old files](#old-files).
-2. **Build the profile and the config.** Ask: `build my career file`. Claude asks about what is still missing in your experience and what you are looking for, and completes `candidate-profile.md` and `search-config.md`.
+2. **Build the profile and the config.** Ask: `build my career file`. Claude asks up to nine short questions about what you are looking for, then about what is still missing in your experience, and completes `candidate-profile.md` and `search-config.md`.
 3. **Find jobs.** Ask: `any new jobs?`. Suitable ones appear in `applications.md`, each with an ID.
 4. **Get a CV and a letter.** Ask: `create a CV for job 7`, with the ID of a job you like.
 
@@ -42,7 +42,7 @@ If you got a list of jobs and a CV as a PDF, the setup works. [How it works](how
 
 ## Old files
 
-Files in `import/` can be in any format Claude can read: PDF, Word, Markdown, text, images.
+Files in `import/` can be in any format Claude can read: PDF, Word, Markdown, text, images. You can also attach a file to the chat, and Claude puts a copy in `import/` for you.
 
 | Put in `import/` | Goes to |
 |---|---|
