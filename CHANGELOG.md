@@ -11,15 +11,18 @@ Version numbers: the first number changes when your files need updating, the sec
 - Companies to follow: when a job doesn't fit or is closed but the company suits you, Claude offers to watch its careers page. It adds nothing without your yes. You can also say `follow this company`.
 - `create-cv` takes a second look at the CV and the letter before showing them: claims stronger than your profile, main requirements that got lost, empty lines. It also makes sure that sentences from the job post aren't copied into them.
 - Jobs from emails and lists: `job-search` can read the job alerts you get by email, for example from LinkedIn, and jobs you put in `import/jobs/`. It looks for each job on the company's own website and doesn't open links from the emails. Set it up by [the guide](docs/features/job-alerts.md).
+- Job boards to start with: a checked list for design, IT, medicine, Ukraine, Slovakia and remote work. `job-search` suggests from it when you have no boards yet, and looks closely at any other site before suggesting it.
+- An example config for a graphic designer.
 - `import-data` can take your past applications from a copy of your LinkedIn data.
 
 ### Changed
+- `job-search` also searches in the language of the country and by the board's own list of roles. Before showing jobs, it checks them once more, and shows three good ones rather than five with weak ones among them.
 - Before the first search, Claude asks up to nine short questions with ready answers: the kind of job, place, pay, languages, hours, moving, and what never to offer. It doesn't ask what your CV already says, and you can skip the second half.
 - Files you attach to a chat are saved in `import/`, so the next chat has them too. Scans of passports and similar papers are not saved.
 - `check-status` suggests follow-ups for up to three applications at a time, and none for applications you imported from old files.
 
 ### What you need to do
-- Nothing, if you use the plugin. If you save the skills one by one, save all of them again, except `apply`, `interview-prep` and `prettify-cv`.
+- Nothing, if you use the plugin. If you save the skills one by one, save all of them again, except `apply`, `interview-prep` and `prettify-cv`. `job-search` now has a second file, `job-boards.md`: upload the whole folder. Without that file, it finds job boards on the web.
 
 ## 0.4.0 - 2026-12-29
 
