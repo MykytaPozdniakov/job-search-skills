@@ -63,6 +63,7 @@ Searched from top to bottom.
 | DOU | `https://jobs.dou.ua/vacancies/?category=.NET&remote` | Not needed to browse | Email, employer's site | "за кордоном" means candidates abroad are accepted |
 | Telegram: remoteok | `https://t.me/s/remoteok` | Not needed, public channel | Link or contact in the post | Remote jobs in English. Many are US only, and posts repeat |
 | Telegram: itexpert_vacancies | `https://t.me/s/itexpert_vacancies` | Not needed, public channel | Link or contact in the post | Ukrainian recruiting agency. Many hardware and defence jobs in an office |
+| Email alerts: LinkedIn | Email from `jobalerts-noreply@linkedin.com` and `jobs-noreply@linkedin.com` | Email connector | Employer's site | No pay, date or description in the email. Letters from `messages-noreply@linkedin.com` are mostly news |
 
 ## 4. Search details
 

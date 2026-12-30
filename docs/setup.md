@@ -39,7 +39,7 @@ Files in `import/` can be in any format Claude can read: PDF, Word, Markdown, te
 |---|---|
 | Old CVs, a LinkedIn profile saved as PDF, certificates, project notes | `candidate-profile.md` |
 | Notes on the roles, pay or places you want | `search-config.md` |
-| A list or spreadsheet of jobs you applied to | `applications.md` |
+| A list or spreadsheet of jobs you applied to, or [your LinkedIn history](features/job-alerts.md#your-linkedin-history) | `applications.md` |
 | `candidate-profile.md`, `search-config.md` or `applications.md` from an earlier version of these skills | The same file, in the current structure |
 
 Claude shows what it is going to add and asks about contradictions, for example two different dates for one job. Your files in `import/` are never changed. Before changing a file that already exists, it saves a copy in `import/backup/`.
@@ -68,6 +68,10 @@ This works best when Claude can use a browser, for example with the Claude in Ch
 
 To discover companies, you can search Google Jobs yourself: type a role and `jobs` into Google. It isn't available in every country. Google doesn't allow programs to read it, so give Claude the link to the company's own page.
 
+### LinkedIn and other closed sites
+
+Claude doesn't read them, but it can read the job emails they send you, or a list you made: see [Jobs from emails and lists](features/job-alerts.md).
+
 ### Telegram channels
 
 Channels that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. In a cloud session, allow the host `t.me`.
@@ -80,6 +84,7 @@ Photo, date of birth, length and consent to data processing differ from country 
 
 ## Optional features
 
+- [Jobs from emails and lists](features/job-alerts.md): jobs from LinkedIn and other sites that Claude can't open.
 - [Replies from companies](features/company-replies.md): Claude finds answers to your applications in your email.
 - [Designed CV](features/designed-cv.md): a version of your CV with a design from Canva.
 

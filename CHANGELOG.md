@@ -10,6 +10,8 @@ Version numbers: the first number changes when your files need updating, the sec
 - Jobs from company websites: `job-search` checks the careers pages of your `Target companies` on every search, before the job boards. Name the companies, with or without a link. A list separated by commas still works.
 - Companies to follow: when a job doesn't fit or is closed but the company suits you, Claude offers to watch its careers page. It adds nothing without your yes. You can also say `follow this company`.
 - `create-cv` takes a second look at the CV and the letter before showing them: claims stronger than your profile, main requirements that got lost, empty lines. It also makes sure that sentences from the job post aren't copied into them.
+- Jobs from emails and lists: `job-search` can read the job alerts you get by email, for example from LinkedIn, and jobs you put in `import/jobs/`. It looks for each job on the company's own website and doesn't open links from the emails. Set it up by [the guide](docs/features/job-alerts.md).
+- `import-data` can take your past applications from a copy of your LinkedIn data.
 
 ## 0.4.0 - 2026-12-29
 

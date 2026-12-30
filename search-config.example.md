@@ -52,7 +52,7 @@ A job that breaks one of these is not offered.
 
 ## 3. Job boards
 
-Searched from top to bottom.
+Searched from top to bottom. Jobs that arrive by email are a row too: `Email alerts: <name>`, with the sender's address in `How to search`.
 
 | Job board | How to search | Sign-in | Replies and applying | Watch for |
 |---|---|---|---|---|
