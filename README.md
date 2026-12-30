@@ -31,22 +31,35 @@ The job and the candidate are invented.
 
 ## Quick start
 
+**You need the Claude desktop app, for Windows or Mac.** There is also a beta for Linux. Your profile, CVs and list of jobs are kept in a folder on your computer, and only the app can open it. In a browser or on a phone you can still ask if a job is worth it, but nothing is saved.
+
 You don't need email, Canva or any other connector to begin.
 
-Install the plugin:
+1. Install [the Claude app](https://claude.com/download) and sign in.
+2. In the app, open **Plugins**, choose **Add**, then **Add marketplace**.
+3. Paste this address:
 
-1. In Claude, open **Customize > Plugins** and choose **Add marketplace**.
-2. Paste `https://github.com/MykytaPozdniakov/job-search-skills`.
-3. Install **Job Search**.
-4. Turn on **Sync automatically** for the marketplace, so new versions arrive by themselves.
+   ```
+   https://github.com/MykytaPozdniakov/job-search-skills
+   ```
 
-In Claude Code: `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`
+4. Install **Job Search**.
+5. Turn on **Sync automatically** for the marketplace, so new versions arrive by themselves.
+6. Start a new chat and say: `help me find a job`
+
+If you don't see **Plugins**, look for **Customize > Plugins**: some work accounts still have the old menu.
+
+In Claude Code, type this instead of steps 2 to 5:
+
+```
+/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills
+```
 
 **Try it without any setup:** paste a job post, or a link to one, and ask `is this job worth it?` Claude asks three short questions and gives a rough answer. With a profile, the answer is more precise.
 
-Then start the search:
+What happens after `help me find a job`:
 
-1. Say: `help me find a job`. Claude asks for a folder to keep your files in, an old CV if you have one, and what you are looking for. Then it shows you the first jobs. You can stop at any time and say the same thing later to go on.
+1. Claude asks for a folder to keep your files in, an old CV if you have one, and what you are looking for. Then it shows you the first jobs. You can stop at any time and say the same thing later to go on.
 2. For a job you like: `create a CV for job 7`, then `apply to job 7`. You get the CV, the letter, the link and answers to copy.
 3. Send the application yourself, then say: `I applied to job 7`.
 
@@ -56,7 +69,7 @@ The number is the ID of the job in your list. A company name, job title or link 
 
 | Feature | Needs | Without it |
 |---|---|---|
-| Profile, job search, simple CV and cover letter, interview cheat sheet | A folder on your computer, internet access | This is the base |
+| Profile, job search, simple CV and cover letter, interview cheat sheet | The desktop app, a folder on your computer, internet access | This is the base |
 | [Replies from companies](docs/features/company-replies.md) | Email, such as Gmail | Only job board messages are checked, and you tell Claude about the rest |
 | [Jobs from emails and lists](docs/features/job-alerts.md), such as LinkedIn alerts | Email, such as Gmail | You paste the jobs yourself |
 | [Designed CV](docs/features/designed-cv.md) | Canva | You still have the simple CV |
