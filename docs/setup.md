@@ -4,19 +4,28 @@ Steps 1 to 3 are enough to find jobs and get a CV and a cover letter. They need 
 
 ## 1. Create a folder
 
-Create a folder for your job search and give Claude access to it. Your files stay there. If the folder is on your computer, the computer has to be on, with the Claude desktop app running.
+Install [the Claude desktop app](https://claude.com/download) if you don't have it: only the app can open a folder on your computer. Then create a folder for your job search and give Claude access to it. Your files stay there. The computer has to be on, with the app running.
 
 Claude also needs access to the internet to open job boards. In a cloud session, their hosts must be allowed in the network settings.
 
 ## 2. Install the plugin
 
-1. In Claude, open **Customize > Plugins** and choose **Add marketplace**.
-2. Paste `https://github.com/MykytaPozdniakov/job-search-skills`.
+1. In the app, open **Plugins**, choose **Add**, then **Add marketplace**. If you don't see **Plugins**, look for **Customize > Plugins**.
+2. Paste this address:
+
+   ```
+   https://github.com/MykytaPozdniakov/job-search-skills
+   ```
+
 3. Install **Job Search** from it, and turn on **Sync automatically** for the marketplace to get new versions.
 
 You don't need a GitHub account. The plugin is saved to your Claude account, so the skills work in chats, Cowork and Claude Code. It contains only text instructions: no programs, and no connectors.
 
-In Claude Code you can also type `/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills`.
+In Claude Code you can type this instead:
+
+```
+/plugin install job-search-skills --marketplace MykytaPozdniakov/job-search-skills
+```
 
 If you can't install plugins, see [Without the plugin](#without-the-plugin).
 
@@ -94,7 +103,7 @@ Photo, date of birth, length and consent to data processing differ from country 
 
 ## Update to a new version
 
-1. With **Sync automatically** on, new versions arrive by themselves. Otherwise open the marketplace in **Customize > Plugins** and choose **Check for updates**.
+1. With **Sync automatically** on, new versions arrive by themselves. Otherwise open the marketplace in **Plugins** and choose **Check for updates**.
 2. Read [CHANGELOG.md](../CHANGELOG.md). Under "What you need to do", each version says whether your own files need a change.
 
 To hear about new versions by email, choose **Watch > Custom > Releases** on the [GitHub page](https://github.com/MykytaPozdniakov/job-search-skills). You need a GitHub account for that.

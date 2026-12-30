@@ -46,6 +46,7 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 | `CHANGELOG.md` | What has changed |
 
 - **Write each fact in one place** and link to it from the others.
+- **Put an address or a command that people copy in its own code block,** with nothing after it. Inside a sentence, the full stop gets copied too, and the address doesn't work.
 - **If the setup of a feature changes, change its page in the same pull request.**
 - **Add a page in `docs/features/` together with the feature,** not before. A feature needs one if it needs a new connector, account or access, if its setup takes more than three steps, or if it changes what data Claude sees or where it goes. Use the headings of the pages that are there. Under "What Claude can see and change", write only what the skill says.
 
