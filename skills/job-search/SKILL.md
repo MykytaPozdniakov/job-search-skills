@@ -1,6 +1,6 @@
 ---
 name: job-search
-description: Search job boards for vacancies that match search-config.md and the candidate's profile, and track them in applications.md. Use for "find me a job", "any new jobs?", "search for vacancies".
+description: Search job boards for vacancies that match search-config.md and the candidate's profile, and track them in applications.md. Use for "find me a job", "any new jobs?", "search for vacancies", "follow this company".
 ---
 
 # Job search
@@ -135,6 +135,27 @@ Check the companies in `Target companies` on every search, before the job boards
 
 With more than 20 companies, check the ones not checked for longest first, and say which are left. Keep the date in `Resources`: one row per company, with its careers page as the link.
 
+#### Companies to follow
+
+A job may not fit while the company does. After showing the list of jobs, suggest following up to three such companies, in one question, with a short reason for each:
+
+- the company fits `Target` and `Limits`, but this job is a different level, role or place
+- the job fitted, but it is closed
+
+Don't suggest:
+- a company that is already in `Target companies` or on the "Do not offer" list, or that was ruled out for a reason that covers all its jobs, such as its country or industry
+- a hidden employer, or a recruiting agency. If the agency names its client, suggest the client
+- a company with signs of fraud, see step 4 of `check-job`
+- a company the person has already said no to
+
+If the person agrees, find the careers page as described above and add the company to `Target companies`. If there is no page, add the name and say so. If the companies are written in one line, turn them into a list first. If the person says no, add a line to `job-search-seen.md`, so that nobody asks again: `date | - | - | company, careers page | not following: the person said no`. Such a line is about the company's website, not a job: new jobs from this company on job boards are still shown.
+
+If they ask to follow a company themselves, add it without another question, even after an earlier no.
+
+Don't ask on the person's very first list, where the one question is which job to prepare. On a scheduled run, only name these companies in the summary and change nothing.
+
+When there are more than 20 companies, suggest removing up to three that have been checked but never brought a job to `applications.md`. Do this at most once per search, in the same question, and remove only what the person agrees to.
+
 ### Public Telegram channels
 
 A channel that posts jobs is a job board like any other: one row in the config, named `Telegram: <channel>`. Read only the channels listed there.
@@ -221,6 +242,8 @@ For each chosen job, tell the person:
 Mention that `create-cv` can prepare documents for any of them by ID, and `apply` puts together everything needed to apply.
 
 Then one line on which target companies and job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add jobs with 1 or 2 to fill the list.
+
+If there are companies worth following, suggest them now: see "Companies to follow" in step 2.
 
 If the person turns a job down and gives a reason that would apply to other jobs, such as an industry or working hours, offer to add it to `Limits` in the config.
 

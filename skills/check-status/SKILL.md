@@ -95,6 +95,7 @@ Put what needs action first:
 
 1. Needs an answer from the person: interviews, offers, questions, deadlines, each with a link to the message. For an interview, offer to run `interview-prep`
 2. Status changes: company, position, old and new status
+   If a job with `Fit` 4 or 5 became `rejected` or `closed`, the company may have another one later. Add one calm sentence offering to follow it, by "Companies to follow" in step 2 of `job-search`. If `job-search` has companies to suggest too, put them all in one question, three at most
 3. Jobs that are still `need manual input`
 4. Applications with no reply for more than 14 days. Offer to draft one short follow-up for each. Suggest it once per job, and add `follow-up suggested` to `Notes`
 5. New jobs from `job-search`
