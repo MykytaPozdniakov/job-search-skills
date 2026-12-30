@@ -57,13 +57,13 @@ You can run it again after adding files: only new facts are added. Don't put pas
 
 ## Search config
 
-`build my career file` fills in `search-config.md` with you. To write it by hand, start from the empty [template](../search-config.example.md), or look at a filled-in example: [software developer](../examples/search-config.software-developer.md) or [nurse](../examples/search-config.nurse.md).
+`build my career file` fills in `search-config.md` with you. To write it by hand, start from the empty [template](../search-config.example.md), or look at a filled-in example: [software developer](../examples/search-config.software-developer.md), [graphic designer](../examples/search-config.graphic-designer.md) or [nurse](../examples/search-config.nurse.md).
 
 **To search in another field,** change `Target` and `Job boards`. The skills stay the same.
 
 ### Job boards
 
-If you have no job boards yet, `job-search` suggests some for your field and country. If a board has a connector in Claude, connect it: Claude can then search there and read messages from companies. Without one, it uses the board's website, if it opens.
+If you have no job boards yet, `job-search` suggests some for your field and country. It starts with a [checked list](../skills/job-search/job-boards.md) and searches the web for the rest. If a board has a connector in Claude, connect it: Claude can then search there and read messages from companies. Without one, it uses the board's website, if it opens.
 
 Job boards sometimes limit requests. Claude skips that board and says so.
 

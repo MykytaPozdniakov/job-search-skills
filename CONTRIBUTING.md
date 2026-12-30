@@ -19,6 +19,7 @@ Look through the open issues and [ROADMAP.md](ROADMAP.md) first. If yours is alr
 ## What helps most
 
 - An example search config for another profession or country, like the ones in [examples/](examples/).
+- Job boards for your profession or country in [job-boards.md](skills/job-search/job-boards.md). Open each link yourself and write the date. Leave out boards that cost money to look at, need an account to browse, or ask for free work as a contest. If a site asks AI programs to stay away, for example in its `robots.txt`, put it in the last table.
 - A fix for a step that Claude misreads or skips.
 - Clearer wording in the guide.
 - Reports from a full run: which skills you ran, in what order, and where they stopped.
@@ -52,7 +53,7 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 
 ## Rules for skills
 
-- **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill.
+- **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill. The one exception is `skills/job-search/job-boards.md`, a checked list that helps with the first search. After that, `job-search` uses the person's own config.
 - **Keep the shared names.** Section numbers, column names and statuses are used by several skills. If one changes, change it everywhere.
 - **Update both copies of the config template:** `search-config.example.md` and the end of `skills/job-search/SKILL.md`.
 - **Ask before acting for the person.** A skill never fills in or sends an application, and never creates an account or shares data without a clear "yes".

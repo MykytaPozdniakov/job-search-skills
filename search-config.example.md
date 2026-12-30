@@ -1,6 +1,6 @@
 # Search config
 
-What to look for and where. Change this file to change the search: the skills hold no job titles, industries or job boards of their own.
+What to look for and where. Change this file to change the search: the skills look only for what is written here.
 
 Last updated: <date>
 
