@@ -73,6 +73,7 @@ Keep the message short: the jobs, then one question, which of them to prepare fi
 Name the limits the search used, such as the minimum pay and the places, and ask if they are right when the person didn't say them in this conversation. An old file or a job board profile may be out of date.
 
 Offer extras only when they become useful, one at a time:
+- companies the person dreams of working for, once they have chosen a job from the first list. Save the names in `Target companies` in the config, and `job-search` checks their careers pages on every search
 - email, after the first application is sent, so that Claude can find replies
 - Canva, when the person wants a nicer CV to send to someone directly
 - a daily check, after a few applications

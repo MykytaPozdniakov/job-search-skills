@@ -23,6 +23,7 @@ Take from them:
 |---|---|---|
 | Field, roles, level, format, places | Config, 1. Target | Filters and assessment |
 | Pay, hours, exclusions | Config, 2. Limits | Ruling out |
+| Companies the person wants to join | Config, 1. Target | Searching |
 | Job boards and how to search them | Config, 3 to 5 | Searching |
 | Country, right to work, contract type | Profile, 3. Location and right to work | Ruling out by location |
 | Experience and skills | Profile, 5 and 6 | Matching requirements |
@@ -49,7 +50,7 @@ Put it next to the profile, from the template at the end of this skill.
 Put it in the person's folder next to the profile, or in the project files if there is no folder. Check both places first: there must be only one copy, or statuses will drift apart.
 
 1. Start from the template below.
-2. List in `Resources` the job boards from the config, one row each.
+2. List in `Resources` the target companies and job boards from the config, one row each.
 3. If `job-search-seen.md` already exists, copy into the table the jobs that were shown to the person or that they applied to. Leave out rejected ones.
 4. Tell the person the file was created and link it.
 
@@ -91,7 +92,7 @@ Don't rename headings, columns or statuses, because other skills rely on them. `
 |---|---|
 | ID | Next whole number, starting from 1. Never change or reuse one: the person and other skills refer to a job by it |
 | Found | Date the job was found, `YYYY-MM-DD` |
-| Resource | Job board, named as in the config |
+| Resource | Job board, named as in the config, or `company site` |
 | Company | Company name only, spelled as in the job post, so the person can copy it into a LinkedIn or web search. If the post hides the employer, `not disclosed` |
 | Position | `[Job title](link)`. The same link must not appear twice |
 | Fit | Score from 1 to 5, see step 4 |
@@ -103,23 +104,36 @@ Don't rename headings, columns or statuses, because other skills rely on them. `
 
 ### Later runs
 
-Read the file again right before writing, because the person or another skill may have changed it. Add new rows and update `Last checked` for the job boards. Don't overwrite existing rows, contacts, statuses, documents or notes. Set the status only for rows you add: `just found`. `create-cv`, `apply` and `check-status` change it later. If the person tells you another status, record it.
+Read the file again right before writing, because the person or another skill may have changed it. Add new rows and update `Last checked` for the companies and job boards. Don't overwrite existing rows, contacts, statuses, documents or notes. Set the status only for rows you add: `just found`. `create-cv`, `apply` and `check-status` change it later. If the person tells you another status, record it.
 
 If the file can't be reached, for example because the person's computer is off, don't create a second one. Show the jobs in your reply and mark them `not in applications.md` in the log. Move them into the table on the next run.
 
 ## Step 2. Choose job boards
 
-Use the job boards in the config, section 3, from top to bottom. If the person added one to `Resources` in `applications.md`, use it too and add it to the config.
+Use the job boards in the config, section 3, from top to bottom. If the person added one to `Resources` in `applications.md`, use it too and add it to the config: a job board to section 3, a company to `Target companies`.
 
 If the config lists none, build the list for this person's field and country:
 
-1. Search the web for job boards that fit: general ones for the country, specialist ones for the field, professional associations, public employment services, and careers pages of target companies. Include any job board that has a connector here.
+1. Search the web for job boards that fit: general ones for the country, specialist ones for the field, professional associations, and public employment services. Include any job board that has a connector here.
 2. Open each one. Check that it has live jobs in this field and place, whether browsing needs an account, and what it costs.
 3. Suggest three to five, with one line on each. Write the ones the person agrees to in the config, and paid or empty ones in `Skip` with the reason.
 
 If a job board changes how it works or what it costs, tell the person and update the config.
 
 Whatever the config says, don't collect data from LinkedIn or apply there automatically, because the account can be restricted. The person searches there and sends links. Don't use mass auto-apply services.
+
+### Target companies
+
+Check the companies in `Target companies` on every search, before the job boards. The list may also be written in one line, separated by commas.
+
+1. If there is no link to the careers page, find it from the company's own website and add it to the config. Make sure it is the right company: many share a name. Don't guess addresses: a wrong one can look like a company with no jobs.
+2. Open the page in a browser if you have one. Pages loaded without a browser may be an old copy: if that is all you have, say so, and check that each job you show is still open. A live page with an apply button counts as open, even if a date in its code has passed.
+3. Many companies keep their jobs on Greenhouse, Lever, Ashby or a similar system. Follow the link from the careers page. Use the page's own search and filters, and read titles and places first. Open only the posts that match `Target`.
+4. Check that you have the whole list. The text of a page may hold only one department or the first page: compare it with the number the page shows, or look for more pages.
+5. If the site asks not to be read by programs, checks that you are human, doesn't open or needs an account, say so and give the person the link. Don't look for a way around it.
+6. No suitable jobs is a normal result. Say it in one line for all such companies.
+
+With more than 20 companies, check the ones not checked for longest first, and say which are left. Keep the date in `Resources`: one row per company, with its careers page as the link.
 
 ### Public Telegram channels
 
@@ -206,7 +220,7 @@ For each chosen job, tell the person:
 
 Mention that `create-cv` can prepare documents for any of them by ID, and `apply` puts together everything needed to apply.
 
-Then one line on which job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add jobs with 1 or 2 to fill the list.
+Then one line on which target companies and job boards were checked and which didn't open, and a link to `applications.md`. If nothing fits, say so. Don't add jobs with 1 or 2 to fill the list.
 
 If the person turns a job down and gives a reason that would apply to other jobs, such as an industry or working hours, offer to add it to `Limits` in the config.
 
@@ -252,7 +266,8 @@ Last updated: <date>
 | Nice to have | |
 | Gaps that are fine: how many missing requirements, and which kind | Up to 2 that can be learned on the job |
 
-**Target companies:** <companies the person wants to join>
+**Target companies:**
+- <company the person wants to join>: <link to its careers page, if known>
 
 ## 2. Limits
 

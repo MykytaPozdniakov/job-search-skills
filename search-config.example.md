@@ -35,7 +35,8 @@ Last updated: <date>
 | Nice to have | |
 | Gaps that are fine: how many missing requirements, and which kind | Up to 2 that can be learned on the job |
 
-**Target companies:** <companies the person wants to join>
+**Target companies:**
+- <company the person wants to join>: <link to its careers page, if known>
 
 ## 2. Limits
 
