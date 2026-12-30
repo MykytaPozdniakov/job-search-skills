@@ -30,7 +30,7 @@ Take from them:
 
 An older profile may number its sections differently or hold the job preferences itself, so look by meaning, not number. If the config and the profile disagree about what the person wants, the config wins: say so and offer to correct the profile. If something is missing, check the person's notes. Ask for whatever is still missing in one message, and add the answers to the file they belong to.
 
-A search needs five things: the roles and level, the work format and places, where the person lives and may work, the minimum pay, and the kind of employment. If any of these fields is empty, ask before searching, with the questions in block 1 of step 3 of the `start-job-search` skill, and only about what is empty. `any` and `skipped` are answers: don't filter by such a field, and don't ask again. On a scheduled run, don't ask: search with what there is, and name the gap in the summary.
+A search needs five things: the roles and level, the work format and places, where the person lives and may work, the minimum pay, and the languages they can work in. If any of these fields is empty, ask before searching, with the questions in block 1 of step 3 of the `start-job-search` skill, and only about what is empty. `any` and `skipped` are answers: don't filter by such a field, and don't ask again. On a scheduled run, don't ask: search with what there is, and name the gap in the summary.
 
 Then open two working files:
 

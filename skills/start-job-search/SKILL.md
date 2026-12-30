@@ -72,10 +72,10 @@ If `import-data` found a preference in an old file, such as pay or place, don't 
 | Question | Options | Where it goes |
 |---|---|---|
 | What kind of job, and at what level? | From the CV, to correct | Config 1: `Roles`, `Level` |
-| Where do you want to work from? | Remote, hybrid, on-site, doesn't matter. For the last three, which cities | Config 1: `Work format`, `Where the job can be` |
+| Where do you want to work from? | Remote, hybrid, on-site, doesn't matter. If an office is possible: which cities. If remote is possible: companies from which country, the one they live in, their home country or any | Config 1: `Work format`, `Where the job can be` |
 | Where do you live, and in which countries can you work without an employer's help with a visa? | Their own words | Profile 3 |
 | What is the least you would work for? | Amount and currency, per month, year or hour, before or after tax | Config 2: `Minimum pay` |
-| What kind of employment? | Full-time, part-time, contract or freelance, internship, doesn't matter | Config 1: `Employment` |
+| Which languages can you work in, and how well? | Language and level | Profile 1: `Languages` |
 
 If there is no CV, also ask with the first question what they did in their last one or two jobs and for how long. Save it in the profile: a search can't judge the fit without it.
 
@@ -84,11 +84,13 @@ If there is no CV, also ask with the first question what they did in their last 
 | Question | Options | Where it goes |
 |---|---|---|
 | Would you move for a job? | No, within the country, to another country and which, only with help with a visa | Profile 3: `Relocation`, Config 1: `Where the job can be` |
-| Which languages can you work in? | Language and level | Profile 1: `Languages` |
+| What kind of employment? | Full-time, part-time, contract or freelance, internship, doesn't matter | Config 1: `Employment` |
 | What hours suit you? | Regular, flexible, shifts, no nights or weekends, a time zone | Config 2: `Working hours` |
 | What should I never offer? | Industries, countries, companies, agencies | Config 2: `Do not offer` |
 
-You can replace one question of this block with one that decides more in their profession, such as a licence for a nurse, a portfolio for a designer or a driving licence for a driver.
+The country where a person lives and the country of the employer are two different things: someone in Slovakia may want a remote job in a Ukrainian company. Write both, for example `Remote: companies in Ukraine or the EU. On-site: Bratislava`. Never guess a country from the person's name or the language they write in: ask.
+
+You can replace one question of block 2 with one that decides more in their profession, such as a licence for a nurse, a portfolio for a designer or a driving licence for a driver.
 
 ### What to be careful with
 

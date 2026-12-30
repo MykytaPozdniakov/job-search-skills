@@ -14,7 +14,7 @@ Version numbers: the first number changes when your files need updating, the sec
 - `import-data` can take your past applications from a copy of your LinkedIn data.
 
 ### Changed
-- Before the first search, Claude asks up to nine short questions with ready answers: the kind of job, place, pay, hours, moving, and what never to offer. It doesn't ask what your CV already says, and you can skip the second half.
+- Before the first search, Claude asks up to nine short questions with ready answers: the kind of job, place, pay, languages, hours, moving, and what never to offer. It doesn't ask what your CV already says, and you can skip the second half.
 - Files you attach to a chat are saved in `import/`, so the next chat has them too. Scans of passports and similar papers are not saved.
 - `check-status` suggests follow-ups for up to three applications at a time, and none for applications you imported from old files.
 
