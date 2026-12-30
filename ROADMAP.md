@@ -8,6 +8,18 @@ Have an idea, or want to work on one of these? [Open a feature request](https://
 
 ## Exploring now
 
+### Interview notes
+
+After an interview, tell Claude how it went while you still remember it. It writes down what was asked, which answers went well or badly, and what you learned about the job. Each interview then makes the next one easier:
+- a gap or a good story goes into the profile, after you agree
+- the next `interview-prep` sheet for the same company starts from what was already discussed
+- something that keeps going badly becomes visible after a few interviews
+
+To decide:
+- Where the notes live: next to the `interview-prep` sheet, or in a file of their own.
+- How to keep it short, because nobody wants a long form after an interview.
+- Past questions are notes about that interview, not a prediction of what the next company will ask.
+
 ### Applications in Google Sheets
 
 Keep the applications list in a Google Sheet instead of `applications.md`, so it can be sorted, filtered and opened from a phone.
@@ -33,7 +45,6 @@ What it needs first:
 
 ## Ideas for later
 
-- **Interview notes.** Write down what was asked and what went badly, and use it to improve the profile and the next `interview-prep` sheet.
 - **Follow-ups.** `check-status` already suggests writing to companies that haven't replied. It could keep track of when to write and when to stop.
 - **Learning from the results.** Use the analytics to suggest changes to the search config, for example dropping a job board that never brings replies.
 - **Skill gaps.** Collect the requirements that are missing most often in suitable jobs, to show what is worth learning next.
