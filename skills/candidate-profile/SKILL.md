@@ -43,6 +43,7 @@ Ask **one question at a time**, starting with what affects the search most:
 2. The last two jobs: what the organization or product was, what the person did themselves, what was hard, how it ended.
 3. Earlier jobs, education, languages.
 4. Interview stories.
+5. Companies they would like to join, for `Target companies` in the config. Leave this until after the first list of jobs.
 
 Answers may be long, out of order or dictated. Sort them into sections yourself, save the file, and say briefly what you added. If the person doesn't remember exact numbers, an order of magnitude marked "approximately" is fine. "I don't remember" and "skip" are answers too: leave `[fill in]` and move on.
 

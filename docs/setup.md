@@ -58,6 +58,14 @@ If you have no job boards yet, `job-search` suggests some for your field and cou
 
 Job boards sometimes limit requests. Claude skips that board and says so.
 
+### Companies you want to join
+
+Name the companies you would like to work for, and Claude checks their careers pages on every search, before the job boards. Tell Claude the names, or write them under `Target companies` in `search-config.md`, one per line. A link to the careers page is optional: Claude finds it.
+
+This works best when Claude can use a browser, for example with the Claude in Chrome extension. Without one, the list may be out of date, and Claude says so. Some sites don't let programs in: you get the link and look yourself.
+
+To discover companies, you can search Google Jobs yourself: type a role and `jobs` into Google. It isn't available in every country. Google doesn't allow programs to read it, so give Claude the link to the company's own page.
+
 ### Telegram channels
 
 Channels that post jobs work as job boards too. Add a row to `Job boards` named `Telegram: <channel>` with the link `https://t.me/s/<channel>`. In a cloud session, allow the host `t.me`.
