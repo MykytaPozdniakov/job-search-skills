@@ -9,6 +9,7 @@ Version numbers: the first number changes when your files need updating, the sec
 ### Added
 - Jobs from company websites: `job-search` checks the careers pages of your `Target companies` on every search, before the job boards. Name the companies, with or without a link. A list separated by commas still works.
 - Companies to follow: when a job doesn't fit or is closed but the company suits you, Claude offers to watch its careers page. It adds nothing without your yes. You can also say `follow this company`.
+- `create-cv` takes a second look at the CV and the letter before showing them: claims stronger than your profile, main requirements that got lost, empty lines. It also makes sure that sentences from the job post aren't copied into them.
 
 ## 0.4.0 - 2026-12-29
 

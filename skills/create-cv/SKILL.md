@@ -19,7 +19,7 @@ Write documents in the language set in `search-config.md`, section 6. If it isn'
 ## Step 2. Find the job
 
 1. Look it up in `applications.md` by ID, then by link, then by company or title. If several rows match, list them and ask which one.
-2. If it isn't there but the person gave a link, use the link and add a row in step 8.
+2. If it isn't there but the person gave a link, use the link and add a row in step 9.
 3. If the person named no job, show the rows with the status `just found` and ask.
 
 Open the full job post from its link, through a connector if the job board has one. Don't work from the row's notes or a search card. If the post won't open, ask the person to paste the text. If the job is closed, say so before doing any work.
@@ -61,6 +61,8 @@ Rules for every line in both documents:
 - Keep "integrated", "contributed to" and "led" as the profile has them. Don't raise the person's role.
 - Follow confidentiality notes. Use the safe wording for clients and products.
 - Use the post's own term only when it means the same thing as the experience in the profile.
+- Take names of tools, methods, certificates and the job title from the post exactly, when the profile supports them. Software and recruiters search for them.
+- Don't take the post's sentences or its informal words. If a line would sound odd when the person says it about their own work, rewrite it from the facts in the profile. The same goes for slogans from the company's website.
 - Titles, employers and dates stay the same as in the person's main CV. If the main CV and the profile disagree, ask.
 
 ## Step 4. Write the CV
@@ -94,7 +96,7 @@ Then make a Word file from it, and a PDF from the Word file, in the same folder.
 - The paper size of the employer's country, usually A4 and in some countries Letter. Set it yourself: tools often default to Letter.
 - Length: what the job post asks for, then `CV length` in the config, then `Pages` in the market's row, otherwise 2 pages at most. Cut weaker bullets rather than shrinking the font.
 
-If files can't be made here, keep `cv.md`, say so, and set `need manual input` in step 8.
+If files can't be made here, keep `cv.md`, say so, and set `need manual input` in step 9.
 
 ## Step 5. Check how software reads it
 
@@ -133,11 +135,31 @@ Write it the way the person would say it: plain words, specific facts, sentences
 
 Read `cv.md` and the letter as they were saved, not from memory. List every number, date, job title, employer, skill, certificate and result in them, and find each one in the profile or in what the person told you. Remove or correct anything you can't find. If `cv.md` changes, make the Word file and the PDF again. Then check that the CV and the letter agree with each other, and that contact details and links are right.
 
-## Step 7. Show the result
+### Check for the post's sentences
+
+Compare `cv.md` and the letter with the saved post. Look for five or more words in a row that are the same. Names, job titles and lists of tools don't count. Rewrite the rest from the facts in the profile: recruiters recognise their own text, and the person has to be able to explain every line in an interview.
+
+## Step 7. Take a second look
+
+Have the CV and the letter read by someone who didn't write them. If you can start a separate agent, give it only the job post, the profile, `cv.md` and the letter, not your reasoning. Otherwise read them again yourself from the start, as the hiring manager.
+
+Ask for no more than five remarks, most important first:
+- a main requirement the profile covers but the CV doesn't show, or shows too low
+- a claim the profile doesn't support, or one that is stronger than the profile
+- a line that says nothing about this person: it could be in anyone's CV
+- sentences taken from the post
+- the CV and the letter saying different things
+
+The reader only gives remarks. Check each one against the profile before you change anything, and leave out what isn't true. A remark such as "add Kubernetes" is no reason to add it if the profile doesn't have it. What the person told you in this conversation counts as well, even though the reader couldn't see it.
+
+One round is enough: more of them make the text smooth and empty. Don't give a score. If `cv.md` changed, make the files again and repeat step 5.
+
+## Step 8. Show the result
 
 Give the person:
 - links to the PDF, the Word file and the letter
 - the result of the reading check in one line
+- what changed after the second look, in one line. If nothing did, leave it out
 - the market, the customs used and their source, if a row was used or is missing
 - how the job matches: strong, partial and missing, in a few lines
 - what was put first or left out for this job
@@ -147,7 +169,7 @@ Ask for corrections. Make them in `cv.md` first, then make the same files again,
 
 End with one line: to send the CV to a person rather than through a form, they can say "make the CV for job 7 look nice".
 
-## Step 8. Update `applications.md`
+## Step 9. Update `applications.md`
 
 Read the file again right before writing. In the row for this job:
 - `Documents`: links to the PDF, labelled `CV`, and to the letter, labelled `Letter`. Keep the links that are there
