@@ -17,7 +17,7 @@ Say `check my applications`. You get, in this order:
 
 - what needs your answer: interviews, offers, questions, deadlines, with links to the messages
 - which statuses changed
-- applications with no reply for more than 14 days, with an offer to draft a follow-up
+- applications with no reply for more than 14 days, with an offer to draft a follow-up: up to three at a time, and not for old applications you imported
 - new jobs, because the search runs at the end
 
 It can also [run every day](../setup.md#daily-run). What the statuses mean is in [How it works](../how-it-works.md#statuses).

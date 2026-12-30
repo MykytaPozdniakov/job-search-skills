@@ -13,6 +13,12 @@ Version numbers: the first number changes when your files need updating, the sec
 - Jobs from emails and lists: `job-search` can read the job alerts you get by email, for example from LinkedIn, and jobs you put in `import/jobs/`. It looks for each job on the company's own website and doesn't open links from the emails. Set it up by [the guide](docs/features/job-alerts.md).
 - `import-data` can take your past applications from a copy of your LinkedIn data.
 
+### Changed
+- `check-status` suggests follow-ups for up to three applications at a time, and none for applications you imported from old files.
+
+### What you need to do
+- Nothing, if you use the plugin. If you save the skills one by one, save all of them again, except `apply`, `interview-prep` and `prettify-cv`.
+
 ## 0.4.0 - 2026-12-29
 
 ### Added
