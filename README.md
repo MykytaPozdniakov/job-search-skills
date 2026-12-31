@@ -2,6 +2,8 @@
   <img src="docs/images/banner.svg" alt="Everyone sells shovels. These are free. Job search skills for Claude." width="100%">
 </p>
 
+English · [Українська](README.uk.md)
+
 # Job search skills for Claude
 
 **Find jobs, check them, tailor your CV and get ready for interviews. For any profession.**
