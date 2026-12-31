@@ -1,6 +1,6 @@
 # Search config: registered nurse, living in Leeds, UK
 
-What to look for and where. Change this file to change the search: the skills hold no job titles, industries or job boards of their own.
+What to look for and where. Change this file to change the search: the skills look only for what is written here.
 
 Example with a made-up person. Job boards change, so check them before use.
 
@@ -35,7 +35,9 @@ Example with a made-up person. Job boards change, so check them before use.
 | Nice to have | Paid specialist training |
 | Gaps that are fine: how many missing requirements, and which kind | Up to 2, such as a records system or experience in one ward type. Never the nursing licence |
 
-**Target companies:** Leeds Teaching Hospitals NHS Trust
+**Target companies:**
+- Bradford Teaching Hospitals NHS Foundation Trust: https://www.bradfordhospitals.nhs.uk/vacancies/
+- Leeds Teaching Hospitals NHS Trust
 
 ## 2. Limits
 
@@ -55,8 +57,7 @@ Searched from top to bottom.
 
 | Job board | How to search | Sign-in | Replies and applying | Watch for |
 |---|---|---|---|---|
-| NHS Jobs | `https://www.jobs.nhs.uk`, by role and distance from the postcode | Not needed to browse, account to apply | Email, the person's account | Closing dates can come early |
-| Hospital careers pages | Careers page of each target employer | Usually only to apply | Email, employer's site | The same job may also be on NHS Jobs |
+| NHS Jobs | `https://www.jobs.nhs.uk`, by role and distance from the postcode | Not needed to browse, account to apply | Email, the person's account | Closing dates can come early. Jobs at the target hospitals may be here too |
 
 ## 4. Search details
 

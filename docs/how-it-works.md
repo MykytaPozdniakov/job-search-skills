@@ -95,7 +95,8 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 
 | Path | Contents | Written by | In the repository |
 |---|---|---|---|
-| `import/` | Your old files to take data from | You. import-data adds only `backup/` | Empty |
+| `import/` | Your old files to take data from | You. import-data adds copies of files from the chat, and `backup/` | Empty |
+| `import/jobs/` | Jobs you collected, for job-search to check | You. Claude adds copies of files from the chat | No |
 | `search-config.md` | What to look for and where | import-data, candidate-profile, job-search, you | Only the template |
 | `candidate-profile.md` | Full experience, private. Never send it to employers | import-data, candidate-profile | No |
 | `applications.md` | Every application with its status | job-search or import-data creates it, the others update it | No |

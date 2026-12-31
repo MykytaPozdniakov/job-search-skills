@@ -1,6 +1,6 @@
 # Search config: remote backend developer, living in Poland
 
-What to look for and where. Change this file to change the search: the skills hold no job titles, industries or job boards of their own.
+What to look for and where. Change this file to change the search: the skills look only for what is written here.
 
 Example with a made-up person. Job boards change, so check them before use.
 
@@ -35,7 +35,9 @@ Example with a made-up person. Job boards change, so check them before use.
 | Nice to have | Cloud, messaging, product company |
 | Gaps that are fine: how many missing requirements, and which kind | Up to 2, such as a framework, a cloud service or an industry |
 
-**Target companies:** none yet
+**Target companies:**
+- N-iX: https://careers.n-ix.com/jobs/
+- Particular Software: https://particular.net/careers
 
 ## 2. Limits
 
@@ -61,6 +63,7 @@ Searched from top to bottom.
 | DOU | `https://jobs.dou.ua/vacancies/?category=.NET&remote` | Not needed to browse | Email, employer's site | "за кордоном" means candidates abroad are accepted |
 | Telegram: remoteok | `https://t.me/s/remoteok` | Not needed, public channel | Link or contact in the post | Remote jobs in English. Many are US only, and posts repeat |
 | Telegram: itexpert_vacancies | `https://t.me/s/itexpert_vacancies` | Not needed, public channel | Link or contact in the post | Ukrainian recruiting agency. Many hardware and defence jobs in an office |
+| Email alerts: LinkedIn | Email from `jobalerts-noreply@linkedin.com` and `jobs-noreply@linkedin.com` | Email connector | Employer's site | No pay, date or description in the email. Letters from `messages-noreply@linkedin.com` are mostly news |
 
 ## 4. Search details
 

@@ -37,12 +37,15 @@ Fill in the template below with what you found and save the file right away. Cor
 
 ## Step 3. Interview the person
 
-Ask **one question at a time**, starting with what affects the search most:
+Start with what affects the search most:
 
-1. Preferences and hard limits (`Target` and `Limits` in `search-config.md`) and right to work (section 3). Jobs can't be filtered without them.
+1. Preferences and hard limits (`Target` and `Limits` in `search-config.md`) and right to work (section 3). Jobs can't be filtered without them. Ask with the two short blocks of questions in step 3 of the `start-job-search` skill, only about what is empty. `any` and `skipped` are answers, not gaps.
 2. The last two jobs: what the organization or product was, what the person did themselves, what was hard, how it ended.
 3. Earlier jobs, education, languages.
 4. Interview stories.
+5. Companies they would like to join, for `Target companies` in the config. Leave this until after the first list of jobs.
+
+From the second point on, ask **one question at a time**: stories about work need room.
 
 Answers may be long, out of order or dictated. Sort them into sections yourself, save the file, and say briefly what you added. If the person doesn't remember exact numbers, an order of magnitude marked "approximately" is fine. "I don't remember" and "skip" are answers too: leave `[fill in]` and move on.
 

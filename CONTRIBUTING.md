@@ -19,6 +19,7 @@ Look through the open issues and [ROADMAP.md](ROADMAP.md) first. If yours is alr
 ## What helps most
 
 - An example search config for another profession or country, like the ones in [examples/](examples/).
+- Job boards for your profession or country in [job-boards.md](skills/job-search/job-boards.md). Open each link yourself and write the date. Leave out boards that cost money to look at, need an account to browse, or ask for free work as a contest. If a site asks AI programs to stay away, for example in its `robots.txt`, put it in the last table.
 - A fix for a step that Claude misreads or skips.
 - Clearer wording in the guide.
 - Reports from a full run: which skills you ran, in what order, and where they stopped.
@@ -40,18 +41,21 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 | Place | Answers |
 |---|---|
 | `README.md` | What this is, whether it suits me, how to start |
+| `README.uk.md` | The same in Ukrainian |
 | `docs/` | How to set it up, and what is where |
 | `skills/*/SKILL.md` | How Claude does it |
 | `ROADMAP.md` | What doesn't exist yet |
 | `CHANGELOG.md` | What has changed |
 
 - **Write each fact in one place** and link to it from the others.
+- **Put an address or a command that people copy in its own code block,** with nothing after it. Inside a sentence, the full stop gets copied too, and the address doesn't work.
+- **If you change `README.md`, change `README.uk.md` in the same pull request.** If you don't know Ukrainian, say so in the pull request, and someone else will translate it. Only the README is translated.
 - **If the setup of a feature changes, change its page in the same pull request.**
 - **Add a page in `docs/features/` together with the feature,** not before. A feature needs one if it needs a new connector, account or access, if its setup takes more than three steps, or if it changes what data Claude sees or where it goes. Use the headings of the pages that are there. Under "What Claude can see and change", write only what the skill says.
 
 ## Rules for skills
 
-- **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill.
+- **Work for any profession.** Job titles, industries, countries and job boards belong in `search-config.md`, not in a skill. The one exception is `skills/job-search/job-boards.md`, a checked list that helps with the first search. After that, `job-search` uses the person's own config.
 - **Keep the shared names.** Section numbers, column names and statuses are used by several skills. If one changes, change it everywhere.
 - **Update both copies of the config template:** `search-config.example.md` and the end of `skills/job-search/SKILL.md`.
 - **Ask before acting for the person.** A skill never fills in or sends an application, and never creates an account or shares data without a clear "yes".

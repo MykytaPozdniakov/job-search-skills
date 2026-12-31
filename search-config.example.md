@@ -1,6 +1,6 @@
 # Search config
 
-What to look for and where. Change this file to change the search: the skills hold no job titles, industries or job boards of their own.
+What to look for and where. Change this file to change the search: the skills look only for what is written here.
 
 Last updated: <date>
 
@@ -35,7 +35,8 @@ Last updated: <date>
 | Nice to have | |
 | Gaps that are fine: how many missing requirements, and which kind | Up to 2 that can be learned on the job |
 
-**Target companies:** <companies the person wants to join>
+**Target companies:**
+- <company the person wants to join>: <link to its careers page, if known>
 
 ## 2. Limits
 
@@ -51,7 +52,7 @@ A job that breaks one of these is not offered.
 
 ## 3. Job boards
 
-Searched from top to bottom.
+Searched from top to bottom. Jobs that arrive by email are a row too: `Email alerts: <name>`, with the sender's address in `How to search`.
 
 | Job board | How to search | Sign-in | Replies and applying | Watch for |
 |---|---|---|---|---|
