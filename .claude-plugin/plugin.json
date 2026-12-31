@@ -2,7 +2,7 @@
   "name": "job-search-skills",
   "displayName": "Job Search",
   "description": "Skills for the whole job search: profile, finding jobs, CV and cover letter, applications, replies and interviews. Works for any profession.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "author": { "name": "Mykyta Pozdniakov" },
   "repository": "https://github.com/MykytaPozdniakov/job-search-skills",
   "license": "Apache-2.0"
