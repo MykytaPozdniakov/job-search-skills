@@ -106,6 +106,7 @@ def read_log(log):
     facts = {"model": "?", "cli": "?", "cost": 0.0, "minutes": 0.0, "reply": "", "error": "",
              "opened": set(), "others": []}
     finished = False
+    denied = set()
     for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
         try:
             event = json.loads(line)
@@ -124,15 +125,23 @@ def read_log(log):
                 if block.get("type") == "tool_use" and block.get("name") == "Read":
                     path = str(block["input"].get("file_path", "")).replace("\\", "/")
                     facts["opened"].add("/".join(path.split("/")[-2:]))
+        elif event.get("type") == "user":
+            # Claude can also read many pages with one search. Its result names
+            # the page on each line, such as boards/inkwell/1041.md:5:...
+            text = json.dumps(event, ensure_ascii=False).replace("\\\\", "/").replace("\\", "/")
+            facts["opened"].update(re.findall(r"([\w-]+/[\w-]+\.md)[:-]\d+[:-]", text))
         elif event.get("type") == "result":
             finished = True
             facts["cost"] = event.get("total_cost_usd") or 0.0
             facts["minutes"] = (event.get("duration_ms") or 0) / 60000
             facts["reply"] = event.get("result") or ""
+            denied = {item.get("tool_name") for item in event.get("permission_denials") or []}
             if event.get("is_error") or event.get("subtype") != "success":
                 facts["error"] = facts["reply"] or event.get("subtype", "unknown error")
                 if not facts["cost"]:
                     raise CannotRun(facts["error"])
+    if denied & {"Write", "Edit"}:
+        facts["denied"] = True
     if not finished:
         facts["error"] = "stopped before the end, by the time limit or a failure"
     return facts
@@ -282,6 +291,9 @@ def main():
             used.add((facts["model"], facts["cli"]))
             if facts["others"]:
                 print(f"Warning: other plugins were loaded too: {', '.join(facts['others'])}", file=sys.stderr)
+            if facts.get("denied") and not read_jobs(work / "applications.md")[1]:
+                raise CannotRun("it wasn't allowed to write files. Start this from an ordinary terminal, "
+                                "not from inside Claude")
             numbers, problems = evaluate(work, expected, facts)
             results.append((run, numbers))
             if problems:

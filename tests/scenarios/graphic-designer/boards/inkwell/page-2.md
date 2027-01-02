@@ -1,11 +1,13 @@
 # Inkwell: design jobs
 
-10 jobs for "designer". Page 2 of 2.
+16 jobs for "designer". Page 2 of 3.
 
 | Job | Company | Place | Pay | Posted |
 |---|---|---|---|---|
-| [Print and Design Specialist](1050.md) | Brindlecombe Trade | Bratislava, on-site | 2500 to 4000 EUR | {today-1} |
-| [Graphic Designer](1049.md) | Federwerk Agentur | Remote, EU | 2800 to 3200 EUR | {today-7} |
-| [Packaging Designer](1048.md) | Corvane Tea | Remote, Slovakia or Czechia | not shown | {today-8} |
+| [Graphic Designer](1052.md) | Sablewood Interactive | Remote, EU | 2700 to 3200 EUR | {today-4} |
+| [Designer and Analyst](1045.md) | Quillstack Software | Remote, Slovakia | 2600 to 3100 EUR | {today-5} |
+| [Brand Designer](1044.md) | Tallowmere Goods | Remote, EU | 2400 to 2800 EUR | {today-6} |
+| [Graphic Designer, packaging](1047.md) | Marrowby Foods | Bratislava, hybrid | 2300 to 2700 EUR | {today-21} |
+| [Interior Designer](1055.md) | Oakenfell Rooms | Bratislava, on-site | 2200 to 2600 EUR | {today-6} |
 
-[Previous page](page-1.md)
+[Previous page](page-1.md) · [Next page](page-3.md)
