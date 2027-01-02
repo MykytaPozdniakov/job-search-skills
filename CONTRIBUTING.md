@@ -32,7 +32,14 @@ For a small fix, open a pull request right away. For a new skill, or a change to
 2. Make one change per pull request.
 3. Try it on made-up data: save the changed skill in Claude, or start Claude Code with `claude --plugin-dir .` to load them all.
 4. Add a line under "Unreleased" in [CHANGELOG.md](CHANGELOG.md). If people have to do something after updating, say so under "What you need to do".
-5. Open a pull request into `develop` and say what you ran and what happened.
+5. Check that the files still agree with each other. You need Python, nothing else:
+
+   ```
+   python tests/check_repo.py
+   ```
+
+   It looks at links, step numbers, the two config templates, statuses, skill names, both READMEs and personal files. The same check runs on every pull request.
+6. Open a pull request into `develop` and say what you ran and what happened.
 
 `.gitignore` ignores everything that isn't on its list, so that personal files can't be committed by accident. If you add a new file or folder at the top level, add it there too.
 
