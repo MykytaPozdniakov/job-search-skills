@@ -113,6 +113,7 @@ What to say for each skill is in the [README](../README.md#the-skills). What eac
 | `CHANGELOG.md` | What changed in each version | | Yes |
 | `ROADMAP.md` | Ideas for what could come next | | Yes |
 | `CONTRIBUTING.md`, `.github/` | How to help, forms for issues and pull requests | | Yes |
+| `tests/` | Checks for people who change the skills | | Yes |
 
 ## Statuses
 
