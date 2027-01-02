@@ -47,6 +47,7 @@ Files in `import/` can be in any format Claude can read: PDF, Word, Markdown, te
 | Put in `import/` | Goes to |
 |---|---|
 | Old CVs, a LinkedIn profile saved as PDF, certificates, project notes | `candidate-profile.md` |
+| [What another AI assistant remembers about your work](features/ai-export.md) | `candidate-profile.md`, and your wishes to `search-config.md` |
 | Notes on the roles, pay or places you want | `search-config.md` |
 | A list or spreadsheet of jobs you applied to, or [your LinkedIn history](features/job-alerts.md#your-linkedin-history) | `applications.md` |
 | `candidate-profile.md`, `search-config.md` or `applications.md` from an earlier version of these skills | The same file, in the current structure |

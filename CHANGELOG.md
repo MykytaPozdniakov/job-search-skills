@@ -6,6 +6,15 @@ Version numbers: the first number changes when your files need updating, the sec
 
 ## Unreleased
 
+### Added
+- Experience from another AI assistant: if ChatGPT, Gemini or Claude remembers your chats about work, copy [our prompt](docs/features/ai-export.md) into it and give the answer to `import-data`. Claude treats it as a list of leads, asks you to confirm the facts, and leaves out anything about health, family or character.
+
+### Changed
+- `apply` doesn't use facts from your profile marked `[assumed]` until you confirm them. `create-cv` already worked this way.
+
+### What you need to do
+- Nothing, if you use the plugin. If you save the skills one by one, save `import-data`, `start-job-search`, `candidate-profile` and `apply` again.
+
 ## 0.5.0 - 2026-12-31
 
 ### Added
