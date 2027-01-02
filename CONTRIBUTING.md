@@ -77,7 +77,14 @@ You can use Claude or another assistant to prepare a change. Read the result you
 For the maintainer. People install from `main`, so nothing unfinished goes there.
 
 1. Check that everything new is under "Unreleased" in the changelog, and run `claude plugin validate . --strict`.
-2. Merge `develop` into `main` with a pull request and a merge commit.
+2. Run the test search on `develop`. It takes a made-up graphic designer through two saved job boards and checks which jobs end up in `applications.md`. It needs Claude Code, signed in, and uses your limits:
+
+   ```
+   python tests/run.py graphic-designer --runs 3
+   ```
+
+   Every run has to pass. To compare with an older version, add `--ref` and its tag. Compare only results with the same model and the same version of Claude Code.
+3. Merge `develop` into `main` with a pull request and a merge commit.
 
 The rest is done by the [Release workflow](.github/workflows/release.yml). It raises the second number of the version, moves "Unreleased" under that number and today's date, sets the number in `.claude-plugin/plugin.json`, publishes a GitHub release with those notes, and brings the change back to `develop`. If "Unreleased" is empty, there is no new version.
 

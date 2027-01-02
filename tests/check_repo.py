@@ -268,7 +268,7 @@ def main():
     check_links(files)
     check_steps()
     check_template()
-    check_statuses([path for path in files if not path.startswith(MADE_UP)])
+    check_statuses(files)
     check_descriptions()
     check_readmes()
     check_personal_files()

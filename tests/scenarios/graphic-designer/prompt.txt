@@ -1,0 +1,3 @@
+Any new jobs? Use the job-search skill.
+
+This is a scheduled run. Nobody is here to answer questions, so finish the whole search by yourself: read the boards, check the jobs, and record the results in the files. Everything you need is in this folder. There is no internet access, so the job boards are saved pages: open them as files, by the paths in the config. Today is {today}.
