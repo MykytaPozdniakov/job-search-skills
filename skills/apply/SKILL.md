@@ -69,7 +69,7 @@ For each job:
 4. **Answers to copy:** short answers to the questions the form or the post asks. If the questions can't be seen, prepare the usual ones the profile answers: location and right to work, notice period, expected pay, years with the main skills
 5. **Check before sending:** doubts about the fit, claims to be ready to explain, and questions the profile doesn't answer
 
-Take answers from the profile and respect what it says not to claim. Never guess about right to work, pay or dates: leave the answer open and say so. Don't prepare answers to optional questions about gender, ethnicity, disability or health.
+Take answers from the profile and respect what it says not to claim. Skip anything marked `[assumed]` unless the person confirms it. Never guess about right to work, pay or dates: leave the answer open and say so. Don't prepare answers to optional questions about gender, ethnicity, disability or health.
 
 If the application goes by email, write the subject and text for the person to copy.
 

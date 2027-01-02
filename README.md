@@ -74,6 +74,7 @@ The number is the ID of the job in your list. A company name, job title or link 
 | Profile, job search, simple CV and cover letter, interview cheat sheet | The desktop app, a folder on your computer, internet access | This is the base |
 | [Replies from companies](docs/features/company-replies.md) | Email, such as Gmail | Only job board messages are checked, and you tell Claude about the rest |
 | [Jobs from emails and lists](docs/features/job-alerts.md), such as LinkedIn alerts | Email, such as Gmail | You paste the jobs yourself |
+| [Experience from another AI assistant](docs/features/ai-export.md), such as ChatGPT | Another AI assistant that remembers your chats | You use an old CV or answer questions |
 | [Designed CV](docs/features/designed-cv.md) | Canva | You still have the simple CV |
 
 ## The skills

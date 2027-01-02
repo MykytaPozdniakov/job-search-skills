@@ -47,7 +47,7 @@ Start with what affects the search most:
 
 From the second point on, ask **one question at a time**: stories about work need room.
 
-Answers may be long, out of order or dictated. Sort them into sections yourself, save the file, and say briefly what you added. If the person doesn't remember exact numbers, an order of magnitude marked "approximately" is fine. "I don't remember" and "skip" are answers too: leave `[fill in]` and move on.
+Answers may be long, out of order or dictated. Sort them into sections yourself, save the file, and say briefly what you added. If the person doesn't remember exact numbers, an order of magnitude marked "approximately" is fine. "I don't remember" and "skip" are answers too: leave `[fill in]` and move on. The first time they can't remember something about a job, mention once that another AI assistant may: [this page](https://github.com/MykytaPozdniakov/job-search-skills/blob/main/docs/features/ai-export.md) has a prompt that collects what it knows, and `import-data` reads the answer.
 
 Stop when the config and sections 1 to 5 are filled in, or earlier if the person is tired. The rest can be added later.
 

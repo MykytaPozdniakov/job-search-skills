@@ -55,6 +55,8 @@ If they can't do it now, for example from a phone, don't stop. Start the convers
 
 Ask if they have an old CV in any form: a file, a photo, a LinkedIn profile saved as PDF. If yes, ask them to attach it or put it in the folder, and run `import-data`. Then ask the questions below, and only then search: people often don't think of a condition until they see a job that breaks it.
 
+If there is no CV, they can simply answer the questions. Offer one other way, in one sentence and only once: if another AI assistant, such as ChatGPT or Gemini, remembers their chats about work, [this page](https://github.com/MykytaPozdniakov/job-search-skills/blob/main/docs/features/ai-export.md) has a prompt that collects what it knows.
+
 If `import-data` found a preference in an old file, such as pay or place, don't ask about it twice: make it one of the answers below and let the person confirm it.
 
 ### How to ask
