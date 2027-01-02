@@ -122,14 +122,15 @@ def read_log(log):
                 raise CannotRun("the skills didn't load")
         elif event.get("type") == "assistant":
             for block in event["message"].get("content", []):
-                if block.get("type") == "tool_use" and block.get("name") == "Read":
-                    path = str(block["input"].get("file_path", "")).replace("\\", "/")
+                if block.get("type") == "tool_use" and block.get("name") in ("Read", "Grep"):
+                    path = str(block["input"].get("file_path") or block["input"].get("path") or "").replace("\\", "/")
                     facts["opened"].add("/".join(path.split("/")[-2:]))
         elif event.get("type") == "user":
             # Claude can also read many pages with one search. Its result names
-            # the page on each line, such as boards/inkwell/1041.md:5:...
+            # the page on each line, with or without the line number, such as
+            # boards/inkwell/1041.md:5:... A list of file names has no colon after them.
             text = json.dumps(event, ensure_ascii=False).replace("\\\\", "/").replace("\\", "/")
-            facts["opened"].update(re.findall(r"([\w-]+/[\w-]+\.md)[:-]\d+[:-]", text))
+            facts["opened"].update(re.findall(r"([\w-]+/[\w-]+\.md)[:-]", text))
         elif event.get("type") == "result":
             finished = True
             facts["cost"] = event.get("total_cost_usd") or 0.0
